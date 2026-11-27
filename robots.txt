@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /guardados.html
+Disallow: /buscar.html
+
+Sitemap: https://loquieres.netlify.app/sitemap.xml
