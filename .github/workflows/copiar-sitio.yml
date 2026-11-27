@@ -2,7 +2,7 @@ name: Copiar sitio publicado de Lo quieres
 on:
   workflow_dispatch:
   push:
-    paths: ['.github/workflows/copiar-sitio.yml']
+    paths: ['.github/workflows/copiar-sitio.yml', '.github/copiar.py']
 permissions:
   contents: write
 jobs:

@@ -43,7 +43,7 @@ while pend:
     open(p, 'wb').write(data)
     if p.endswith(('.html', '.css', '.js', '.webmanifest')):
         t = data.decode('utf-8', 'ignore')
-        refs = re.findall(r'''(?:href|src|content)\s*=\s*["']([^"']+)["']''', t) + re.findall(r'url\(\s*["']?([^"')]+)', t)
+        refs = re.findall(r'''(?:href|src|content)\s*=\s*["']([^"']+)["']''', t) + re.findall(r'''url\(\s*["']?([^"')]+)''', t)
         refs += re.findall(r'''["']((?:\./|/)?[\w./-]+\.(?:html|png|jpg|jpeg|webp|svg|ico|css|js|webmanifest|json))["']''', t)
         for u in refs:
             q = norm(u, p)
