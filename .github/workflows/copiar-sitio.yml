@@ -1,0 +1,21 @@
+name: Copiar sitio publicado de Lo quieres
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/copiar-sitio.yml']
+permissions:
+  contents: write
+jobs:
+  copiar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rastrear y descargar el sitio completo
+        run: python3 .github/copiar.py
+      - name: Guardar en el repositorio
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Copia exacta del sitio publicado de Lo quieres" || echo "sin cambios"
+          git push
