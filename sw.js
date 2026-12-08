@@ -1,5 +1,5 @@
 /* Lo quieres: funciona sin conexión con lo último que viste. v2 */
-var V = "lq-v2-2026-12-01";
+var V = "lq-v2-2026-12-07";
 var BASE = ["./", "index.html", "estilos.v2.css", "app.v2.js", "datos.v2.js", "guardados.html", "404.html", "favicon.svg"];
 self.addEventListener("install", function (e) {
   e.waitUntil(caches.open(V).then(function (c) { return c.addAll(BASE); }).then(function () { return self.skipWaiting(); }));
