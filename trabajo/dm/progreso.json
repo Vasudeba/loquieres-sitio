@@ -15,10 +15,26 @@
    "baddie7ai",
    "walkyangulocastro",
    "maua.lvarado",
-   "fernandamldzz"
+   "fernandamldzz",
+   "chocofruit_eventos",
+   "agencia.marketin.msn",
+   "aureliamartinez8035",
+   "ili_ms",
+   "cacerestrinidad443",
+   "miguel8779angel",
+   "skinyy_07",
+   "luisalberto.lopezbeltran.9",
+   "gabino6297",
+   "albertolizarraga.81",
+   "lariasaltamirano4",
+   "oliver_a.c._",
+   "alexandra.campas",
+   "marialuzobeso",
+   "chuymts"
   ],
   "fechas": {
-   "2026-12-18": 15
+   "2026-12-18": 15,
+   "2026-12-19": 15
   },
   "omitidos": [
    "sylvia_0782",
@@ -27,10 +43,42 @@
   "total_seguidos": 1176
  },
  "tiktok": {
-  "enviados": [],
-  "fechas": {},
-  "omitidos": [],
-  "nota": "Solo amigos mutuos; la sesión debe estar en @loquieres_mx"
+  "enviados": [
+   "nocturno.supervis0",
+   "hugosalas2327",
+   "chelito2443",
+   "barbon.marmolejo8",
+   "analuna26537",
+   "nancy.yadira37"
+  ],
+  "fechas": {
+   "2026-12-19": 6
+  },
+  "omitidos": [
+   "orventina15 (TikTok no permite chatear con esa cuenta)"
+  ],
+  "nota": "Solo amigos mutuos (botón 'Amigos' en la lista Siguiendo de @loquieres_mx). Método: perfil → Mensaje → pegar (await) → Enter → verificar.",
+  "por_verificar": [
+   "jezrael6767",
+   "alexander.sanchez1307",
+   "ojitos.bonitos9209",
+   "petra21050"
+  ],
+  "siguientes": [
+   "mariaguadalupemar705",
+   "tkikrnkgcjay",
+   "alexlopez13157",
+   "carlos.mondragon243",
+   "teofilodavila3",
+   "chulada685",
+   "juanisrael45",
+   "erick.anaya_",
+   "segundo.jose.zapa4",
+   "johnywalker407"
+  ]
  },
- "propuestas_recibidas": []
+ "propuestas_recibidas": [],
+ "alertas": [
+  "19 dic: en TikTok llegó un mensaje fraudulento de 'Fernando 🙏🙏' (premio de FedEx, pide WhatsApp): no responder"
+ ]
 }
