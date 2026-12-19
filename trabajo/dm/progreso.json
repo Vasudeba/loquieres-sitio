@@ -49,33 +49,39 @@
    "chelito2443",
    "barbon.marmolejo8",
    "analuna26537",
-   "nancy.yadira37"
+   "nancy.yadira37",
+   "alexander.sanchez1307",
+   "jezrael6767",
+   "ojitos.bonitos9209",
+   "petra21050",
+   "mariaguadalupemar705",
+   "tkikrnkgcjay",
+   "alexlopez13157",
+   "carlos.mondragon243",
+   "teofilodavila3"
   ],
   "fechas": {
-   "2026-12-19": 6
+   "2026-12-19": 15
   },
   "omitidos": [
    "orventina15 (TikTok no permite chatear con esa cuenta)"
   ],
   "nota": "Solo amigos mutuos (botón 'Amigos' en la lista Siguiendo de @loquieres_mx). Método: perfil → Mensaje → pegar (await) → Enter → verificar.",
-  "por_verificar": [
-   "jezrael6767",
-   "alexander.sanchez1307",
-   "ojitos.bonitos9209",
-   "petra21050"
-  ],
+  "por_verificar": [],
   "siguientes": [
-   "mariaguadalupemar705",
-   "tkikrnkgcjay",
-   "alexlopez13157",
-   "carlos.mondragon243",
-   "teofilodavila3",
    "chulada685",
    "juanisrael45",
    "erick.anaya_",
    "segundo.jose.zapa4",
-   "johnywalker407"
-  ]
+   "johnywalker407",
+   "cosmic.dreadd",
+   "willliam1265789",
+   "afizzzzz15",
+   "marcoscr7773",
+   "pedromendezlope27",
+   "ediberto.ton.perez"
+  ],
+  "metodo": "Perfil → JS clic en Mensaje con setTimeout (la página navega) → esperar 4 s → JS espera el chat con /@usuario, pega con paste → Enter → verificar caja vacía. Lotes de 2 cuentas."
  },
  "propuestas_recibidas": [],
  "alertas": [
