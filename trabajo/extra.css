@@ -1,0 +1,70 @@
+
+/* ---------- Tráfico y uso frecuente (octubre 2026) ---------- */
+.main-nav a.nav-hot { color: var(--accent); }
+.main-nav a.nav-hot[aria-current="page"] { color: var(--accent); }
+.fav-count { display: inline-grid; place-items: center; min-width: 18px; height: 18px; padding: 0 5px; margin-left: 4px; border-radius: 999px; background: var(--accent); color: var(--accent-ink); font-size: 11px; font-weight: 800; vertical-align: 1px; }
+.fav-count[hidden] { display: none; }
+
+.share { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin: 14px 0 6px; }
+.share-label { font-size: 13px; font-weight: 700; color: var(--muted); margin-right: 2px; }
+.share-btn { display: inline-flex; align-items: center; font: inherit; font-size: 13px; font-weight: 700; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); text-decoration: none; cursor: pointer; line-height: 1.2; }
+.share-btn:hover { background: var(--surface-2); }
+.share-wa { background: #1fa855; border-color: #1fa855; color: #fff; }
+.share-wa:hover { background: #178c46; }
+.share-btn[hidden] { display: none; }
+.product-info .share { margin-top: 18px; }
+
+.fav[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); }
+.fav-ico { font-size: 1.1em; line-height: 1; }
+.card { position: relative; }
+.card-fav { position: absolute; top: 10px; right: 10px; width: 38px; height: 38px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); font-size: 18px; line-height: 1; cursor: pointer; display: grid; place-items: center; box-shadow: var(--shadow); }
+.card-fav[aria-pressed="true"] { color: var(--accent); border-color: var(--accent); }
+.toast { position: fixed; left: 50%; bottom: 22px; transform: translateX(-50%); background: var(--ink); color: var(--bg); padding: 10px 16px; border-radius: 10px; font-weight: 700; font-size: 14px; z-index: 50; box-shadow: var(--shadow); max-width: calc(100vw - 32px); }
+
+.season { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 28px; }
+.season-card { display: flex; flex-direction: column; gap: 4px; padding: 18px 20px; border-radius: var(--r); text-decoration: none; color: var(--ink); background: var(--surface); border: 1px solid var(--line); box-shadow: var(--shadow); min-width: 0; }
+.season-card strong { font-family: var(--f-display); font-size: 22px; line-height: 1.15; }
+.season-card span { color: var(--muted); font-size: 14px; }
+.season-card .season-kicker { font-size: 12px; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; color: var(--brand); }
+.season-bf { background: var(--brand); border-color: var(--brand); color: var(--brand-ink); }
+.season-bf span, .season-bf .season-kicker { color: var(--brand-ink); opacity: .9; }
+.season-card:hover { transform: translateY(-1px); }
+@media (max-width: 860px) { .season { grid-template-columns: 1fr; } }
+
+.countdown { display: inline-block; margin: 10px 0 4px; padding: 8px 14px; border-radius: 10px; background: var(--surface-2); color: var(--ink); font-weight: 800; }
+.countdown[hidden] { display: none; }
+.countdown-mini { margin: 6px 0 0; padding: 4px 10px; background: rgba(255,255,255,.16); color: inherit !important; font-size: 13px !important; align-self: flex-start; }
+
+.search-hint { margin: 8px 2px 0; color: var(--muted); }
+.search-hint a { color: inherit; }
+
+.vs-index { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 10px; }
+.vs-index a { display: flex; align-items: center; gap: 12px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); color: var(--ink); text-decoration: none; font-weight: 700; min-width: 0; }
+.vs-index a:hover { background: var(--surface-2); }
+.vs-index em { font-style: normal; color: var(--accent); font-weight: 800; }
+.vs-ico { flex: none; width: 34px; height: 34px; border-radius: 10px; background: var(--surface-2); color: var(--brand); display: grid; place-items: center; }
+.vs-ico svg { width: 22px; height: 22px; }
+.vs-difs { padding-left: 1.1em; }
+.vs-difs li { margin-bottom: 6px; }
+.vs-table tr.dif th, .vs-table tr.dif td { background: color-mix(in srgb, var(--accent) 10%, var(--surface)); }
+.vs-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 8px; }
+.vs-col h2 { margin-top: 2px; }
+.vs-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.vs-note { margin-top: 18px; }
+@media (max-width: 760px) { .vs-grid { grid-template-columns: 1fr; } }
+.link-list { padding-left: 1.1em; }
+.link-list li { margin-bottom: 6px; }
+
+.faq details { border: 1px solid var(--line); border-radius: 12px; background: var(--surface); padding: 12px 16px; margin-bottom: 8px; }
+.faq summary { font-weight: 700; cursor: pointer; }
+.faq details p { margin: 8px 0 0; color: var(--muted); }
+.toc { border: 1px solid var(--line); border-radius: 12px; background: var(--surface); padding: 14px 18px; margin-top: 16px; }
+.toc ul { margin: 6px 0 0; padding-left: 1.1em; columns: 2; }
+@media (max-width: 600px) { .toc ul { columns: 1; } }
+.install-tip { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; }
+.vs-col h3 { margin-top: 16px; }
+.vs-difs { list-style: none; padding: 0; display: grid; gap: 10px; }
+.vs-difs li { margin: 0; padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+.vs-par { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 18px; margin-top: 4px; color: var(--muted); }
+.vs-par b { color: var(--ink); }
+@media (max-width: 600px) { .vs-par { grid-template-columns: 1fr; } }

@@ -1,0 +1,662 @@
+{
+"ninja-af101": {
+"p": "2,061",
+"ir": true,
+"bad": true,
+"tt": "Ninja Freidora De Aire 4 En 1 Air Fry, Rostizar, Recalentar Y Deshidra"
+},
+"oster-ckstaf40wddf": {
+"p": "999",
+"ir": true,
+"bad": false,
+"tt": "Oster Freidora de Aire Digital con Recubrimiento Oster DiamondForce, V"
+},
+"ninja-foodi-dz201": {
+"p": "3,899",
+"ir": true,
+"bad": false,
+"tt": "Freidora de Aire Doble Ninja 6 En 1 Tecnología Dualzone Color Gris Dz2"
+},
+"sony-wh-1000xm5": {
+"p": "4,699",
+"ir": true,
+"bad": false,
+"tt": "Audífonos Sony Wh-1000xm5 Inalámbricos Con Cancelación de Ruido, Color"
+},
+"jbl-tune-520bt": {
+"p": "462",
+"ir": true,
+"bad": false,
+"tt": "Audífonos Inalámbricos Jbl Tune 520bt Negro"
+},
+"soundcore-life-q30": {
+"p": "899",
+"ir": true,
+"bad": false,
+"tt": "Audífonos Soundcore Life Q30, Cancelación De Ruido 70h Black"
+},
+"loreal-revitalift-acido-hialuronico": {
+"p": "219",
+"ir": true,
+"bad": false,
+"tt": "L'Oréal Paris Revitalift Sérum Ácido Hialurónico, Hidratante, 30 ml"
+},
+"garnier-express-aclara-serum": {
+"p": "128",
+"ir": true,
+"bad": false,
+"tt": "Sérum Anti Imperfecciones Garnier Express Aclara, con Concentrado de V"
+},
+"the-ordinary-niacinamide-zinc": {
+"p": "145",
+"ir": true,
+"bad": false,
+"tt": "Sérum The Ordinary Niacinamida 10% y Zinc 1% para Imperfecciones de 30"
+},
+"la-roche-posay-anthelios-uvmune-400": {
+"p": "425",
+"ir": true,
+"bad": false,
+"tt": "La Roche-Posay Anthelios Uv Mune 400 Fluido Invisible 50ml"
+},
+"isdin-fusion-water-magic": {
+"p": "745",
+"ir": true,
+"bad": false,
+"tt": "Bloqueador Solar Isdin Fps 50 Fusion Water De 50ml"
+},
+"eucerin-sun-oil-control-dry-touch": {
+"p": "250",
+"ir": true,
+"bad": false,
+"tt": "Eucerin Control Toque Seco protector solar fps50+ 50ml"
+},
+"casio-a158wa-1": {
+"p": "403",
+"ir": true,
+"bad": false,
+"tt": "Reloj Casio Vintage Unisex A158wa Acero Cronometro Alarma Plateado Neg"
+},
+"timex-weekender-38": {
+"p": "1,221",
+"ir": true,
+"bad": false,
+"tt": "Reloj Timex Weekender TW2V462009J Unisex 38mm Cuarzo Analógico Correa"
+},
+"seiko-5-sports-srpk89": {
+"p": "10,200",
+"ir": true,
+"bad": false,
+"tt": "Reloj Seiko 5 Sport Srpk89 Automatico Caballero Acero Elegan Plateado"
+},
+"ariana-grande-cloud-edp": {
+"p": "965",
+"ir": true,
+"bad": false,
+"tt": "Perfume Ariana Grande Cloud EDP 100ml para Mujer"
+},
+"carolina-herrera-good-girl-edp": {
+"p": "680",
+"ir": true,
+"bad": false,
+"tt": "Perfume Carolina Herrera Good Girl 80 ml"
+},
+"armani-acqua-di-gio-edt": {
+"p": "1,599",
+"ir": true,
+"bad": false,
+"tt": "Perfume Acqua di Giò EDT Para Hombre de Armani Beauty 100 mL"
+},
+"momovida-bebedero-2-2l": {
+"p": "658",
+"ir": true,
+"bad": false,
+"tt": "Bebedero Para Gatos 2.2L Inalámbrico Inteligente Con 1 Filtro De Carbó"
+},
+"bebedero-acero-inoxidable-2l": {
+"p": "454",
+"ir": true,
+"bad": false,
+"tt": "Bebedero Automático de Agua para Perro y Gato de Acero Inoxidable de 2"
+},
+"oneisall-pfd-002-pro": {
+"p": "1,094",
+"ir": true,
+"bad": false,
+"tt": "Comedero Automático Oneisall PFD-002 PRO para 2 Gatos con Wi-Fi, 5 L y"
+},
+"dakuly-comedero-wifi-4l": {
+"p": "688",
+"ir": true,
+"bad": false,
+"tt": "Comedero Automático Dakuly para Gatos y Perros de 4L con Wi-Fi"
+},
+"samsung-galaxy-a17-256gb": {
+"p": "5,570",
+"ir": true,
+"bad": false,
+"tt": "Teléfono móvil Samsung Galaxy A17 con IA, 256 GB, 8 GB de RAM, cámara"
+},
+"xiaomi-poco-m7-256gb": {
+"p": "3,799",
+"ir": true,
+"bad": false,
+"tt": "Xiaomi Pocophone Poco M7 8 Gb+256 Gb Dual Sim Negro"
+},
+"motorola-moto-g06-256gb": {
+"p": "3,451",
+"ir": true,
+"bad": false,
+"tt": "Moto G06 256 Dual SIM 256 GB leche 4 GB RAM"
+},
+"xiaomi-redmi-note-15-128gb": {
+"p": "4,759",
+"ir": true,
+"bad": false,
+"tt": "Xiaomi Note 15 4g 6gb Ram 128gb Rom 108mpx Dolby Atmos Violeta Dimm"
+},
+"honor-x5c-plus-256gb": {
+"p": "3,269",
+"ir": true,
+"bad": false,
+"tt": "Celular Honor X5C Plus de 256 GB y 6 GB RAM, Cian"
+},
+"xiaomi-poco-x8-pro-256gb": {
+"p": "7,999",
+"ir": true,
+"bad": false,
+"tt": "Celular Xiaomi Poco X8 Pro 8gb Ram 256gb Rom Dual Sim 6.59 Amoled Dime"
+},
+"samsung-galaxy-s26-ultra-512gb": {
+"p": "20,999",
+"ir": true,
+"bad": false,
+"tt": "Celular Samsung Galaxy S26 Ultra Violeta 512GB"
+},
+"apple-iphone-18-pro-max-256gb": {
+"p": "31,999",
+"ir": true,
+"bad": false,
+"tt": "Apple iPhone 18 Pro Max (256 GB) - Color plata (sólo eSIM) - Distribui"
+},
+"nintendo-switch-2": {
+"p": "9,840",
+"ir": true,
+"bad": false,
+"tt": "Consola Nintendo Switch 2"
+},
+"playstation-5-slim-digital": {
+"p": "13,999",
+"ir": true,
+"bad": false,
+"tt": "Consola Sony PlayStation 5 Slim Digital 1TB SSD 4K 825GB libres Blanco"
+},
+"xbox-series-s-512gb": {
+"p": "8,899",
+"ir": true,
+"bad": false,
+"tt": "Consola Xbox Microsoft, Series S, de 512gb, digital, color blanco."
+},
+"control-dualsense-ps5-blanco": {
+"p": "1,229",
+"ir": true,
+"bad": false,
+"tt": "Control Inalámbrico Dualsense Ps5 Blanco Certificado Por Sony"
+},
+"gta-vi-ps5": {
+"p": "",
+"ir": false,
+"bad": false,
+"tt": "Este perfil aún está vacío"
+},
+"ea-sports-fc-27-xbox": {
+"p": "1,099",
+"ir": true,
+"bad": false,
+"tt": "Ea Sports Fc 27 Xbox Series X/ Xbox One Estándar Físico"
+},
+"mario-kart-8-deluxe-switch": {
+"p": "750",
+"ir": true,
+"bad": false,
+"tt": "Mario Kart 8 Deluxe Nintendo Switch Físico"
+},
+"donkey-kong-bananza-switch-2": {
+"p": "1,117",
+"ir": true,
+"bad": false,
+"tt": "Donkey Kong Bananza Nintendo Switch 2"
+},
+"lattafa-khamrah-edp-100": {
+"p": "400",
+"ir": true,
+"bad": false,
+"tt": "Perfume Lattafa Khamrah eau de parfum 100 ml"
+},
+"lattafa-yara-edp-100": {
+"p": "370",
+"ir": true,
+"bad": false,
+"tt": "Lattafa Yara Edp 100 Ml Spray Perfume Para Mujer"
+},
+"lattafa-yara-moi-edp-100": {
+"p": "349",
+"ir": true,
+"bad": false,
+"tt": "Perfume Lattafa Yara Moi Eau De Parfum Spray 100ml Mujer Original"
+},
+"lattafa-yara-tous-edp-100": {
+"p": "394",
+"ir": true,
+"bad": false,
+"tt": "Perfume Lattafa Yara Tous Mujer"
+},
+"armaf-club-de-nuit-intense-man-200": {
+"p": "861",
+"ir": true,
+"bad": false,
+"tt": "Armaf Club De Nuit Intense Man Edp 200 Ml Spray Hombre"
+},
+"rasasi-hawas-for-him-100": {
+"p": "609",
+"ir": true,
+"bad": false,
+"tt": "Perfume Oriental Rasasi Hawas For Him Edp 100 Ml Original"
+},
+"afnan-9pm-edp-100": {
+"p": "411",
+"ir": true,
+"bad": false,
+"tt": "Afnan 9 Pm Hombre 100ml Eau De Parfum Spray"
+},
+"armaf-odyssey-mandarin-sky-100": {
+"p": "305",
+"ir": true,
+"bad": false,
+"tt": "Perfume Armaf Odyssey Mandarin Sky Limited Edition Edp 100 ml"
+},
+"nautica-voyage-edt-200": {
+"p": "377",
+"ir": true,
+"bad": false,
+"tt": "Fragancia Eau De Toilette Voyage - Nautica - Spray 200ml"
+},
+"halloween-man-hero-edt-125": {
+"p": "551",
+"ir": true,
+"bad": false,
+"tt": "Halloween Man Hero EDT 125ml para hombre"
+},
+"halloween-man-x-edt-125": {
+"p": "573",
+"ir": true,
+"bad": false,
+"tt": "Halloween Man X EDT EDT 125ml para hombre"
+},
+"paris-hilton-edp-100": {
+"p": "437",
+"ir": true,
+"bad": false,
+"tt": "Perfume Paris Hilton Dama 100ml"
+},
+"lbel-bleu-glacial-100": {
+"p": "249",
+"ir": true,
+"bad": false,
+"tt": "L'bel Perfume Para Hombre Bleu Glacial Larga Duración 100 Ml"
+},
+"lbel-fleur-fresco-50": {
+"p": "294",
+"ir": true,
+"bad": false,
+"tt": "L'bel Perfume Para Mujer Fleur Fresco Larga Duración 50 Ml"
+},
+"cyzone-sweet-black-intense-50": {
+"p": "140",
+"ir": true,
+"bad": false,
+"tt": "Cyzone Perfume Para Mujer Sweet Black Intense Fresco 50 Ml"
+},
+"azzaro-most-wanted-intense-100": {
+"p": "549",
+"ir": true,
+"bad": false,
+"tt": "Perfume Azzaro The Most Wanted Intense EDP Para Hombre 100ml"
+},
+"sol-de-janeiro-cheirosa-68-240": {
+"p": "841",
+"ir": true,
+"bad": false,
+"tt": "Sol de Janeiro Perfume Mist Cheirosa '68, 240 Ml"
+},
+"sol-de-janeiro-cheirosa-40-90": {
+"p": "",
+"ir": false,
+"bad": false,
+"tt": "Este perfil aún está vacío"
+},
+"victorias-secret-bare-vanilla-shimmer-250": {
+"p": "362",
+"ir": true,
+"bad": false,
+"tt": "Body Mist Bare Vanilla Shimmer Victoria's Secret 250ml"
+},
+"victorias-secret-pure-seduction-250": {
+"p": "389",
+"ir": true,
+"bad": false,
+"tt": "Victoria's Secret Body Mist Pure Seduction Frutal 250ml"
+},
+"ariana-grande-cloud-body-mist-236": {
+"p": "162",
+"ir": true,
+"bad": false,
+"tt": "Body Mist Cloud Ariana Grande 236ml Dama"
+},
+"jean-paul-gaultier-le-male-elixir-200": {
+"p": "2,799",
+"ir": true,
+"bad": false,
+"tt": "Jean Paul Gaultier Le Male Elixir 200 Ml Parfum"
+},
+"dior-sauvage-edt-200": {
+"p": "3,349",
+"ir": true,
+"bad": false,
+"tt": "Dior Sauvage Tradicional EDT 200ml para Hombre"
+},
+"lattafa-khamrah-qahwa-100": {
+"p": "540",
+"ir": true,
+"bad": false,
+"tt": "Perfume Unisex Khamrah Qahwa Eau De Parfum 100ml Lattafa"
+},
+"maybelline-superstay-matte-ink": {
+"p": "132",
+"ir": true,
+"bad": false,
+"tt": "Maybelline SuperStay Matte Ink Labial Líquido, 5 ml"
+},
+"maybelline-superstay-lumi-matte": {
+"p": "188",
+"ir": true,
+"bad": false,
+"tt": "Maybelline Super Stay Lumi Matte Base de Maquillaje"
+},
+"maybelline-teddy-tint": {
+"p": "154",
+"ir": true,
+"bad": false,
+"tt": "Tinta Labial Maybelline Super Stay Teddy Tint Coquettish Mate Difumina"
+},
+"maybelline-superlock-gel-cejas": {
+"p": "122",
+"ir": true,
+"bad": false,
+"tt": "Maybelline Superlock Gel Para Cejas"
+},
+"yuya-mascara-10-aceites": {
+"p": "148",
+"ir": true,
+"bad": false,
+"tt": "Mascara De Pestañas 10 Aceites Naturales Yuya"
+},
+"cerave-gel-limpieza-454": {
+"p": "300",
+"ir": true,
+"bad": false,
+"tt": "Gel de limpieza CeraVe Gel De Limpeza Facial día/noche para piel norma"
+},
+"loreal-elvive-oleo-extraordinario-100": {
+"p": "95",
+"ir": true,
+"bad": false,
+"tt": "Aceite Capilar L'Oréal Paris Elvive de Óleo Extraordinario 100ml"
+},
+"revlon-secadora-frizz-iones-1875w": {
+"p": "479",
+"ir": true,
+"bad": false,
+"tt": "Secadora De Cabello Revlon Control De Frizz + Iones 1875w Color Morado"
+},
+"oster-licuadora-vidrio-blstkag": {
+"p": "661",
+"ir": true,
+"bad": false,
+"tt": "Licuadora Oster, de 2 Velocidades más Pulso, Vaso de Vidrio Boroclass,"
+},
+"ninja-licuadora-profesional-plus-bn701": {
+"p": "1,599",
+"ir": true,
+"bad": false,
+"tt": "Licuadora Ninja Profesional Plus BN701LAA 1400W Tritura Hielo al Insta"
+},
+"mirage-microondas-mwd020e": {
+"p": "1,374",
+"ir": true,
+"bad": false,
+"tt": "Horno de microondas Mirage Mwd020e Color Plata 0.7 Ft3 Espejo"
+},
+"mirage-boiler-de-paso-flux-6l": {
+"p": "1,264",
+"ir": true,
+"bad": false,
+"tt": "Boiler De Paso Mirage Ahorra Hasta Un 70% De Gas Color Blanco Tipo de"
+},
+"oster-plancha-vapor-gcstbs5051": {
+"p": "329",
+"ir": true,
+"bad": false,
+"tt": "Plancha de Vapor Oster, con Suela de Cerámica, Fácil de Almacenar, Cel"
+},
+"rca-parrilla-electrica-rc2000n": {
+"p": "298",
+"ir": true,
+"bad": false,
+"tt": "Parrilla Eléctrica Rca Rc2000n Negro 2 hornallas"
+},
+"kozfule-aspiradora-de-mano-5en1": {
+"p": "249",
+"ir": true,
+"bad": false,
+"tt": "Aspiradora de Mano Inalámbrica KOZFULE 5 en 1 para Auto y Hogar, 9000"
+},
+"hervidor-electrico-acero-1-8l": {
+"p": "175",
+"ir": true,
+"bad": false,
+"tt": "Tetera Eléctrica de Acero Inoxidable Hervidor De Agua 1.8 Lt. 1100 W P"
+},
+"cama-perro-mediana-afelpada": {
+"p": "219",
+"ir": true,
+"bad": false,
+"tt": "Cama Para Perro Mediana Afelpada Resistente Cómoda Suave Color Beige D"
+},
+"arenero-cerrado-gato-antiolores": {
+"p": "298",
+"ir": true,
+"bad": false,
+"tt": "Arenero Ear Para Gatos Antiolores Puerta Palita Y Filtro Color Amarill"
+},
+"rascador-poste-gato-53cm": {
+"p": "219",
+"ir": true,
+"bad": false,
+"tt": "Rascador Poste Gato 53cm Gris Sisal Natural Con Juguete"
+},
+"rascador-alfombra-gato-mayana": {
+"p": "144",
+"ir": true,
+"bad": false,
+"tt": "Rascador alfombra para gatos Mayana modelo Y+M+1 beige 50x25 cm"
+},
+"pechera-arnes-perro-gato-con-correa": {
+"p": "89",
+"ir": true,
+"bad": false,
+"tt": "Pechera Arnés Para Perro Y Pechera Arnés Gato Bebé (2-15 Kg) Negro M ("
+},
+"nupec-felino-indoor-3kg": {
+"p": "511",
+"ir": true,
+"bad": false,
+"tt": "Nupec Felino Adulto Indoor Bolsa 3kg Sabor Pollo Salmón y Arroz"
+},
+"panos-entrenadores-perro-100": {
+"p": "191",
+"ir": true,
+"bad": false,
+"tt": "Paños Absorbentes Pañales Tapete Perro Entrenadores 100 Pz Azul/blanco"
+},
+"arco-rascador-masajeador-gato": {
+"p": "207",
+"ir": true,
+"bad": false,
+"tt": "Juguetes Para Gato Masajeador Rascador Arco Auto Con Cepillo Negro Y B"
+},
+"mercado-pago-point-smart-2": {
+"p": "419",
+"ir": true,
+"bad": false,
+"tt": "Terminal Point Smart 2 Con Internet Gratis Pago Con Tarjetas"
+},
+"bascula-comercial-digital-40kg": {
+"p": "363",
+"ir": true,
+"bad": false,
+"tt": "Báscula Comercial Digital de 40 kg Recargable batería 3 Lcd Tecla Tara"
+},
+"freidora-industrial-electrica-6l": {
+"p": "629",
+"ir": true,
+"bad": false,
+"tt": "Freidora Aceite Eléctrica Industrial Acero Inoxidable 6 Lt Plateado 60"
+},
+"guantes-nitrilo-uniseal-100": {
+"p": "199",
+"ir": true,
+"bad": false,
+"tt": "Guantes descartables antideslizantes UniSeal 3.5 grs color azul talle"
+},
+"charolas-barco-carton-antigrasa-250": {
+"p": "298",
+"ir": true,
+"bad": false,
+"tt": "Charolas Barco de Cartón Antigrasa para Comida, Pack de 250 Unidades B"
+},
+"charola-855-carton-ecologico-51": {
+"p": "142",
+"ir": true,
+"bad": false,
+"tt": "Charola 855 Desechable Cartón Ecológico 51 Pzas Compostable Kraft"
+},
+"harina-trigo-hoja-de-plata-10kg": {
+"p": "222",
+"ir": true,
+"bad": false,
+"tt": "Harina de trigo Hoja de plata 10kg"
+},
+"mayonesa-mccormick-limon-1-2kg": {
+"p": "117",
+"ir": true,
+"bad": false,
+"tt": "Mayonesa Con Jugo De Limones Frasco 1.2 Kg Mccormick"
+},
+"omron-x2-basico-baumanometro": {
+"p": "595",
+"ir": true,
+"bad": false,
+"tt": "OMRON X2 Básico – Baumanómetro de Presión Arterial Automático para Bra"
+},
+"beurer-bm27-baumanometro": {
+"p": "524",
+"ir": true,
+"bad": false,
+"tt": "Baumanómetro De Brazo Digital Con Detector De Arritmias BM27 Beurer"
+},
+"farmadar-termometro-infrarrojo-ad802": {
+"p": "173",
+"ir": true,
+"bad": false,
+"tt": "Termómetro Infrarrojo Digital Farmadar Sin Contacto Frontal"
+},
+"sacre-termometro-infrarrojo-ad801": {
+"p": "159",
+"ir": true,
+"bad": false,
+"tt": "Termómetro Infrarrojo Digital Temperatura Medico Corporal Blanco Sacre"
+},
+"beurer-po30-oximetro": {
+"p": "696",
+"ir": true,
+"bad": false,
+"tt": "Oxímetro De Pulso Para Dedo Beurer Po30 Blanco"
+},
+"xignal-md300c2-oximetro": {
+"p": "499",
+"ir": true,
+"bad": false,
+"tt": "Oxímetro de Dedo Xignal MD300C2 Blanco Pantalla OLED Pulso y Oxígeno"
+},
+"jaloma-botiquin-22-piezas": {
+"p": "252",
+"ir": true,
+"bad": false,
+"tt": "Jaloma Botiquín Primeros Auxilios 22 piezas"
+},
+"caja-botiquin-organizadora-just-simple": {
+"p": "220",
+"ir": true,
+"bad": false,
+"tt": "Caja Botiquin Organizadora Primeros Auxilios Portatil MARCA JUST SIMPL"
+},
+"hawkers-one-black-dark": {
+"p": "379",
+"ir": true,
+"bad": false,
+"tt": "Lentes De Sol Hawkers One Black Dark Negro"
+},
+"casio-vintage-aq-230a": {
+"p": "627",
+"ir": true,
+"bad": false,
+"tt": "Reloj Casio vintage plateado unisex AQ-230a-1dmq"
+},
+"casio-mtp-v001d-1b": {
+"p": "654",
+"ir": true,
+"bad": false,
+"tt": "Reloj Casio Quartz Mtpv001 Hombre Acero Full Fondo Negro MTP-V001D-1B"
+},
+"lige-smartwatch-lavanda": {
+"p": "361",
+"ir": true,
+"bad": false,
+"tt": "Reloj inteligente Qualcomm Lige Smartwatch impermeable color lavanda c"
+},
+"bolsa-tote-negra-antirrobo": {
+"p": "379",
+"ir": true,
+"bad": false,
+"tt": "Bolso Tote para Mujer Solannra Negro de Cuero PU con Correa Ajustable"
+},
+"aretes-zirconia-plata-925-4-pares": {
+"p": "129",
+"ir": true,
+"bad": false,
+"tt": "4 Pares Aretes De Zirconia Plata 925 Para Mujer Hombre Moda Plateado"
+},
+"cinturon-vestir-piel-miel": {
+"p": "199",
+"ir": true,
+"bad": false,
+"tt": "Tuxcinturones Cinturón De Vestir Piel Recuperado Medidas Color Miel Li"
+},
+"lentes-polarizados-fotocromaticos": {
+"p": "98",
+"ir": true,
+"bad": false,
+"tt": "Lentes Polarizados Gafas Sol Fotocrómicas Protección Uv Negro"
+}
+}

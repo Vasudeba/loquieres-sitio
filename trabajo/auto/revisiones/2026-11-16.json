@@ -1,0 +1,926 @@
+{
+"ninja-af101": {
+"p": "2,061",
+"ir": true,
+"bad": true,
+"tt": "Ninja Freidora De Aire 4 En 1"
+},
+"oster-ckstaf40wddf": {
+"p": "948",
+"ir": true,
+"bad": false,
+"tt": "Oster Freidora de Aire Digital"
+},
+"ninja-foodi-dz201": {
+"p": "3,899",
+"ir": true,
+"bad": false,
+"tt": "Freidora de Aire Doble Ninja"
+},
+"sony-wh-1000xm5": {
+"p": "4,349",
+"ir": true,
+"bad": false,
+"tt": "Audífonos Sony Wh-1000xm5"
+},
+"jbl-tune-520bt": {
+"p": "649",
+"ir": true,
+"bad": false,
+"tt": "Audífonos Jbl Tune 520bt"
+},
+"soundcore-life-q30": {
+"p": "1,599",
+"ir": true,
+"bad": false,
+"tt": "Audífonos Soundcore Life Q30"
+},
+"loreal-revitalift-acido-hialuronico": {
+"p": "103",
+"ir": true,
+"bad": false,
+"tt": "L'Oréal Revitalift ácido hialurónico sérum"
+},
+"garnier-express-aclara-serum": {
+"p": "124",
+"ir": true,
+"bad": false,
+"tt": "Sérum Garnier Express Aclara"
+},
+"the-ordinary-niacinamide-zinc": {
+"p": "145",
+"ir": true,
+"bad": false,
+"tt": "Sérum The Ordinary Niacinamida Zinc"
+},
+"la-roche-posay-anthelios-uvmune-400": {
+"p": "315",
+"ir": true,
+"bad": false,
+"tt": "La Roche-Posay Anthelios Uv Mune 400"
+},
+"isdin-fusion-water-magic": {
+"p": "745",
+"ir": true,
+"bad": false,
+"tt": "Isdin Fusion Water"
+},
+"eucerin-sun-oil-control-dry-touch": {
+"p": "275",
+"ir": true,
+"bad": false,
+"tt": "Eucerin Control Toque Seco"
+},
+"casio-a158wa-1": {
+"p": "529",
+"ir": true,
+"bad": false,
+"tt": "Reloj Casio Vintage A158wa"
+},
+"timex-weekender-38": {
+"p": "1,049",
+"ir": true,
+"bad": false,
+"tt": "Reloj Timex Weekender 38mm"
+},
+"ariana-grande-cloud-edp": {
+"p": "973",
+"ir": true,
+"bad": false,
+"tt": "Perfume Ariana Grande Cloud EDP"
+},
+"carolina-herrera-good-girl-edp": {
+"p": "1,880",
+"ir": true,
+"bad": false,
+"tt": "Perfume Carolina Herrera Good Girl"
+},
+"armani-acqua-di-gio-edt": {
+"p": "1,599",
+"ir": true,
+"bad": false,
+"tt": "Perfume Acqua di Giò Armani"
+},
+"momovida-bebedero-2-2l": {
+"p": "658",
+"ir": true,
+"bad": false,
+"tt": "Bebedero Para Gatos 2.2L"
+},
+"oneisall-pfd-002-pro": {
+"p": "1,095",
+"ir": true,
+"bad": false,
+"tt": "Comedero Automático Oneisall PFD-002 PRO"
+},
+"dakuly-comedero-wifi-4l": {
+"p": "695",
+"ir": true,
+"bad": false,
+"tt": "Comedero Automático Dakuly"
+},
+"samsung-galaxy-a17-256gb": {
+"p": "4,919",
+"ir": true,
+"bad": false,
+"tt": "Samsung Galaxy A17 256"
+},
+"xiaomi-poco-m7-256gb": {
+"p": "3,779",
+"ir": true,
+"bad": false,
+"tt": "Xiaomi Poco M7 256"
+},
+"motorola-moto-g06-256gb": {
+"p": "3,451",
+"ir": true,
+"bad": false,
+"tt": "Moto G06 256"
+},
+"honor-x5c-plus-256gb": {
+"p": "3,129",
+"ir": true,
+"bad": false,
+"tt": "Honor X5C Plus 256"
+},
+"xiaomi-poco-x8-pro-256gb": {
+"p": "7,999",
+"ir": true,
+"bad": false,
+"tt": "Xiaomi Poco X8 Pro"
+},
+"samsung-galaxy-s26-ultra-512gb": {
+"p": "26,367",
+"ir": true,
+"bad": false,
+"tt": "Samsung Galaxy S26 Ultra 512"
+},
+"apple-iphone-18-pro-max-256gb": {
+"p": "31,999",
+"ir": true,
+"bad": false,
+"tt": "Apple iPhone 18 Pro Max 256"
+},
+"nintendo-switch-2": {
+"p": "10,719",
+"ir": true,
+"bad": false,
+"tt": "Consola Nintendo Switch 2"
+},
+"playstation-5-slim-digital": {
+"p": "18,000",
+"ir": true,
+"bad": false,
+"tt": "PlayStation 5 Slim Digital"
+},
+"xbox-series-s-512gb": {
+"p": "9,599",
+"ir": true,
+"bad": false,
+"tt": "Xbox Series S 512gb"
+},
+"control-dualsense-ps5-blanco": {
+"p": "1,046",
+"ir": true,
+"bad": false,
+"tt": "Control Dualsense Ps5 Blanco"
+},
+"ea-sports-fc-27-xbox": {
+"p": "1,027",
+"ir": true,
+"bad": false,
+"tt": "Ea Sports Fc 27 Xbox"
+},
+"mario-kart-8-deluxe-switch": {
+"p": "779",
+"ir": true,
+"bad": false,
+"tt": "Mario Kart 8 Deluxe Nintendo Switch"
+},
+"donkey-kong-bananza-switch-2": {
+"p": "1,145",
+"ir": true,
+"bad": false,
+"tt": "Donkey Kong Bananza Switch 2"
+},
+"lattafa-yara-edp-100": {
+"p": "497",
+"ir": true,
+"bad": false,
+"tt": "Lattafa Yara 100 Ml"
+},
+"lattafa-yara-moi-edp-100": {
+"p": "398",
+"ir": true,
+"bad": false,
+"tt": "Lattafa Yara Moi"
+},
+"lattafa-yara-tous-edp-100": {
+"p": "348",
+"ir": true,
+"bad": false,
+"tt": "Lattafa Yara Tous"
+},
+"armaf-club-de-nuit-intense-man-200": {
+"p": "855",
+"ir": true,
+"bad": false,
+"tt": "Armaf Club De Nuit Intense Man 200"
+},
+"rasasi-hawas-for-him-100": {
+"p": "589",
+"ir": true,
+"bad": false,
+"tt": "Rasasi Hawas For Him"
+},
+"afnan-9pm-edp-100": {
+"p": "473",
+"ir": true,
+"bad": false,
+"tt": "Afnan 9 Pm 100ml"
+},
+"armaf-odyssey-mandarin-sky-100": {
+"p": "469",
+"ir": true,
+"bad": false,
+"tt": "Armaf Odyssey Mandarin Sky"
+},
+"nautica-voyage-edt-200": {
+"p": "368",
+"ir": true,
+"bad": false,
+"tt": "Voyage Nautica"
+},
+"halloween-man-hero-edt-125": {
+"p": "603",
+"ir": true,
+"bad": false,
+"tt": "Halloween Man Hero 125ml"
+},
+"halloween-man-x-edt-125": {
+"p": "709",
+"ir": true,
+"bad": false,
+"tt": "Halloween Man X 125ml"
+},
+"paris-hilton-edp-100": {
+"p": "425",
+"ir": true,
+"bad": false,
+"tt": "Perfume Paris Hilton 100ml"
+},
+"lbel-bleu-glacial-100": {
+"p": "253",
+"ir": true,
+"bad": false,
+"tt": "L'bel Bleu Glacial"
+},
+"lbel-fleur-fresco-50": {
+"p": "208",
+"ir": true,
+"bad": false,
+"tt": "L'bel Fleur Fresco"
+},
+"cyzone-sweet-black-intense-50": {
+"p": "140",
+"ir": true,
+"bad": false,
+"tt": "Cyzone Sweet Black Intense"
+},
+"azzaro-most-wanted-intense-100": {
+"p": "934",
+"ir": true,
+"bad": false,
+"tt": "Azzaro The Most Wanted Intense"
+},
+"sol-de-janeiro-cheirosa-40-90": {
+"p": "859",
+"ir": true,
+"bad": true,
+"tt": "Sol De Janeiro Brazilian Crush 40"
+},
+"victorias-secret-bare-vanilla-shimmer-250": {
+"p": "389",
+"ir": true,
+"bad": false,
+"tt": "Bare Vanilla Shimmer Victoria's Secret"
+},
+"victorias-secret-pure-seduction-250": {
+"p": "389",
+"ir": true,
+"bad": false,
+"tt": "Victoria's Secret Pure Seduction"
+},
+"ariana-grande-cloud-body-mist-236": {
+"p": "169",
+"ir": true,
+"bad": false,
+"tt": "Body Mist Cloud Ariana Grande 236ml"
+},
+"jean-paul-gaultier-le-male-elixir-200": {
+"p": "3,999",
+"ir": true,
+"bad": false,
+"tt": "Jean Paul Gaultier Le Male Elixir 200"
+},
+"dior-sauvage-edt-200": {
+"p": "3,081",
+"ir": true,
+"bad": false,
+"tt": "Dior Sauvage EDT 200ml"
+},
+"lattafa-khamrah-qahwa-100": {
+"p": "561",
+"ir": true,
+"bad": false,
+"tt": "Khamrah Qahwa 100"
+},
+"maybelline-superstay-matte-ink": {
+"p": "104",
+"ir": true,
+"bad": false,
+"tt": "Maybelline SuperStay Matte Ink"
+},
+"maybelline-superstay-lumi-matte": {
+"p": "149",
+"ir": true,
+"bad": false,
+"tt": "Maybelline Super Stay Lumi Matte"
+},
+"maybelline-teddy-tint": {
+"p": "133",
+"ir": true,
+"bad": false,
+"tt": "Maybelline Super Stay Teddy Tint"
+},
+"maybelline-superlock-gel-cejas": {
+"p": "121",
+"ir": true,
+"bad": false,
+"tt": "Maybelline Superlock Gel Para Cejas"
+},
+"yuya-mascara-10-aceites": {
+"p": "122",
+"ir": true,
+"bad": false,
+"tt": "Yuya máscara de pestañas 10 aceites"
+},
+"cerave-gel-limpieza-454": {
+"p": "240",
+"ir": true,
+"bad": false,
+"tt": "CeraVe Gel De Limpieza"
+},
+"loreal-elvive-oleo-extraordinario-100": {
+"p": "95",
+"ir": true,
+"bad": false,
+"tt": "L'Oréal Elvive Óleo Extraordinario"
+},
+"revlon-secadora-frizz-iones-1875w": {
+"p": "461",
+"ir": true,
+"bad": false,
+"tt": "Secadora Revlon Control De Frizz"
+},
+"oster-licuadora-vidrio-blstkag": {
+"p": "599",
+"ir": true,
+"bad": false,
+"tt": "Licuadora Oster vidrio"
+},
+"ninja-licuadora-profesional-plus-bn701": {
+"p": "2,149",
+"ir": true,
+"bad": false,
+"tt": "Licuadora Ninja Profesional Plus BN701"
+},
+"mirage-microondas-mwd020e": {
+"p": "1,370",
+"ir": true,
+"bad": false,
+"tt": "Microondas Mirage Mwd020e"
+},
+"mirage-boiler-de-paso-flux-6l": {
+"p": "1,249",
+"ir": true,
+"bad": false,
+"tt": "Boiler De Paso Mirage"
+},
+"oster-plancha-vapor-gcstbs5051": {
+"p": "307",
+"ir": true,
+"bad": false,
+"tt": "Plancha de Vapor Oster"
+},
+"rca-parrilla-electrica-rc2000n": {
+"p": "278",
+"ir": true,
+"bad": false,
+"tt": "Parrilla Eléctrica Rca Rc2000n"
+},
+"kozfule-aspiradora-de-mano-5en1": {
+"p": "239",
+"ir": true,
+"bad": false,
+"tt": "Aspiradora de Mano KOZFULE 5 en 1"
+},
+"hervidor-electrico-acero-1-8l": {
+"p": "163",
+"ir": true,
+"bad": false,
+"tt": "Hervidor eléctrico acero"
+},
+"cama-perro-mediana-afelpada": {
+"p": "219",
+"ir": true,
+"bad": false,
+"tt": "Cama Para Perro Mediana Afelpada"
+},
+"arenero-cerrado-gato-antiolores": {
+"p": "298",
+"ir": true,
+"bad": false,
+"tt": "Arenero Gatos Antiolores"
+},
+"rascador-poste-gato-53cm": {
+"p": "212",
+"ir": true,
+"bad": false,
+"tt": "Rascador Poste Gato 53cm"
+},
+"rascador-alfombra-gato-mayana": {
+"p": "167",
+"ir": true,
+"bad": false,
+"tt": "Rascador alfombra gatos Mayana"
+},
+"nupec-felino-indoor-3kg": {
+"p": "510",
+"ir": true,
+"bad": false,
+"tt": "Nupec Felino Adulto Indoor 3kg"
+},
+"panos-entrenadores-perro-100": {
+"p": "191",
+"ir": true,
+"bad": false,
+"tt": "Paños entrenadores perro"
+},
+"arco-rascador-masajeador-gato": {
+"p": "199",
+"ir": true,
+"bad": false,
+"tt": "Masajeador Rascador Arco gato"
+},
+"mercado-pago-point-smart-2": {
+"p": "379",
+"ir": true,
+"bad": false,
+"tt": "Terminal Point Smart 2"
+},
+"bascula-comercial-digital-40kg": {
+"p": "378",
+"ir": true,
+"bad": false,
+"tt": "Báscula Comercial Digital 40 kg"
+},
+"freidora-industrial-electrica-6l": {
+"p": "799",
+"ir": true,
+"bad": false,
+"tt": "Freidora Eléctrica Industrial"
+},
+"guantes-nitrilo-uniseal-100": {
+"p": "204",
+"ir": true,
+"bad": false,
+"tt": "Guantes UniSeal"
+},
+"charolas-barco-carton-antigrasa-250": {
+"p": "369",
+"ir": true,
+"bad": false,
+"tt": "Charolas Barco Cartón Antigrasa"
+},
+"charola-855-carton-ecologico-51": {
+"p": "137",
+"ir": true,
+"bad": false,
+"tt": "Charola 855 Cartón Ecológico"
+},
+"harina-trigo-hoja-de-plata-10kg": {
+"p": "218",
+"ir": true,
+"bad": false,
+"tt": "Harina de trigo Hoja de plata 10kg"
+},
+"mayonesa-mccormick-limon-1-2kg": {
+"p": "117",
+"ir": true,
+"bad": false,
+"tt": "Mayonesa McCormick limón 1.2 Kg"
+},
+"beurer-bm27-baumanometro": {
+"p": "509",
+"ir": true,
+"bad": false,
+"tt": "Baumanómetro Beurer BM27"
+},
+"sacre-termometro-infrarrojo-ad801": {
+"p": "159",
+"ir": true,
+"bad": false,
+"tt": "Termómetro Infrarrojo Sacré"
+},
+"beurer-po30-oximetro": {
+"p": "645",
+"ir": true,
+"bad": false,
+"tt": "Oxímetro Beurer Po30"
+},
+"xignal-md300c2-oximetro": {
+"p": "431",
+"ir": true,
+"bad": false,
+"tt": "Oxímetro Xignal MD300C2"
+},
+"jaloma-botiquin-22-piezas": {
+"p": "258",
+"ir": true,
+"bad": false,
+"tt": "Jaloma Botiquín 22 piezas"
+},
+"caja-botiquin-organizadora-just-simple": {
+"p": "205",
+"ir": true,
+"bad": false,
+"tt": "Caja Botiquin Organizadora"
+},
+"hawkers-one-black-dark": {
+"p": "339",
+"ir": true,
+"bad": false,
+"tt": "Lentes de sol Hawkers One Black Dark"
+},
+"casio-vintage-aq-230a": {
+"p": "627",
+"ir": true,
+"bad": false,
+"tt": "Reloj Casio vintage AQ-230a"
+},
+"casio-mtp-v001d-1b": {
+"p": "717",
+"ir": true,
+"bad": false,
+"tt": "Reloj Casio Mtpv001"
+},
+"lige-smartwatch-lavanda": {
+"p": "287",
+"ir": true,
+"bad": false,
+"tt": "Lige Smartwatch lavanda"
+},
+"bolsa-tote-negra-antirrobo": {
+"p": "292",
+"ir": true,
+"bad": false,
+"tt": "Bolso Tote Solannra Negro"
+},
+"aretes-zirconia-plata-925-4-pares": {
+"p": "129",
+"ir": true,
+"bad": false,
+"tt": "Aretes Zirconia Plata 925"
+},
+"cinturon-vestir-piel-miel": {
+"p": "199",
+"ir": true,
+"bad": false,
+"tt": "Tuxcinturones Cinturón De Vestir"
+},
+"lentes-polarizados-fotocromaticos": {
+"p": "94",
+"ir": true,
+"bad": false,
+"tt": "Lentes Polarizados Fotocrómicos"
+},
+"lattafa-khamrah-edp-100": {
+"p": "579",
+"ir": true,
+"bad": false,
+"tt": "Lattafa Khamrah 100 ml"
+},
+"gta-vi-ps5": {
+"p": "1,699",
+"ir": true,
+"bad": false,
+"tt": "Grand Theft Auto VI GTA VI PS5"
+},
+"xiaomi-redmi-note-15-128gb": {
+"p": "4,299",
+"ir": true,
+"bad": false,
+"tt": "Xiaomi Redmi Note 15 128"
+},
+"bebedero-acero-inoxidable-2l": {
+"p": "605",
+"ir": true,
+"bad": false,
+"tt": "Bebedero Automático Acero Inoxidable 2l WF240"
+},
+"omron-x2-basico-baumanometro": {
+"p": "898",
+"ir": true,
+"bad": false,
+"tt": "Omron HEM-7121J baumanómetro"
+},
+"seiko-5-sports-srpk89": {
+"p": "",
+"ir": false,
+"bad": true,
+"tt": "Seiko 5 Sports SRPK89"
+},
+"sol-de-janeiro-cheirosa-68-240": {
+"p": "",
+"ir": false,
+"bad": true,
+"tt": "Sol de Janeiro Cheirosa 68"
+},
+"farmadar-termometro-infrarrojo-ad802": {
+"p": "",
+"ir": false,
+"bad": true,
+"tt": "Termómetro Farmadar AD-802"
+},
+"pechera-arnes-perro-gato-con-correa": {
+"p": "",
+"ir": false,
+"bad": true,
+"tt": "Pechera arnés perro gato"
+},
+"arbol-navidad-solnow-180cm": {
+"p": "597",
+"ir": true,
+"bad": false,
+"tt": "Árbol de Navidad Solnow 1.8 m con 650 ramas"
+},
+"cortina-luces-led-300-3x3-2pz": {
+"p": "145",
+"ir": true,
+"bad": false,
+"tt": "Cortina de luces LED 3 × 3 m, 300 LED, 2 piezas, USB"
+},
+"luces-navidad-vkfgty-50m-500led": {
+"p": "230",
+"ir": true,
+"bad": false,
+"tt": "Serie de luces de Navidad VKFGTY 50 m, 500 LED, 8 modos"
+},
+"mesa-plegable-180m-portafolio": {
+"p": "629",
+"ir": true,
+"bad": false,
+"tt": "Mesa plegable blanca 1.80 m tipo portafolio"
+},
+"espejo-led-touch-bano-vunesta": {
+"p": "198",
+"ir": true,
+"bad": false,
+"tt": "Espejo de pared con luz LED touch y 3 tonos de luz"
+},
+"sabanas-matrimonial-cuory-3000-hilos": {
+"p": "175",
+"ir": true,
+"bad": false,
+"tt": "Juego de sábanas matrimonial Cuory línea 3000, microfibra"
+},
+"recipientes-hermeticos-24-pz-raganet": {
+"p": "349",
+"ir": true,
+"bad": false,
+"tt": "Recipientes herméticos de plástico, 24 piezas"
+},
+"recipientes-vidrio-hermeticos-5-pz-raganet": {
+"p": "229",
+"ir": true,
+"bad": false,
+"tt": "Recipientes herméticos de vidrio, 5 piezas"
+},
+"ganchos-terciopelo-50-cuory": {
+"p": "430",
+"ir": true,
+"bad": false,
+"tt": "Ganchos de terciopelo antideslizantes Cuory, 50 piezas"
+},
+"xiaomi-redmi-buds-6-play": {
+"p": "399",
+"ir": true,
+"bad": false,
+"tt": "Audífonos Xiaomi Redmi Buds 6 Play"
+},
+"anker-soundcore-p30i": {
+"p": "494",
+"ir": true,
+"bad": false,
+"tt": "Audífonos Anker Soundcore P30i con cancelación de ruido"
+},
+"jbl-vibe-beam-2": {
+"p": "699",
+"ir": true,
+"bad": false,
+"tt": "Audífonos JBL Vibe Beam 2 con cancelación de ruido"
+},
+"sony-wh-ch520": {
+"p": "593",
+"ir": true,
+"bad": false,
+"tt": "Audífonos de diadema Sony WH-CH520"
+},
+"amazon-echo-dot-5": {
+"p": "959",
+"ir": true,
+"bad": false,
+"tt": "Bocina inteligente Amazon Echo Dot 5ª generación con Alexa"
+},
+"roku-streaming-stick-3840": {
+"p": "699",
+"ir": true,
+"bad": false,
+"tt": "Roku Streaming Stick (3840) con control de voz"
+},
+"starlink-mini": {
+"p": "2,099",
+"ir": true,
+"bad": false,
+"tt": "Kit de internet satelital Starlink Mini"
+},
+"regulador-koblenz-rs-1410": {
+"p": "353",
+"ir": true,
+"bad": false,
+"tt": "Regulador de voltaje Koblenz RS-1410, 8 contactos"
+},
+"soporte-tv-articulado-14-55": {
+"p": "177",
+"ir": true,
+"bad": false,
+"tt": "Soporte de pared articulado para TV de 14\" a 55\""
+},
+"mouse-inalambrico-silencioso-recargable": {
+"p": "82",
+"ir": true,
+"bad": false,
+"tt": "Mouse inalámbrico silencioso recargable, Bluetooth y 2.4 G"
+},
+"power-bank-1hora-20000mah": {
+"p": "319",
+"ir": true,
+"bad": false,
+"tt": "Batería externa 1Hora 20,000 mAh con carga rápida 22.5 W"
+},
+"birdman-creatina-450g": {
+"p": "335",
+"ir": true,
+"bad": false,
+"tt": "Creatina monohidratada Birdman 450 g sin sabor"
+},
+"empower-whey-pro-2-2kg": {
+"p": "298",
+"ir": true,
+"bad": false,
+"tt": "Proteína Empower Nutrition Whey Pro 2.27 kg"
+},
+"birdman-fitmingo-proteina-vegana-510g": {
+"p": "535",
+"ir": true,
+"bad": false,
+"tt": "Proteína vegana Birdman Fitmingo 510 g"
+},
+"new-balance-530": {
+"p": "599",
+"ir": true,
+"bad": false,
+"tt": "Tenis New Balance 530"
+},
+"tapete-yoga-muuk-8mm": {
+"p": "209",
+"ir": true,
+"bad": false,
+"tt": "Tapete de yoga Muuk de 8 mm"
+},
+"step-aerobics-raganet": {
+"p": "314",
+"ir": true,
+"bad": false,
+"tt": "Step para aerobics con 2 alturas"
+},
+"mancuernas-lawuto-15kg": {
+"p": "707",
+"ir": true,
+"bad": false,
+"tt": "Juego de mancuernas ajustables Lawuto 15 kg con barra"
+},
+"casa-campana-4-personas-raganet": {
+"p": "413",
+"ir": true,
+"bad": false,
+"tt": "Casa de campaña para 3–4 personas, impermeable"
+},
+"huggies-supreme-toallitas-12-pack": {
+"p": "439",
+"ir": true,
+"bad": false,
+"tt": "Toallitas húmedas Huggies Supreme, 12 paquetes de 80"
+},
+"banera-plegable-bebe-raganet": {
+"p": "579",
+"ir": true,
+"bad": false,
+"tt": "Bañera plegable para bebé con cojín y termómetro"
+},
+"cangurera-portabebe-raganet": {
+"p": "339",
+"ir": true,
+"bad": false,
+"tt": "Cangurera portabebé Raganet con asiento, 4 posiciones"
+},
+"biberon-evenflo-advanced-270ml": {
+"p": "231",
+"ir": true,
+"bad": false,
+"tt": "Biberón Evenflo Advanced 270 ml, flujo medio"
+},
+"barbie-casa-resbaladilla-jnt90": {
+"p": "1,500",
+"ir": true,
+"bad": false,
+"tt": "Casa de juego Barbie con resbaladilla (JNT90)"
+},
+"lego-speed-champions-delorean-77256": {
+"p": "490",
+"ir": true,
+"bad": false,
+"tt": "LEGO Speed Champions Máquina del tiempo de Volver al futuro 77256"
+},
+"mega-bloks-60-piezas-dch55": {
+"p": "153",
+"ir": true,
+"bad": false,
+"tt": "Bloques Mega Bloks clásicos, 60 piezas"
+},
+"pizarron-blanco-magnetico-90x60": {
+"p": "274",
+"ir": true,
+"bad": false,
+"tt": "Pizarrón blanco magnético 90 × 60 cm con 4 marcadores"
+},
+"trampolin-infantil-140cm-raganet": {
+"p": "597",
+"ir": true,
+"bad": false,
+"tt": "Trampolín infantil de 1.40 m con red de seguridad"
+},
+"montable-electrico-buggy-control-remoto": {
+"p": "2,999",
+"ir": true,
+"bad": false,
+"tt": "Carrito montable eléctrico tipo buggy con control remoto"
+},
+"arrancador-energyark-compresor": {
+"p": "732",
+"ir": true,
+"bad": false,
+"tt": "Arrancador de batería EnergyArk con compresor de aire y linterna"
+},
+"compresor-aire-inalambrico-bupmova": {
+"p": "298",
+"ir": true,
+"bad": false,
+"tt": "Compresor de aire inalámbrico Bupmova 150 PSI"
+},
+"cargador-bateria-12v-brpom-ml163": {
+"p": "144",
+"ir": true,
+"bad": false,
+"tt": "Cargador inteligente de batería 12 V BRPOM ML163"
+},
+"focos-led-punkzz-h4": {
+"p": "189",
+"ir": true,
+"bad": false,
+"tt": "Kit de focos LED delanteros PUNKZZ de 4 caras (H4, H13, 9004, 9007)"
+},
+"fundas-asientos-auto-9-piezas": {
+"p": "258",
+"ir": true,
+"bad": false,
+"tt": "Fundas universales para 5 asientos de auto, 9 piezas"
+},
+"castrol-edge-5w30-4-73l": {
+"p": "1,089",
+"ir": true,
+"bad": false,
+"tt": "Aceite sintético Castrol Edge 5W-30, 4.73 L"
+}
+}

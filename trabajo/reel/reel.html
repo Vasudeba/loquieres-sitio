@@ -1,0 +1,108 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+*{margin:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#0f4f42;font-family:'Inter',sans-serif;color:#fff}
+.s{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:0 90px;opacity:0}
+.big{font:800 132px/1.0 'Inter Display','Inter',sans-serif;letter-spacing:-.02em}
+.mid{font:800 92px/1.05 'Inter Display','Inter',sans-serif;letter-spacing:-.01em}
+.sm{font:600 50px/1.3 'Inter',sans-serif;color:#d7ece6}
+.k{font:800 40px 'Inter',sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#ffb31a}
+.or{color:#ff944a}
+.brand{position:absolute;top:110px;left:90px;display:flex;align-items:center;gap:20px;font:800 54px 'Inter Display','Inter',sans-serif}
+.line{display:block}
+/* escena 3 */
+.vs{display:flex;align-items:center;justify-content:space-between;margin:50px 0 40px}
+.tile{width:380px;height:380px;border-radius:60px;background:#e9f1ee;display:grid;place-items:center}
+.vsb{font:900 110px 'Inter Display','Inter',sans-serif;color:#ff944a}
+.names{display:flex;justify-content:space-between;font:800 54px 'Inter Display','Inter',sans-serif;margin-bottom:40px}
+.names span{width:380px;text-align:center}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:22px}
+.cell{background:rgba(255,255,255,.1);border-radius:26px;padding:24px 28px;font:700 46px/1.15 'Inter',sans-serif;text-align:center}
+.cell small{display:block;font:600 30px 'Inter';color:#9fd3c3;margin-bottom:6px;text-transform:uppercase;letter-spacing:.06em}
+.cell.win{background:#ffb31a;color:#1f1400}.cell.win small{color:#5a3d00}
+/* escena 4 */
+.chip{display:flex;align-items:center;gap:28px;background:rgba(255,255,255,.1);border-radius:30px;padding:14px 30px 14px 14px;margin:14px 0;font:800 54px 'Inter Display','Inter',sans-serif}
+.chip .ic{width:96px;height:96px;border-radius:24px;background:#e9f1ee;display:grid;place-items:center;flex:none}
+.chip.o .ic{background:#ffb31a}
+.more{display:flex;align-items:center;gap:26px;margin-top:40px;font:900 96px 'Inter Display','Inter',sans-serif;color:#ff944a}
+/* escena 5 */
+.cta{align-items:center;text-align:center}
+.cta .logo{margin-bottom:50px}
+.btn{margin-top:70px;background:#ffb31a;color:#1f1400;font:800 62px 'Inter';padding:36px 60px;border-radius:999px}
+.handle{margin-top:50px;font:700 56px 'Inter';color:#d7ece6}
+.bar{position:absolute;left:0;bottom:0;height:22px;background:#ffb31a;width:0}
+</style></head><body>
+<div class="brand" id="brand"><svg width="72" height="72" viewBox="0 0 32 32"><circle cx="16" cy="16" r="12" fill="none" stroke="#fff" stroke-width="3"/><circle cx="16" cy="16" r="4.6" fill="#ffb31a"/></svg>Lo quieres</div>
+
+<div class="s" id="s1">
+  <div class="mid"><span class="line" id="s1a">¿Compraste algo en línea…</span></div>
+  <div class="mid or" style="margin-top:50px"><span class="line" id="s1b">y no era lo que esperabas?</span></div>
+</div>
+
+<div class="s" id="s2">
+  <div class="big"><span class="line" id="s2a">Antes de</span><span class="line" id="s2b">comprar,</span></div>
+  <div class="big or" style="font-size:190px;margin-top:30px" id="s2c">compara.</div>
+</div>
+
+<div class="s" id="s3">
+  <div class="k" id="s3k">Freidoras de aire</div>
+  <div class="vs"><div class="tile" id="t1">%%FREIDORA%%</div><div class="vsb" id="vsb">VS</div><div class="tile" id="t2">%%FREIDORA%%</div></div>
+  <div class="names" id="nm"><span>Ninja AF101</span><span>Oster 4 L</span></div>
+  <div class="row" id="r1"><div class="cell"><small>Capacidad</small>3.8 L</div><div class="cell win"><small>Capacidad</small>4 L</div></div>
+  <div class="row" id="r2"><div class="cell"><small>Ventana</small>No</div><div class="cell win"><small>Ventana</small>Con luz</div></div>
+  <div class="row" id="r3"><div class="cell win"><small>Lavavajillas</small>Sí</div><div class="cell"><small>Ideal para</small>2 a 4</div></div>
+</div>
+
+<div class="s" id="s4">
+  <div class="k" id="s4k" style="line-height:1.35">Comparo productos de Mercado Libre México</div>
+  <div class="mid" id="s4t" style="margin:26px 0 40px">para que compres a la primera:</div>
+  %%CHIPS%%
+  <div class="more" id="s4m">%%CART%%<span>…y mucho más</span></div>
+</div>
+
+<div class="s cta" id="s5">
+  <svg class="logo" id="lg" width="300" height="300" viewBox="0 0 32 32"><circle cx="16" cy="16" r="12" fill="none" stroke="#fff" stroke-width="3"/><circle cx="16" cy="16" r="4.6" fill="#ffb31a"/></svg>
+  <div class="big" id="s5t">Lo quieres</div>
+  <div class="sm" style="margin-top:24px" id="s5s">Compara antes de comprar en Mercado Libre</div>
+  <div class="btn" id="s5b">Enlace en el perfil</div>
+  <div class="handle" id="s5h">@loquieres_mx · loquieres.netlify.app</div>
+</div>
+<div class="bar" id="bar"></div>
+<script>
+const $=id=>document.getElementById(id);
+const cl=(x)=>Math.max(0,Math.min(1,x));
+const eo=(x)=>1-Math.pow(1-cl(x),3);
+const back=(x)=>{x=cl(x);const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const S=[[0,3.2],[3.2,6.6],[6.6,10.8],[10.8,14.6],[14.6,18]];
+const TOTAL=18;
+function fadeIO(t,a,b){return cl((t-a)/0.25)*cl((b-t)/0.25)}
+function up(el,p,d=80){el.style.opacity=cl(p*1.4);el.style.transform=`translateY(${(1-eo(p))*d}px)`}
+window.render=function(t){
+  S.forEach(([a,b],i)=>{$('s'+(i+1)).style.opacity=(i===4&&t>=a)?cl((t-a)/0.25):fadeIO(t,a,b)});
+  $('brand').style.opacity=t<14.6?1:cl((15-t)/0.3);
+  $('bar').style.width=(t/TOTAL*100)+'%';
+  // 1
+  up($('s1a'),(t-0.2)/0.6); up($('s1b'),(t-1.3)/0.6);
+  // 2
+  let a=S[1][0]; up($('s2a'),(t-a-0.1)/0.5); up($('s2b'),(t-a-0.4)/0.5);
+  const p=back((t-a-1.0)/0.6); $('s2c').style.opacity=cl((t-a-1.0)/0.2); $('s2c').style.transform=`scale(${0.4+0.6*p})`; $('s2c').style.transformOrigin='left center';
+  // 3
+  a=S[2][0]; up($('s3k'),(t-a-0.1)/0.5,40);
+  $('t1').style.transform=`translateX(${(1-eo((t-a-0.2)/0.6))*-700}px)`;
+  $('t2').style.transform=`translateX(${(1-eo((t-a-0.2)/0.6))*700}px)`;
+  $('vsb').style.transform=`scale(${back((t-a-0.7)/0.5)})`;
+  up($('nm'),(t-a-0.9)/0.5,40);
+  up($('r1'),(t-a-1.5)/0.5,60); up($('r2'),(t-a-2.3)/0.5,60); up($('r3'),(t-a-3.1)/0.5,60);
+  // 4
+  a=S[3][0]; up($('s4k'),(t-a-0.1)/0.5,40); up($('s4t'),(t-a-0.3)/0.5,60);
+  for(let i=0;i<6;i++){const c=$('c'+i),q=eo((t-a-0.8-0.22*i)/0.45);c.style.opacity=cl((t-a-0.8-0.22*i)/0.2);c.style.transform=`translateX(${(1-q)*(i%2?600:-600)}px)`}
+  $('s4m').style.opacity=cl((t-a-2.3)/0.2); $('s4m').style.transform=`scale(${back((t-a-2.3)/0.5)})`; $('s4m').style.transformOrigin='left center';
+  // 5
+  a=S[4][0];
+  $('lg').style.transform=`scale(${back((t-a-0.1)/0.6)}) rotate(${(1-eo((t-a-0.1)/0.8))*-90}deg)`;
+  up($('s5t'),(t-a-0.5)/0.5); up($('s5s'),(t-a-0.8)/0.5,40);
+  const pulse=t-a>1.6?1+0.04*Math.sin((t-a-1.6)*6):back((t-a-1.1)/0.5);
+  $('s5b').style.transform=`scale(${pulse})`; $('s5b').style.opacity=cl((t-a-1.1)/0.2);
+  up($('s5h'),(t-a-1.5)/0.5,30);
+};
+render(0);
+</script></body></html>

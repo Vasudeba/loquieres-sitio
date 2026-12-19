@@ -1,0 +1,1 @@
+const b=[...document.querySelectorAll('div[role=button],button')].find(x=>['Enviar mensaje','Mensaje'].includes(x.innerText.trim()));b?(b.click(),'click'):'no btn'

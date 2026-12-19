@@ -1,0 +1,4410 @@
+{
+ "ninja-af101": {
+  "corto": "Ninja AF101",
+  "nombre": "Ninja Air Fryer AF101 de 3.8 L",
+  "sub": "freidoras-de-aire",
+  "sub_nombre": "Freidoras de aire",
+  "cat": "electro",
+  "cat_nombre": "Electrodomésticos y audio",
+  "cat_url": "categoria-electrodomesticos-y-electronicos.html",
+  "url": "producto-ninja-af101.html",
+  "precio": "",
+  "rating": "",
+  "opiniones": "",
+  "destacados": [
+   "3.8 L",
+   "1550 W",
+   "4 funciones"
+  ],
+  "agotado": true
+ },
+ "oster-ckstaf40wddf": {
+  "corto": "Oster DiamondForce 4 L",
+  "nombre": "Oster Freidora de Aire Digital DiamondForce de 4 L (CKSTAF40WDDF)",
+  "sub": "freidoras-de-aire",
+  "sub_nombre": "Freidoras de aire",
+  "cat": "electro",
+  "cat_nombre": "Electrodomésticos y audio",
+  "cat_url": "categoria-electrodomesticos-y-electronicos.html",
+  "url": "producto-oster-ckstaf40wddf.html",
+  "precio": "999",
+  "rating": "",
+  "opiniones": "",
+  "destacados": [
+   "4 L",
+   "Ventana con luz",
+   "10 programas"
+  ],
+  "agotado": false
+ },
+ "ninja-foodi-dz201": {
+  "corto": "Ninja Foodi DZ201",
+  "nombre": "Ninja Foodi DZ201 de 7.6 L con dos canastillas",
+  "sub": "freidoras-de-aire",
+  "sub_nombre": "Freidoras de aire",
+  "cat": "electro",
+  "cat_nombre": "Electrodomésticos y audio",
+  "cat_url": "categoria-electrodomesticos-y-electronicos.html",
+  "url": "producto-ninja-foodi-dz201.html",
+  "precio": "3,749",
+  "rating": "",
+  "opiniones": "",
+  "destacados": [
+   "7.6 L",
+   "2 canastillas",
+   "1690 W"
+  ],
+  "agotado": false
+ },
+ "sony-wh-1000xm5": {
+  "corto": "Sony WH-1000XM5",
+  "nombre": "Sony WH-1000XM5",
+  "sub": "audifonos-inalambricos",
+  "sub_nombre": "Audífonos inalámbricos",
+  "cat": "electro",
+  "cat_nombre": "Electrodomésticos y audio",
+  "cat_url": "categoria-electrodomesticos-y-electronicos.html",
+  "url": "producto-sony-wh-1000xm5.html",
+  "precio": "4,699",
+  "rating": "",
+  "opiniones": "",
+  "destacados": [
+   "Cancelación de ruido",
+   "30 h",
+   "Multipunto"
+  ],
+  "agotado": false
+ },
+ "jbl-tune-520bt": {
+  "corto": "JBL Tune 520BT",
+  "nombre": "JBL Tune 520BT",
+  "sub": "audifonos-inalambricos",
+  "sub_nombre": "Audífonos inalámbricos",
+  "cat": "electro",
+  "cat_nombre": "Electrodomésticos y audio",
+  "cat_url": "categoria-electrodomesticos-y-electronicos.html",
+  "url": "producto-jbl-tune-520bt.html",
+  "precio": "410",
+  "rating": "",
+  "opiniones": "",
+  "destacados": [
+   "57 h",
+   "Bluetooth 5.3",
+   "Multipunto"
+  ],
+  "agotado": false
+ },
+ "soundcore-life-q30": {
+  "corto": "Soundcore Life Q30",
+  "nombre": "Soundcore Life Q30",
+  "sub": "audifonos-inalambricos",
+  "sub_nombre": "Audífonos inalámbricos",
+  "cat": "electro",
+  "cat_nombre": "Electrodomésticos y audio",
+  "cat_url": "categoria-electrodomesticos-y-electronicos.html",
+  "url": "producto-soundcore-life-q30.html",
+  "precio": "899",
+  "rating": "",
+  "opiniones": "",
+  "destacados": [
+   "Cancelación de ruido",
+   "40 h",
+   "3 modos"
+  ],
+  "agotado": false
+ },
+ "loreal-revitalift-acido-hialuronico": {
+  "corto": "L'Oréal Revitalift Ácido Hialurónico",
+  "nombre": "L'Oréal Paris Revitalift Sérum Ácido Hialurónico 1.5%",
+  "sub": "serums-faciales",
+  "sub_nombre": "Sérums faciales",
+  "cat": "belleza",
+  "cat_nombre": "Belleza y cuidado personal",
+  "cat_url": "categoria-belleza-y-cuidado-de-la-salud.html",
+  "url": "producto-loreal-revitalift-acido-hialuronico.html",
+  "precio": "198",
+  "rating": "",
+  "opiniones": "",
+  "destacados": [
+   "Ácido hialurónico 1.5%",
+   "30 ml",
+   "Hidratación"
+  ],
+  "agotado": false
+ },
+ "garnier-express-aclara-serum": {
+  "corto": "Garnier Express Aclara",
+  "nombre": "Garnier Express Aclara Sérum Anti-Imperfecciones",
+  "sub": "serums-faciales",
+  "sub_nombre": "Sérums faciales",
+  "cat": "belleza",
+  "cat_nombre": "Belleza y cuidado personal",
+  "cat_url": "categoria-belleza-y-cuidado-de-la-salud.html",
+  "url": "producto-garnier-express-aclara-serum.html",
+  "precio": "140",
+  "rating": "",
+  "opiniones": "",
+  "destacados": [
+   "Vitamina C",
+   "Niacinamida",
+   "30 ml"
+  ],
+  "agotado": false
+ },
+ "the-ordinary-niacinamide-zinc": {
+  "corto": "The Ordinary Niacinamide + Zinc",
+  "nombre": "The Ordinary Niacinamide 10% + Zinc 1%",
+  "sub": "serums-faciales",
+  "sub_nombre": "Sérums faciales",
+  "cat": "belleza",
+  "cat_nombre": "Belleza y cuidado personal",
+  "cat_url": "categoria-belleza-y-cuidado-de-la-salud.html",
+  "url": "producto-the-ordinary-niacinamide-zinc.html",
+  "precio": "145",
+  "rating": "",
+  "opiniones": "",
+  "destacados": [
+   "Niacinamida 10%",
+   "Zinc 1%",
+   "30 ml"
+  ],
+  "agotado": false
+ },
+ "la-roche-posay-anthelios-uvmune-400": {
+  "corto": "La Roche-Posay Anthelios UVmune 400",
+  "nombre": "La Roche-Posay Anthelios UVmune 400 Fluido Invisible FPS 50+",
+  "sub": "protectores-solares",
+  "sub_nombre": "Protectores solares faciales",
+  "cat": "belleza",
+  "cat_nombre": "Belleza y cuidado personal",
+  "cat_url": "categoria-belleza-y-cuidado-de-la-salud.html",
+  "url": "producto-la-roche-posay-anthelios-uvmune-400.html",
+  "precio": "419",
+  "rating": "",
+  "opiniones": "",
+  "destacados": [
+   "FPS 50+",
+   "Fluido invisible",
+   "50 ml"
+  ],
+  "agotado": false
+ },
+ "isdin-fusion-water-magic": {
+  "corto": "ISDIN Fusion Water Magic",
+  "nombre": "ISDIN Fusion Water Magic FPS 50",
+  "sub": "protectores-solares",
+  "sub_nombre": "Protectores solares faciales",
+  "cat": "belleza",
+  "cat_nombre": "Belleza y cuidado personal",
+  "cat_url": "categoria-belleza-y-cuidado-de-la-salud.html",
+  "url": "producto-isdin-fusion-water-magic.html",
+  "precio": "795",
+  "rating": "",
+  "opiniones": "",
+  "destacados": [
+   "FPS 50",
+   "Base agua",
+   "50 ml"
+  ],
+  "agotado": false
+ },
+ "eucerin-sun-oil-control-dry-touch": {
+  "corto": "Eucerin Oil Control Dry Touch",
+  "nombre": "Eucerin Sun Oil Control Dry Touch FPS 50+",
+  "sub": "protectores-solares",
+  "sub_nombre": "Protectores solares faciales",
+  "cat": "belleza",
+  "cat_nombre": "Belleza y cuidado personal",
+  "cat_url": "categoria-belleza-y-cuidado-de-la-salud.html",
+  "url": "producto-eucerin-sun-oil-control-dry-touch.html",
+  "precio": "299",
+  "rating": "",
+  "opiniones": "",
+  "destacados": [
+   "FPS 50+",
+   "Toque seco",
+   "50 ml"
+  ],
+  "agotado": false
+ },
+ "casio-a158wa-1": {
+  "corto": "Casio A158WA-1",
+  "nombre": "Casio Vintage A158WA-1",
+  "sub": "relojes",
+  "sub_nombre": "Relojes",
+  "cat": "moda",
+  "cat_nombre": "Moda y accesorios",
+  "cat_url": "categoria-moda-y-elegancia.html",
+  "url": "producto-casio-a158wa-1.html",
+  "precio": "550",
+  "rating": "",
+  "opiniones": "",
+  "destacados": [
+   "Digital",
+   "Pila de ~7 años",
+   "Acero"
+  ],
+  "agotado": false
+ },
+ "timex-weekender-38": {
+  "corto": "Timex Weekender 38",
+  "nombre": "Timex Weekender 38 mm",
+  "sub": "relojes",
+  "sub_nombre": "Relojes",
+  "cat": "moda",
+  "cat_nombre": "Moda y accesorios",
+  "cat_url": "categoria-moda-y-elegancia.html",
+  "url": "producto-timex-weekender-38.html",
+  "precio": "1,221",
+  "rating": "",
+  "opiniones": "",
+  "destacados": [
+   "Analógico",
+   "Luz Indiglo",
+   "38 mm"
+  ],
+  "agotado": false
+ },
+ "casio-ae-1200whd-world-time": {
+  "corto": "Casio AE-1200WHD",
+  "nombre": "Casio AE-1200WHD World Time con correa de acero",
+  "sub": "relojes",
+  "sub_nombre": "Relojes",
+  "cat": "moda",
+  "cat_nombre": "Moda y accesorios",
+  "cat_url": "categoria-moda-y-elegancia.html",
+  "url": "producto-casio-ae-1200whd-world-time.html",
+  "precio": "799",
+  "rating": "4.9",
+  "opiniones": "13,110",
+  "destacados": [
+   "Hora mundial",
+   "5 alarmas",
+   "+10 mil vendidos"
+  ],
+  "agotado": false
+ },
+ "ariana-grande-cloud-edp": {
+  "corto": "Ariana Grande Cloud",
+  "nombre": "Ariana Grande Cloud Eau de Parfum",
+  "sub": "perfumes",
+  "sub_nombre": "Perfumes de diseñador",
+  "cat": "perfumes",
+  "cat_nombre": "Perfumes",
+  "cat_url": "categoria-perfumes.html",
+  "url": "producto-ariana-grande-cloud-edp.html",
+  "precio": "998",
+  "rating": "",
+  "opiniones": "",
+  "destacados": [
+   "Mujer",
+   "Eau de Parfum",
+   "Gourmand"
+  ],
+  "agotado": false
+ },
+ "carolina-herrera-good-girl-edp": {
+  "corto": "Carolina Herrera Good Girl",
+  "nombre": "Carolina Herrera Good Girl Eau de Parfum",
+  "sub": "perfumes",
+  "sub_nombre": "Perfumes de diseñador",
+  "cat": "perfumes",
+  "cat_nombre": "Perfumes",
+  "cat_url": "categoria-perfumes.html",
+  "url": "producto-carolina-herrera-good-girl-edp.html",
+  "precio": "1,890",
+  "rating": "",
+  "opiniones": "",
+  "destacados": [
+   "Mujer",
+   "Eau de Parfum",
+   "Floral ambarado"
+  ],
+  "agotado": false
+ },
+ "armani-acqua-di-gio-edt": {
+  "corto": "Armani Acqua di Giò",
+  "nombre": "Giorgio Armani Acqua di Giò Eau de Toilette",
+  "sub": "perfumes",
+  "sub_nombre": "Perfumes de diseñador",
+  "cat": "perfumes",
+  "cat_nombre": "Perfumes",
+  "cat_url": "categoria-perfumes.html",
+  "url": "producto-armani-acqua-di-gio-edt.html",
+  "precio": "1,736",
+  "rating": "",
+  "opiniones": "",
+  "destacados": [
+   "Hombre",
+   "Eau de Toilette",
+   "Acuático"
+  ],
+  "agotado": false
+ },
+ "momovida-bebedero-2-2l": {
+  "corto": "Momovida 2.2 L",
+  "nombre": "Momovida Bebedero Inalámbrico de 2.2 L (MMVD-PW-2)",
+  "sub": "fuentes-de-agua",
+  "sub_nombre": "Fuentes de agua para mascotas",
+  "cat": "mascotas",
+  "cat_nombre": "Mascotas",
+  "cat_url": "categoria-mascotas.html",
+  "url": "producto-momovida-bebedero-2-2l.html",
+  "precio": "709",
+  "rating": "",
+  "opiniones": "",
+  "destacados": [
+   "2.2 L",
+   "Inalámbrico",
+   "Silencioso"
+  ],
+  "agotado": false
+ },
+ "bebedero-acero-inoxidable-2l": {
+  "corto": "Bebedero de acero 2 L",
+  "nombre": "Bebedero automático de acero inoxidable de 2 L con 4 filtros (WF240)",
+  "sub": "fuentes-de-agua",
+  "sub_nombre": "Fuentes de agua para mascotas",
+  "cat": "mascotas",
+  "cat_nombre": "Mascotas",
+  "cat_url": "categoria-mascotas.html",
+  "url": "producto-bebedero-acero-inoxidable-2l.html",
+  "precio": "507",
+  "rating": "",
+  "opiniones": "",
+  "destacados": [
+   "2 L",
+   "Acero inoxidable",
+   "4 filtros"
+  ],
+  "agotado": false
+ },
+ "oneisall-pfd-002-pro": {
+  "corto": "Oneisall PFD-002 PRO",
+  "nombre": "Oneisall PFD-002 PRO para 2 gatos, Wi-Fi y 5 L",
+  "sub": "comederos-automaticos",
+  "sub_nombre": "Comederos automáticos",
+  "cat": "mascotas",
+  "cat_nombre": "Mascotas",
+  "cat_url": "categoria-mascotas.html",
+  "url": "producto-oneisall-pfd-002-pro.html",
+  "precio": "1,092",
+  "rating": "",
+  "opiniones": "",
+  "destacados": [
+   "5 L",
+   "2 platos",
+   "Wi-Fi"
+  ],
+  "agotado": false
+ },
+ "dakuly-comedero-wifi-4l": {
+  "corto": "Dakuly Wi-Fi 4 L",
+  "nombre": "Dakuly Comedero Automático Wi-Fi de 4 L",
+  "sub": "comederos-automaticos",
+  "sub_nombre": "Comederos automáticos",
+  "cat": "mascotas",
+  "cat_nombre": "Mascotas",
+  "cat_url": "categoria-mascotas.html",
+  "url": "producto-dakuly-comedero-wifi-4l.html",
+  "precio": "696",
+  "rating": "",
+  "opiniones": "",
+  "destacados": [
+   "4 L",
+   "Wi-Fi",
+   "Pilas de respaldo"
+  ],
+  "agotado": false
+ },
+ "samsung-galaxy-a17-256gb": {
+  "corto": "Samsung Galaxy A17",
+  "nombre": "Samsung Galaxy A17 256 GB, 8 GB RAM",
+  "sub": "celulares",
+  "sub_nombre": "Celulares",
+  "cat": "tecno",
+  "cat_nombre": "Celulares, pantallas y videojuegos",
+  "cat_url": "categoria-celulares-y-videojuegos.html",
+  "url": "producto-samsung-galaxy-a17-256gb.html",
+  "precio": "4,919",
+  "rating": "4.9",
+  "opiniones": "135,553",
+  "destacados": [
+   "256 GB",
+   "AMOLED 6.7\"",
+   "NFC"
+  ],
+  "agotado": false
+ },
+ "xiaomi-poco-m7-256gb": {
+  "corto": "Xiaomi POCO M7",
+  "nombre": "Xiaomi POCO M7 256 GB, 8 GB RAM",
+  "sub": "celulares",
+  "sub_nombre": "Celulares",
+  "cat": "tecno",
+  "cat_nombre": "Celulares, pantallas y videojuegos",
+  "cat_url": "categoria-celulares-y-videojuegos.html",
+  "url": "producto-xiaomi-poco-m7-256gb.html",
+  "precio": "3,910",
+  "rating": "4.8",
+  "opiniones": "11,161",
+  "destacados": [
+   "7,000 mAh",
+   "Pantalla 6.9\"",
+   "8 GB RAM"
+  ],
+  "agotado": false
+ },
+ "motorola-moto-g06-256gb": {
+  "corto": "Moto G06",
+  "nombre": "Motorola Moto G06 256 GB, 4 GB RAM",
+  "sub": "celulares",
+  "sub_nombre": "Celulares",
+  "cat": "tecno",
+  "cat_nombre": "Celulares, pantallas y videojuegos",
+  "cat_url": "categoria-celulares-y-videojuegos.html",
+  "url": "producto-motorola-moto-g06-256gb.html",
+  "precio": "3,999",
+  "rating": "4.9",
+  "opiniones": "75,320",
+  "destacados": [
+   "256 GB",
+   "120 Hz",
+   "Android 15"
+  ],
+  "agotado": false
+ },
+ "xiaomi-redmi-note-15-128gb": {
+  "corto": "Redmi Note 15",
+  "nombre": "Xiaomi Redmi Note 15 128 GB, 6 GB RAM",
+  "sub": "celulares",
+  "sub_nombre": "Celulares",
+  "cat": "tecno",
+  "cat_nombre": "Celulares, pantallas y videojuegos",
+  "cat_url": "categoria-celulares-y-videojuegos.html",
+  "url": "producto-xiaomi-redmi-note-15-128gb.html",
+  "precio": "4,249",
+  "rating": "4.9",
+  "opiniones": "238",
+  "destacados": [
+   "Cámara 108 MP",
+   "IP64",
+   "Dolby Atmos"
+  ],
+  "agotado": false
+ },
+ "honor-x5c-plus-256gb": {
+  "corto": "Honor X5C Plus",
+  "nombre": "Honor X5C Plus 256 GB, 6 GB RAM",
+  "sub": "celulares",
+  "sub_nombre": "Celulares",
+  "cat": "tecno",
+  "cat_nombre": "Celulares, pantallas y videojuegos",
+  "cat_url": "categoria-celulares-y-videojuegos.html",
+  "url": "producto-honor-x5c-plus-256gb.html",
+  "precio": "3,139",
+  "rating": "4.8",
+  "opiniones": "2,318",
+  "destacados": [
+   "256 GB",
+   "Tienda oficial",
+   "Jack 3.5 mm"
+  ],
+  "agotado": false
+ },
+ "xiaomi-poco-x8-pro-256gb": {
+  "corto": "POCO X8 Pro",
+  "nombre": "Xiaomi POCO X8 Pro 5G 256 GB, 8 GB RAM",
+  "sub": "celulares",
+  "sub_nombre": "Celulares",
+  "cat": "tecno",
+  "cat_nombre": "Celulares, pantallas y videojuegos",
+  "cat_url": "categoria-celulares-y-videojuegos.html",
+  "url": "producto-xiaomi-poco-x8-pro-256gb.html",
+  "precio": "8,627",
+  "rating": "4.9",
+  "opiniones": "8,934",
+  "destacados": [
+   "5G",
+   "Dimensity 8500",
+   "IP68"
+  ],
+  "agotado": false
+ },
+ "samsung-galaxy-s26-ultra-512gb": {
+  "corto": "Galaxy S26 Ultra",
+  "nombre": "Samsung Galaxy S26 Ultra 512 GB, 12 GB RAM",
+  "sub": "celulares",
+  "sub_nombre": "Celulares",
+  "cat": "tecno",
+  "cat_nombre": "Celulares, pantallas y videojuegos",
+  "cat_url": "categoria-celulares-y-videojuegos.html",
+  "url": "producto-samsung-galaxy-s26-ultra-512gb.html",
+  "precio": "25,999",
+  "rating": "4.9",
+  "opiniones": "6,257",
+  "destacados": [
+   "512 GB",
+   "QHD+ 120 Hz",
+   "Carga inalámbrica"
+  ],
+  "agotado": false
+ },
+ "apple-iphone-18-pro-max-256gb": {
+  "corto": "iPhone 18 Pro Max",
+  "nombre": "Apple iPhone 18 Pro Max 256 GB",
+  "sub": "celulares",
+  "sub_nombre": "Celulares",
+  "cat": "tecno",
+  "cat_nombre": "Celulares, pantallas y videojuegos",
+  "cat_url": "categoria-celulares-y-videojuegos.html",
+  "url": "producto-apple-iphone-18-pro-max-256gb.html",
+  "precio": "31,999",
+  "rating": "4.8",
+  "opiniones": "822",
+  "destacados": [
+   "Tienda oficial Apple",
+   "Chip A20 Pro",
+   "Zoom 8x"
+  ],
+  "agotado": false
+ },
+ "nintendo-switch-2": {
+  "corto": "Nintendo Switch 2",
+  "nombre": "Consola Nintendo Switch 2 (256 GB)",
+  "sub": "videojuegos",
+  "sub_nombre": "Videojuegos y consolas",
+  "cat": "tecno",
+  "cat_nombre": "Celulares, pantallas y videojuegos",
+  "cat_url": "categoria-celulares-y-videojuegos.html",
+  "url": "producto-nintendo-switch-2.html",
+  "precio": "11,199",
+  "rating": "4.9",
+  "opiniones": "7,026",
+  "destacados": [
+   "256 GB",
+   "Híbrida",
+   "2 Joy-Con"
+  ],
+  "agotado": false
+ },
+ "ps5-slim-1tb-astro-bot-gt7": {
+  "corto": "PS5 Slim 1 TB",
+  "nombre": "Consola PlayStation 5 Slim de 1 TB con ASTRO BOT y Gran Turismo 7",
+  "sub": "videojuegos",
+  "sub_nombre": "Videojuegos y consolas",
+  "cat": "tecno",
+  "cat_nombre": "Celulares, pantallas y videojuegos",
+  "cat_url": "categoria-celulares-y-videojuegos.html",
+  "url": "producto-ps5-slim-1tb-astro-bot-gt7.html",
+  "precio": "19,564",
+  "rating": "4.9",
+  "opiniones": "1,914",
+  "destacados": [
+   "1 TB",
+   "2 juegos",
+   "+10 mil vendidas"
+  ],
+  "agotado": false
+ },
+ "xbox-series-s-512gb": {
+  "corto": "Xbox Series S",
+  "nombre": "Consola Xbox Series S 512 GB",
+  "sub": "videojuegos",
+  "sub_nombre": "Videojuegos y consolas",
+  "cat": "tecno",
+  "cat_nombre": "Celulares, pantallas y videojuegos",
+  "cat_url": "categoria-celulares-y-videojuegos.html",
+  "url": "producto-xbox-series-s-512gb.html",
+  "precio": "10,399",
+  "rating": "4.9",
+  "opiniones": "40,267",
+  "destacados": [
+   "Game Pass",
+   "Compacta",
+   "1440p 120 FPS"
+  ],
+  "agotado": false
+ },
+ "control-dualsense-ps5-blanco": {
+  "corto": "Control DualSense para PS5 (reacondicionado por Sony)",
+  "nombre": "Control DualSense para PS5 (reacondicionado por Sony)",
+  "sub": "videojuegos",
+  "sub_nombre": "Videojuegos y consolas",
+  "cat": "tecno",
+  "cat_nombre": "Celulares, pantallas y videojuegos",
+  "cat_url": "categoria-celulares-y-videojuegos.html",
+  "url": "producto-control-dualsense-ps5-blanco.html",
+  "precio": "1,289",
+  "rating": "4.8",
+  "opiniones": "300",
+  "destacados": [
+   "Háptico",
+   "Tienda oficial",
+   "Garantía 3 años"
+  ],
+  "agotado": false
+ },
+ "gta-vi-ps5": {
+  "corto": "Grand Theft Auto VI (GTA VI) para PS5",
+  "nombre": "Grand Theft Auto VI (GTA VI) para PS5",
+  "sub": "videojuegos",
+  "sub_nombre": "Videojuegos y consolas",
+  "cat": "tecno",
+  "cat_nombre": "Celulares, pantallas y videojuegos",
+  "cat_url": "categoria-celulares-y-videojuegos.html",
+  "url": "producto-gta-vi-ps5.html",
+  "precio": "1,571",
+  "rating": "5.0",
+  "opiniones": "1,852",
+  "destacados": [
+   "Estreno 2026",
+   "PS5",
+   "MercadoLíder"
+  ],
+  "agotado": false
+ },
+ "ea-sports-fc-27-xbox": {
+  "corto": "EA Sports FC 27 para Xbox Series X|S y Xbox One",
+  "nombre": "EA Sports FC 27 para Xbox Series X|S y Xbox One",
+  "sub": "videojuegos",
+  "sub_nombre": "Videojuegos y consolas",
+  "cat": "tecno",
+  "cat_nombre": "Celulares, pantallas y videojuegos",
+  "cat_url": "categoria-celulares-y-videojuegos.html",
+  "url": "producto-ea-sports-fc-27-xbox.html",
+  "precio": "1,399",
+  "rating": "4.9",
+  "opiniones": "1,168",
+  "destacados": [
+   "4 jugadores",
+   "Físico",
+   "Online"
+  ],
+  "agotado": false
+ },
+ "mario-kart-8-deluxe-switch": {
+  "corto": "Mario Kart 8 Deluxe",
+  "nombre": "Mario Kart 8 Deluxe para Nintendo Switch",
+  "sub": "videojuegos",
+  "sub_nombre": "Videojuegos y consolas",
+  "cat": "tecno",
+  "cat_nombre": "Celulares, pantallas y videojuegos",
+  "cat_url": "categoria-celulares-y-videojuegos.html",
+  "url": "producto-mario-kart-8-deluxe-switch.html",
+  "precio": "919",
+  "rating": "4.9",
+  "opiniones": "29,861",
+  "destacados": [
+   "4 jugadores",
+   "Para toda la familia",
+   "+100 mil vendidos"
+  ],
+  "agotado": false
+ },
+ "donkey-kong-bananza-switch-2": {
+  "corto": "Donkey Kong Bananza",
+  "nombre": "Donkey Kong Bananza para Nintendo Switch 2",
+  "sub": "videojuegos",
+  "sub_nombre": "Videojuegos y consolas",
+  "cat": "tecno",
+  "cat_nombre": "Celulares, pantallas y videojuegos",
+  "cat_url": "categoria-celulares-y-videojuegos.html",
+  "url": "producto-donkey-kong-bananza-switch-2.html",
+  "precio": "1,299",
+  "rating": "5.0",
+  "opiniones": "2,455",
+  "destacados": [
+   "5.0 estrellas",
+   "Exclusivo Switch 2",
+   "En español"
+  ],
+  "agotado": false
+ },
+ "lattafa-khamrah-edp-100": {
+  "corto": "Lattafa Khamrah",
+  "nombre": "Lattafa Khamrah Eau de Parfum 100 ml",
+  "sub": "perfumes-arabes",
+  "sub_nombre": "Perfumes árabes",
+  "cat": "perfumes",
+  "cat_nombre": "Perfumes",
+  "cat_url": "categoria-perfumes.html",
+  "url": "producto-lattafa-khamrah-edp-100.html",
+  "precio": "687",
+  "rating": "4.8",
+  "opiniones": "24,798",
+  "destacados": [
+   "Unisex",
+   "+100 mil vendidos",
+   "12 h"
+  ],
+  "agotado": false
+ },
+ "lattafa-yara-edp-100": {
+  "corto": "Lattafa Yara",
+  "nombre": "Lattafa Yara Eau de Parfum 100 ml para mujer",
+  "sub": "perfumes-arabes",
+  "sub_nombre": "Perfumes árabes",
+  "cat": "perfumes",
+  "cat_nombre": "Perfumes",
+  "cat_url": "categoria-perfumes.html",
+  "url": "producto-lattafa-yara-edp-100.html",
+  "precio": "498",
+  "rating": "4.8",
+  "opiniones": "27,544",
+  "destacados": [
+   "Mujer",
+   "+250 mil vendidos",
+   "Floral dulce"
+  ],
+  "agotado": false
+ },
+ "lattafa-yara-moi-edp-100": {
+  "corto": "Lattafa Yara Moi",
+  "nombre": "Lattafa Yara Moi Eau de Parfum 100 ml para mujer",
+  "sub": "perfumes-arabes",
+  "sub_nombre": "Perfumes árabes",
+  "cat": "perfumes",
+  "cat_nombre": "Perfumes",
+  "cat_url": "categoria-perfumes.html",
+  "url": "producto-lattafa-yara-moi-edp-100.html",
+  "precio": "390",
+  "rating": "4.8",
+  "opiniones": "5,597",
+  "destacados": [
+   "Mujer",
+   "Floral especiado",
+   "12 h"
+  ],
+  "agotado": false
+ },
+ "lattafa-yara-tous-edp-100": {
+  "corto": "Lattafa Yara Tous Eau de Parfum 100 ml para mujer",
+  "nombre": "Lattafa Yara Tous Eau de Parfum 100 ml para mujer",
+  "sub": "perfumes-arabes",
+  "sub_nombre": "Perfumes árabes",
+  "cat": "perfumes",
+  "cat_nombre": "Perfumes",
+  "cat_url": "categoria-perfumes.html",
+  "url": "producto-lattafa-yara-tous-edp-100.html",
+  "precio": "389",
+  "rating": "4.8",
+  "opiniones": "519",
+  "destacados": [
+   "Mujer",
+   "Tropical",
+   "Tienda oficial"
+  ],
+  "agotado": false
+ },
+ "armaf-club-de-nuit-intense-man-200": {
+  "corto": "Club de Nuit Intense Man",
+  "nombre": "Armaf Club de Nuit Intense Man EDP 200 ml",
+  "sub": "perfumes-arabes",
+  "sub_nombre": "Perfumes árabes",
+  "cat": "perfumes",
+  "cat_nombre": "Perfumes",
+  "cat_url": "categoria-perfumes.html",
+  "url": "producto-armaf-club-de-nuit-intense-man-200.html",
+  "precio": "854",
+  "rating": "4.8",
+  "opiniones": "4,564",
+  "destacados": [
+   "Hombre",
+   "200 ml",
+   "Clásico árabe"
+  ],
+  "agotado": false
+ },
+ "rasasi-hawas-for-him-100": {
+  "corto": "Rasasi Hawas",
+  "nombre": "Rasasi Hawas for Him EDP 100 ml",
+  "sub": "perfumes-arabes",
+  "sub_nombre": "Perfumes árabes",
+  "cat": "perfumes",
+  "cat_nombre": "Perfumes",
+  "cat_url": "categoria-perfumes.html",
+  "url": "producto-rasasi-hawas-for-him-100.html",
+  "precio": "581",
+  "rating": "4.8",
+  "opiniones": "9,601",
+  "destacados": [
+   "Hombre",
+   "Fresco",
+   "+50 mil vendidos"
+  ],
+  "agotado": false
+ },
+ "afnan-9pm-edp-100": {
+  "corto": "Afnan 9 PM",
+  "nombre": "Afnan 9 PM Eau de Parfum 100 ml para hombre",
+  "sub": "perfumes-arabes",
+  "sub_nombre": "Perfumes árabes",
+  "cat": "perfumes",
+  "cat_nombre": "Perfumes",
+  "cat_url": "categoria-perfumes.html",
+  "url": "producto-afnan-9pm-edp-100.html",
+  "precio": "619",
+  "rating": "4.8",
+  "opiniones": "27,650",
+  "destacados": [
+   "Hombre",
+   "Para la noche",
+   "+250 mil vendidos"
+  ],
+  "agotado": false
+ },
+ "armaf-odyssey-mandarin-sky-100": {
+  "corto": "Odyssey Mandarin Sky",
+  "nombre": "Armaf Odyssey Mandarin Sky EDP 100 ml",
+  "sub": "perfumes-arabes",
+  "sub_nombre": "Perfumes árabes",
+  "cat": "perfumes",
+  "cat_nombre": "Perfumes",
+  "cat_url": "categoria-perfumes.html",
+  "url": "producto-armaf-odyssey-mandarin-sky-100.html",
+  "precio": "612",
+  "rating": "4.9",
+  "opiniones": "28,126",
+  "destacados": [
+   "Hombre",
+   "4.9 estrellas",
+   "+250 mil vendidos"
+  ],
+  "agotado": false
+ },
+ "nautica-voyage-edt-200": {
+  "corto": "Nautica Voyage",
+  "nombre": "Nautica Voyage Eau de Toilette 200 ml",
+  "sub": "perfumes-mas-vendidos",
+  "sub_nombre": "Perfumes más vendidos",
+  "cat": "perfumes",
+  "cat_nombre": "Perfumes",
+  "cat_url": "categoria-perfumes.html",
+  "url": "producto-nautica-voyage-edt-200.html",
+  "precio": "395",
+  "rating": "4.8",
+  "opiniones": "165,390",
+  "destacados": [
+   "Hombre",
+   "200 ml",
+   "+165 mil opiniones"
+  ],
+  "agotado": false
+ },
+ "halloween-man-hero-edt-125": {
+  "corto": "Halloween Man Hero",
+  "nombre": "Halloween Man Hero Eau de Toilette 125 ml",
+  "sub": "perfumes-mas-vendidos",
+  "sub_nombre": "Perfumes más vendidos",
+  "cat": "perfumes",
+  "cat_nombre": "Perfumes",
+  "cat_url": "categoria-perfumes.html",
+  "url": "producto-halloween-man-hero-edt-125.html",
+  "precio": "574",
+  "rating": "4.7",
+  "opiniones": "2,362",
+  "destacados": [
+   "Hombre",
+   "Fresco",
+   "Con estuche"
+  ],
+  "agotado": false
+ },
+ "halloween-man-x-edt-125": {
+  "corto": "Halloween Man X",
+  "nombre": "Halloween Man X Eau de Toilette 125 ml",
+  "sub": "perfumes-mas-vendidos",
+  "sub_nombre": "Perfumes más vendidos",
+  "cat": "perfumes",
+  "cat_nombre": "Perfumes",
+  "cat_url": "categoria-perfumes.html",
+  "url": "producto-halloween-man-x-edt-125.html",
+  "precio": "709",
+  "rating": "4.8",
+  "opiniones": "7,999",
+  "destacados": [
+   "Hombre",
+   "+50 mil vendidos",
+   "Cálido"
+  ],
+  "agotado": false
+ },
+ "paris-hilton-edp-100": {
+  "corto": "Paris Hilton Eau de Parfum 100 ml para mujer",
+  "nombre": "Paris Hilton Eau de Parfum 100 ml para mujer",
+  "sub": "perfumes-mas-vendidos",
+  "sub_nombre": "Perfumes más vendidos",
+  "cat": "perfumes",
+  "cat_nombre": "Perfumes",
+  "cat_url": "categoria-perfumes.html",
+  "url": "producto-paris-hilton-edp-100.html",
+  "precio": "522",
+  "rating": "4.6",
+  "opiniones": "3,790",
+  "destacados": [
+   "Mujer",
+   "Clásico",
+   "Tienda oficial"
+  ],
+  "agotado": false
+ },
+ "lbel-bleu-glacial-100": {
+  "corto": "L'Bel Bleu Glacial 100 ml para hombre",
+  "nombre": "L'Bel Bleu Glacial 100 ml para hombre",
+  "sub": "perfumes-mas-vendidos",
+  "sub_nombre": "Perfumes más vendidos",
+  "cat": "perfumes",
+  "cat_nombre": "Perfumes",
+  "cat_url": "categoria-perfumes.html",
+  "url": "producto-lbel-bleu-glacial-100.html",
+  "precio": "289",
+  "rating": "4.8",
+  "opiniones": "5,276",
+  "destacados": [
+   "Hombre",
+   "Tienda oficial L'Bel",
+   "Fresco"
+  ],
+  "agotado": false
+ },
+ "lbel-fleur-fresco-50": {
+  "corto": "L'Bel Fleur Fresco",
+  "nombre": "L'Bel Fleur Fresco 50 ml para mujer",
+  "sub": "perfumes-mas-vendidos",
+  "sub_nombre": "Perfumes más vendidos",
+  "cat": "perfumes",
+  "cat_nombre": "Perfumes",
+  "cat_url": "categoria-perfumes.html",
+  "url": "producto-lbel-fleur-fresco-50.html",
+  "precio": "299",
+  "rating": "4.8",
+  "opiniones": "3,325",
+  "destacados": [
+   "Mujer",
+   "Floral",
+   "+10 mil vendidos"
+  ],
+  "agotado": false
+ },
+ "cyzone-sweet-black-intense-50": {
+  "corto": "Cyzone Sweet Black Intense",
+  "nombre": "Cyzone Sweet Black Intense 50 ml para mujer",
+  "sub": "perfumes-mas-vendidos",
+  "sub_nombre": "Perfumes más vendidos",
+  "cat": "perfumes",
+  "cat_nombre": "Perfumes",
+  "cat_url": "categoria-perfumes.html",
+  "url": "producto-cyzone-sweet-black-intense-50.html",
+  "precio": "249",
+  "rating": "4.8",
+  "opiniones": "6,596",
+  "destacados": [
+   "Mujer",
+   "Tienda oficial Cyzone",
+   "Dulce"
+  ],
+  "agotado": false
+ },
+ "azzaro-most-wanted-intense-100": {
+  "corto": "Azzaro The Most Wanted Intense",
+  "nombre": "Azzaro The Most Wanted Intense EDP 100 ml",
+  "sub": "perfumes-mas-vendidos",
+  "sub_nombre": "Perfumes más vendidos",
+  "cat": "perfumes",
+  "cat_nombre": "Perfumes",
+  "cat_url": "categoria-perfumes.html",
+  "url": "producto-azzaro-most-wanted-intense-100.html",
+  "precio": "1,040",
+  "rating": "4.8",
+  "opiniones": "13,079",
+  "destacados": [
+   "Hombre",
+   "Diseñador",
+   "+50 mil vendidos"
+  ],
+  "agotado": false
+ },
+ "victorias-secret-coconut-passion-250": {
+  "corto": "Coconut Passion",
+  "nombre": "Victoria's Secret Coconut Passion Body Mist 250 ml",
+  "sub": "perfumes-de-moda",
+  "sub_nombre": "Perfumes y body mists de moda",
+  "cat": "perfumes",
+  "cat_nombre": "Perfumes",
+  "cat_url": "categoria-perfumes.html",
+  "url": "producto-victorias-secret-coconut-passion-250.html",
+  "precio": "298",
+  "rating": "4.7",
+  "opiniones": "5,079",
+  "destacados": [
+   "Coco",
+   "250 ml",
+   "+10 mil vendidos"
+  ],
+  "agotado": false
+ },
+ "sol-de-janeiro-cheirosa-40-90": {
+  "corto": "Sol de Janeiro Cheirosa '40",
+  "nombre": "Sol de Janeiro Brazilian Crush Cheirosa '40 90 ml",
+  "sub": "perfumes-de-moda",
+  "sub_nombre": "Perfumes y body mists de moda",
+  "cat": "perfumes",
+  "cat_nombre": "Perfumes",
+  "cat_url": "categoria-perfumes.html",
+  "url": "producto-sol-de-janeiro-cheirosa-40-90.html",
+  "precio": "",
+  "rating": "4.7",
+  "opiniones": "3",
+  "destacados": [
+   "Viral",
+   "Tienda oficial",
+   "90 ml"
+  ],
+  "agotado": true
+ },
+ "victorias-secret-bare-vanilla-shimmer-250": {
+  "corto": "Victoria's Secret Bare Vanilla",
+  "nombre": "Victoria's Secret Bare Vanilla Shimmer Body Mist 250 ml",
+  "sub": "perfumes-de-moda",
+  "sub_nombre": "Perfumes y body mists de moda",
+  "cat": "perfumes",
+  "cat_nombre": "Perfumes",
+  "cat_url": "categoria-perfumes.html",
+  "url": "producto-victorias-secret-bare-vanilla-shimmer-250.html",
+  "precio": "360",
+  "rating": "4.8",
+  "opiniones": "1,608",
+  "destacados": [
+   "Mujer",
+   "Con brillo",
+   "Vainilla"
+  ],
+  "agotado": false
+ },
+ "victorias-secret-pure-seduction-250": {
+  "corto": "Victoria's Secret Pure Seduction Body Mist 250 ml",
+  "nombre": "Victoria's Secret Pure Seduction Body Mist 250 ml",
+  "sub": "perfumes-de-moda",
+  "sub_nombre": "Perfumes y body mists de moda",
+  "cat": "perfumes",
+  "cat_nombre": "Perfumes",
+  "cat_url": "categoria-perfumes.html",
+  "url": "producto-victorias-secret-pure-seduction-250.html",
+  "precio": "389",
+  "rating": "4.7",
+  "opiniones": "500",
+  "destacados": [
+   "Mujer",
+   "Frutal",
+   "250 ml"
+  ],
+  "agotado": false
+ },
+ "ariana-grande-cloud-body-mist-236": {
+  "corto": "Cloud Body Mist",
+  "nombre": "Ariana Grande Cloud Body Mist 236 ml",
+  "sub": "perfumes-de-moda",
+  "sub_nombre": "Perfumes y body mists de moda",
+  "cat": "perfumes",
+  "cat_nombre": "Perfumes",
+  "cat_url": "categoria-perfumes.html",
+  "url": "producto-ariana-grande-cloud-body-mist-236.html",
+  "precio": "531",
+  "rating": "4.6",
+  "opiniones": "8,875",
+  "destacados": [
+   "Mujer",
+   "+50 mil vendidos",
+   "Tienda oficial"
+  ],
+  "agotado": false
+ },
+ "jean-paul-gaultier-le-male-elixir-125": {
+  "corto": "Le Male Elixir",
+  "nombre": "Jean Paul Gaultier Le Male Elixir Parfum 125 ml",
+  "sub": "perfumes-de-moda",
+  "sub_nombre": "Perfumes y body mists de moda",
+  "cat": "perfumes",
+  "cat_nombre": "Perfumes",
+  "cat_url": "categoria-perfumes.html",
+  "url": "producto-jean-paul-gaultier-le-male-elixir-125.html",
+  "precio": "3,475",
+  "rating": "4.8",
+  "opiniones": "7,475",
+  "destacados": [
+   "Hombre",
+   "4.8 estrellas",
+   "125 ml"
+  ],
+  "agotado": false
+ },
+ "dior-sauvage-edt-200": {
+  "corto": "Dior Sauvage",
+  "nombre": "Dior Sauvage Eau de Toilette 200 ml",
+  "sub": "perfumes-de-moda",
+  "sub_nombre": "Perfumes y body mists de moda",
+  "cat": "perfumes",
+  "cat_nombre": "Perfumes",
+  "cat_url": "categoria-perfumes.html",
+  "url": "producto-dior-sauvage-edt-200.html",
+  "precio": "3,577",
+  "rating": "4.7",
+  "opiniones": "3,095",
+  "destacados": [
+   "Hombre",
+   "Diseñador",
+   "Recargable"
+  ],
+  "agotado": false
+ },
+ "lattafa-khamrah-qahwa-100": {
+  "corto": "Lattafa Khamrah Qahwa Eau de Parfum 100 ml",
+  "nombre": "Lattafa Khamrah Qahwa Eau de Parfum 100 ml",
+  "sub": "perfumes-de-moda",
+  "sub_nombre": "Perfumes y body mists de moda",
+  "cat": "perfumes",
+  "cat_nombre": "Perfumes",
+  "cat_url": "categoria-perfumes.html",
+  "url": "producto-lattafa-khamrah-qahwa-100.html",
+  "precio": "786",
+  "rating": "4.8",
+  "opiniones": "12,904",
+  "destacados": [
+   "Unisex",
+   "Café",
+   "+50 mil vendidos"
+  ],
+  "agotado": false
+ },
+ "maybelline-superstay-matte-ink": {
+  "corto": "Maybelline Matte Ink",
+  "nombre": "Maybelline SuperStay Matte Ink labial líquido 5 ml",
+  "sub": "maquillaje-y-cabello",
+  "sub_nombre": "Maquillaje y cuidado del cabello",
+  "cat": "belleza",
+  "cat_nombre": "Belleza y cuidado personal",
+  "cat_url": "categoria-belleza-y-cuidado-de-la-salud.html",
+  "url": "producto-maybelline-superstay-matte-ink.html",
+  "precio": "229",
+  "rating": "4.8",
+  "opiniones": "137,301",
+  "destacados": [
+   "16 h",
+   "Mate",
+   "+137 mil opiniones"
+  ],
+  "agotado": false
+ },
+ "maybelline-superstay-lumi-matte": {
+  "corto": "Maybelline SuperStay Lumi Matte base líquida 30 ml",
+  "nombre": "Maybelline SuperStay Lumi Matte base líquida 30 ml",
+  "sub": "maquillaje-y-cabello",
+  "sub_nombre": "Maquillaje y cuidado del cabello",
+  "cat": "belleza",
+  "cat_nombre": "Belleza y cuidado personal",
+  "cat_url": "categoria-belleza-y-cuidado-de-la-salud.html",
+  "url": "producto-maybelline-superstay-lumi-matte.html",
+  "precio": "174",
+  "rating": "4.9",
+  "opiniones": "42,039",
+  "destacados": [
+   "30 h",
+   "FPS 16",
+   "Alta cobertura"
+  ],
+  "agotado": false
+ },
+ "maybelline-teddy-tint": {
+  "corto": "Maybelline Teddy Tint",
+  "nombre": "Maybelline SuperStay Teddy Tint tinta de labios 5 ml",
+  "sub": "maquillaje-y-cabello",
+  "sub_nombre": "Maquillaje y cuidado del cabello",
+  "cat": "belleza",
+  "cat_nombre": "Belleza y cuidado personal",
+  "cat_url": "categoria-belleza-y-cuidado-de-la-salud.html",
+  "url": "producto-maybelline-teddy-tint.html",
+  "precio": "131",
+  "rating": "4.8",
+  "opiniones": "55,436",
+  "destacados": [
+   "12 h",
+   "Mate suave",
+   "Multiusos"
+  ],
+  "agotado": false
+ },
+ "maybelline-superlock-gel-cejas": {
+  "corto": "Maybelline SuperLock gel para cejas 7 ml",
+  "nombre": "Maybelline SuperLock gel para cejas 7 ml",
+  "sub": "maquillaje-y-cabello",
+  "sub_nombre": "Maquillaje y cuidado del cabello",
+  "cat": "belleza",
+  "cat_nombre": "Belleza y cuidado personal",
+  "cat_url": "categoria-belleza-y-cuidado-de-la-salud.html",
+  "url": "producto-maybelline-superlock-gel-cejas.html",
+  "precio": "142",
+  "rating": "4.8",
+  "opiniones": "11,443",
+  "destacados": [
+   "Efecto laminado",
+   "24 h",
+   "Tienda oficial"
+  ],
+  "agotado": false
+ },
+ "yuya-mascara-10-aceites": {
+  "corto": "Yuya máscara de pestañas 10 aceites naturales 10 ml",
+  "nombre": "Yuya máscara de pestañas 10 aceites naturales 10 ml",
+  "sub": "maquillaje-y-cabello",
+  "sub_nombre": "Maquillaje y cuidado del cabello",
+  "cat": "belleza",
+  "cat_nombre": "Belleza y cuidado personal",
+  "cat_url": "categoria-belleza-y-cuidado-de-la-salud.html",
+  "url": "producto-yuya-mascara-10-aceites.html",
+  "precio": "159",
+  "rating": "4.8",
+  "opiniones": "27,622",
+  "destacados": [
+   "+100 mil vendidos",
+   "Hipoalergénica",
+   "Marca mexicana"
+  ],
+  "agotado": false
+ },
+ "cerave-gel-limpieza-454": {
+  "corto": "CeraVe gel de limpieza facial piel normal a grasa 454 g",
+  "nombre": "CeraVe gel de limpieza facial piel normal a grasa 454 g",
+  "sub": "maquillaje-y-cabello",
+  "sub_nombre": "Maquillaje y cuidado del cabello",
+  "cat": "belleza",
+  "cat_nombre": "Belleza y cuidado personal",
+  "cat_url": "categoria-belleza-y-cuidado-de-la-salud.html",
+  "url": "producto-cerave-gel-limpieza-454.html",
+  "precio": "282",
+  "rating": "4.9",
+  "opiniones": "155,059",
+  "destacados": [
+   "+1 millón vendidos",
+   "Sin fragancia",
+   "454 g"
+  ],
+  "agotado": false
+ },
+ "loreal-elvive-oleo-extraordinario-100": {
+  "corto": "L'Oréal Elvive Óleo Extraordinario aceite capilar 100 ml",
+  "nombre": "L'Oréal Elvive Óleo Extraordinario aceite capilar 100 ml",
+  "sub": "maquillaje-y-cabello",
+  "sub_nombre": "Maquillaje y cuidado del cabello",
+  "cat": "belleza",
+  "cat_nombre": "Belleza y cuidado personal",
+  "cat_url": "categoria-belleza-y-cuidado-de-la-salud.html",
+  "url": "producto-loreal-elvive-oleo-extraordinario-100.html",
+  "precio": "136",
+  "rating": "4.8",
+  "opiniones": "94,697",
+  "destacados": [
+   "+500 mil vendidos",
+   "Protector térmico",
+   "Argán"
+  ],
+  "agotado": false
+ },
+ "revlon-secadora-frizz-iones-1875w": {
+  "corto": "Revlon secadora de cabello Control de Frizz con iones 1875 W",
+  "nombre": "Revlon secadora de cabello Control de Frizz con iones 1875 W",
+  "sub": "maquillaje-y-cabello",
+  "sub_nombre": "Maquillaje y cuidado del cabello",
+  "cat": "belleza",
+  "cat_nombre": "Belleza y cuidado personal",
+  "cat_url": "categoria-belleza-y-cuidado-de-la-salud.html",
+  "url": "producto-revlon-secadora-frizz-iones-1875w.html",
+  "precio": "437",
+  "rating": "4.8",
+  "opiniones": "16,455",
+  "destacados": [
+   "1875 W",
+   "Iónica",
+   "Tienda oficial"
+  ],
+  "agotado": false
+ },
+ "oster-licuadora-vidrio-blstkag": {
+  "corto": "Licuadora Oster 800 W",
+  "nombre": "Licuadora Oster 800 W con vaso de vidrio 1.5 L (BLSTKAG-BPB)",
+  "sub": "electrodomesticos-hogar",
+  "sub_nombre": "Electrodomésticos más vendidos",
+  "cat": "electro",
+  "cat_nombre": "Electrodomésticos y audio",
+  "cat_url": "categoria-electrodomesticos-y-electronicos.html",
+  "url": "producto-oster-licuadora-vidrio-blstkag.html",
+  "precio": "582",
+  "rating": "4.9",
+  "opiniones": "19,336",
+  "destacados": [
+   "Vidrio",
+   "Acople metálico",
+   "+100 mil vendidos"
+  ],
+  "agotado": false
+ },
+ "ninja-licuadora-profesional-plus-bn701": {
+  "corto": "Licuadora Ninja 1400 W",
+  "nombre": "Licuadora Ninja Profesional Plus 1400 W 2.1 L (BN701LAA)",
+  "sub": "electrodomesticos-hogar",
+  "sub_nombre": "Electrodomésticos más vendidos",
+  "cat": "electro",
+  "cat_nombre": "Electrodomésticos y audio",
+  "cat_url": "categoria-electrodomesticos-y-electronicos.html",
+  "url": "producto-ninja-licuadora-profesional-plus-bn701.html",
+  "precio": "1,858",
+  "rating": "4.9",
+  "opiniones": "11,857",
+  "destacados": [
+   "1400 W",
+   "Tritura hielo",
+   "Auto-iQ"
+  ],
+  "agotado": false
+ },
+ "mirage-microondas-mwd020e": {
+  "corto": "Horno de microondas Mirage 0.7 pies³ (MWD020E)",
+  "nombre": "Horno de microondas Mirage 0.7 pies³ (MWD020E)",
+  "sub": "electrodomesticos-hogar",
+  "sub_nombre": "Electrodomésticos más vendidos",
+  "cat": "electro",
+  "cat_nombre": "Electrodomésticos y audio",
+  "cat_url": "categoria-electrodomesticos-y-electronicos.html",
+  "url": "producto-mirage-microondas-mwd020e.html",
+  "precio": "1,370",
+  "rating": "4.8",
+  "opiniones": "16,128",
+  "destacados": [
+   "Compacto",
+   "Bloqueo para niños",
+   "+50 mil vendidos"
+  ],
+  "agotado": false
+ },
+ "mirage-boiler-de-paso-flux-6l": {
+  "corto": "Boiler de paso Mirage Flux 6 L/min gas LP",
+  "nombre": "Boiler de paso Mirage Flux 6 L/min gas LP",
+  "sub": "electrodomesticos-hogar",
+  "sub_nombre": "Electrodomésticos más vendidos",
+  "cat": "electro",
+  "cat_nombre": "Electrodomésticos y audio",
+  "cat_url": "categoria-electrodomesticos-y-electronicos.html",
+  "url": "producto-mirage-boiler-de-paso-flux-6l.html",
+  "precio": "1,286",
+  "rating": "4.8",
+  "opiniones": "36,813",
+  "destacados": [
+   "Ahorra gas",
+   "Sin piloto",
+   "+100 mil vendidos"
+  ],
+  "agotado": false
+ },
+ "oster-plancha-vapor-gcstbs5051": {
+  "corto": "Plancha de vapor Oster con suela de cerámica (GCSTBS5051)",
+  "nombre": "Plancha de vapor Oster con suela de cerámica (GCSTBS5051)",
+  "sub": "electrodomesticos-hogar",
+  "sub_nombre": "Electrodomésticos más vendidos",
+  "cat": "electro",
+  "cat_nombre": "Electrodomésticos y audio",
+  "cat_url": "categoria-electrodomesticos-y-electronicos.html",
+  "url": "producto-oster-plancha-vapor-gcstbs5051.html",
+  "precio": "329",
+  "rating": "4.8",
+  "opiniones": "6,512",
+  "destacados": [
+   "Cerámica",
+   "Vapor vertical",
+   "Antigoteo"
+  ],
+  "agotado": false
+ },
+ "rca-parrilla-electrica-rc2000n": {
+  "corto": "Parrilla eléctrica RCA de 2 quemadores (RC2000N)",
+  "nombre": "Parrilla eléctrica RCA de 2 quemadores (RC2000N)",
+  "sub": "electrodomesticos-hogar",
+  "sub_nombre": "Electrodomésticos más vendidos",
+  "cat": "electro",
+  "cat_nombre": "Electrodomésticos y audio",
+  "cat_url": "categoria-electrodomesticos-y-electronicos.html",
+  "url": "producto-rca-parrilla-electrica-rc2000n.html",
+  "precio": "298",
+  "rating": "4.6",
+  "opiniones": "18,654",
+  "destacados": [
+   "2 quemadores",
+   "Sin gas",
+   "+100 mil vendidos"
+  ],
+  "agotado": false
+ },
+ "kozfule-aspiradora-de-mano-5en1": {
+  "corto": "Aspiradora de mano inalámbrica KOZFULE 5 en 1",
+  "nombre": "Aspiradora de mano inalámbrica KOZFULE 5 en 1",
+  "sub": "electrodomesticos-hogar",
+  "sub_nombre": "Electrodomésticos más vendidos",
+  "cat": "electro",
+  "cat_nombre": "Electrodomésticos y audio",
+  "cat_url": "categoria-electrodomesticos-y-electronicos.html",
+  "url": "producto-kozfule-aspiradora-de-mano-5en1.html",
+  "precio": "249",
+  "rating": "4.6",
+  "opiniones": "2,254",
+  "destacados": [
+   "Inalámbrica",
+   "Auto y hogar",
+   "+100 mil vendidos"
+  ],
+  "agotado": false
+ },
+ "hervidor-electrico-acero-1-8l": {
+  "corto": "Hervidor eléctrico de acero inoxidable 1.8 L 1100 W",
+  "nombre": "Hervidor eléctrico de acero inoxidable 1.8 L 1100 W",
+  "sub": "electrodomesticos-hogar",
+  "sub_nombre": "Electrodomésticos más vendidos",
+  "cat": "electro",
+  "cat_nombre": "Electrodomésticos y audio",
+  "cat_url": "categoria-electrodomesticos-y-electronicos.html",
+  "url": "producto-hervidor-electrico-acero-1-8l.html",
+  "precio": "168",
+  "rating": "4.7",
+  "opiniones": "7,139",
+  "destacados": [
+   "1.8 L",
+   "Apagado automático",
+   "+50 mil vendidos"
+  ],
+  "agotado": false
+ },
+ "cama-perro-mediana-afelpada": {
+  "corto": "Cama XL para perro mediano o grande, de gamuza, lavable y a prueba de agua",
+  "nombre": "Cama XL para perro mediano o grande, de gamuza, lavable y a prueba de agua",
+  "sub": "mascotas-tendencia",
+  "sub_nombre": "Lo que está de moda para mascotas",
+  "cat": "mascotas",
+  "cat_nombre": "Mascotas",
+  "cat_url": "categoria-mascotas.html",
+  "url": "producto-cama-perro-mediana-afelpada.html",
+  "precio": "579",
+  "rating": "4.7",
+  "opiniones": "478",
+  "destacados": [
+   "Talla XL",
+   "Lavable",
+   "Antideslizante"
+  ],
+  "agotado": false
+ },
+ "arenero-cerrado-gato-antiolores": {
+  "corto": "Arenero cerrado para gato con puerta, pala y filtro antiolores",
+  "nombre": "Arenero cerrado para gato con puerta, pala y filtro antiolores",
+  "sub": "mascotas-tendencia",
+  "sub_nombre": "Lo que está de moda para mascotas",
+  "cat": "mascotas",
+  "cat_nombre": "Mascotas",
+  "cat_url": "categoria-mascotas.html",
+  "url": "producto-arenero-cerrado-gato-antiolores.html",
+  "precio": "298",
+  "rating": "4.8",
+  "opiniones": "3,957",
+  "destacados": [
+   "Antiolores",
+   "Incluye pala",
+   "Con puerta"
+  ],
+  "agotado": false
+ },
+ "rascador-poste-gato-53cm": {
+  "corto": "Rascador poste 53 cm",
+  "nombre": "Rascador poste para gato 53 cm de sisal natural con juguete",
+  "sub": "mascotas-tendencia",
+  "sub_nombre": "Lo que está de moda para mascotas",
+  "cat": "mascotas",
+  "cat_nombre": "Mascotas",
+  "cat_url": "categoria-mascotas.html",
+  "url": "producto-rascador-poste-gato-53cm.html",
+  "precio": "212",
+  "rating": "4.8",
+  "opiniones": "293",
+  "destacados": [
+   "Sisal natural",
+   "53 cm",
+   "Con juguete"
+  ],
+  "agotado": false
+ },
+ "rascador-alfombra-gato-mayana": {
+  "corto": "Rascador alfombra Mayana",
+  "nombre": "Rascador alfombra para gato Mayana 50 × 25 cm",
+  "sub": "mascotas-tendencia",
+  "sub_nombre": "Lo que está de moda para mascotas",
+  "cat": "mascotas",
+  "cat_nombre": "Mascotas",
+  "cat_url": "categoria-mascotas.html",
+  "url": "producto-rascador-alfombra-gato-mayana.html",
+  "precio": "207",
+  "rating": "4.6",
+  "opiniones": "370",
+  "destacados": [
+   "Compacto",
+   "Sisal",
+   "Económico"
+  ],
+  "agotado": false
+ },
+ "pechera-mr-wuff-malla-con-correa": {
+  "corto": "Pechera arnés Mr Wuff de malla transpirable con correa, para perro o gato",
+  "nombre": "Pechera arnés Mr Wuff de malla transpirable con correa, para perro o gato",
+  "sub": "mascotas-tendencia",
+  "sub_nombre": "Lo que está de moda para mascotas",
+  "cat": "mascotas",
+  "cat_nombre": "Mascotas",
+  "cat_url": "categoria-mascotas.html",
+  "url": "producto-pechera-mr-wuff-malla-con-correa.html",
+  "precio": "85",
+  "rating": "4.4",
+  "opiniones": "2,132",
+  "destacados": [
+   "Incluye correa",
+   "Tienda oficial",
+   "Muy económico"
+  ],
+  "agotado": false
+ },
+ "nupec-felino-indoor-3kg": {
+  "corto": "Nupec Felino Adulto Indoor 3 kg (pollo, salmón y arroz)",
+  "nombre": "Nupec Felino Adulto Indoor 3 kg (pollo, salmón y arroz)",
+  "sub": "mascotas-tendencia",
+  "sub_nombre": "Lo que está de moda para mascotas",
+  "cat": "mascotas",
+  "cat_nombre": "Mascotas",
+  "cat_url": "categoria-mascotas.html",
+  "url": "producto-nupec-felino-indoor-3kg.html",
+  "precio": "531",
+  "rating": "4.9",
+  "opiniones": "24,149",
+  "destacados": [
+   "4.9 estrellas",
+   "+100 mil vendidos",
+   "Gato de interior"
+  ],
+  "agotado": false
+ },
+ "panos-entrenadores-perro-100": {
+  "corto": "Paños entrenadores para perro 45 × 33 cm, 100 piezas",
+  "nombre": "Paños entrenadores para perro 45 × 33 cm, 100 piezas",
+  "sub": "mascotas-tendencia",
+  "sub_nombre": "Lo que está de moda para mascotas",
+  "cat": "mascotas",
+  "cat_nombre": "Mascotas",
+  "cat_url": "categoria-mascotas.html",
+  "url": "producto-panos-entrenadores-perro-100.html",
+  "precio": "182",
+  "rating": "4.6",
+  "opiniones": "803",
+  "destacados": [
+   "100 piezas",
+   "Control de olor",
+   "Cachorros"
+  ],
+  "agotado": false
+ },
+ "arco-rascador-masajeador-gato": {
+  "corto": "Arco masajeador y rascador para gato con cepillo",
+  "nombre": "Arco masajeador y rascador para gato con cepillo",
+  "sub": "mascotas-tendencia",
+  "sub_nombre": "Lo que está de moda para mascotas",
+  "cat": "mascotas",
+  "cat_nombre": "Mascotas",
+  "cat_url": "categoria-mascotas.html",
+  "url": "producto-arco-rascador-masajeador-gato.html",
+  "precio": "198",
+  "rating": "4.5",
+  "opiniones": "333",
+  "destacados": [
+   "Viral",
+   "Se cepilla solo",
+   "Con juguete"
+  ],
+  "agotado": false
+ },
+ "mercado-pago-point-smart-2": {
+  "corto": "Terminal Mercado Pago Point Smart 2 con internet gratis",
+  "nombre": "Terminal Mercado Pago Point Smart 2 con internet gratis",
+  "sub": "insumos-para-negocios",
+  "sub_nombre": "Insumos para negocios de comida",
+  "cat": "negocios",
+  "cat_nombre": "Para tu negocio",
+  "cat_url": "categoria-para-tu-negocio.html",
+  "url": "producto-mercado-pago-point-smart-2.html",
+  "precio": "449",
+  "rating": "4.8",
+  "opiniones": "56,153",
+  "destacados": [
+   "Internet gratis",
+   "Imprime tickets",
+   "+250 mil vendidos"
+  ],
+  "agotado": false
+ },
+ "bascula-comercial-digital-40kg": {
+  "corto": "Báscula comercial digital 40 kg de acero inoxidable",
+  "nombre": "Báscula comercial digital 40 kg de acero inoxidable",
+  "sub": "insumos-para-negocios",
+  "sub_nombre": "Insumos para negocios de comida",
+  "cat": "negocios",
+  "cat_nombre": "Para tu negocio",
+  "cat_url": "categoria-para-tu-negocio.html",
+  "url": "producto-bascula-comercial-digital-40kg.html",
+  "precio": "399",
+  "rating": "4.7",
+  "opiniones": "4,176",
+  "destacados": [
+   "40 kg",
+   "Acero inoxidable",
+   "+10 mil vendidos"
+  ],
+  "agotado": false
+ },
+ "freidora-industrial-electrica-6l": {
+  "corto": "Freidora de aceite eléctrica industrial 6 L de acero inoxidable",
+  "nombre": "Freidora de aceite eléctrica industrial 6 L de acero inoxidable",
+  "sub": "insumos-para-negocios",
+  "sub_nombre": "Insumos para negocios de comida",
+  "cat": "negocios",
+  "cat_nombre": "Para tu negocio",
+  "cat_url": "categoria-para-tu-negocio.html",
+  "url": "producto-freidora-industrial-electrica-6l.html",
+  "precio": "619",
+  "rating": "4.8",
+  "opiniones": "4,904",
+  "destacados": [
+   "6 L",
+   "2500 W",
+   "Tienda oficial"
+  ],
+  "agotado": false
+ },
+ "guantes-nitrilo-uniseal-100": {
+  "corto": "Guantes de nitrilo UniSeal azules, caja con 100",
+  "nombre": "Guantes de nitrilo UniSeal azules, caja con 100",
+  "sub": "insumos-para-negocios",
+  "sub_nombre": "Insumos para negocios de comida",
+  "cat": "negocios",
+  "cat_nombre": "Para tu negocio",
+  "cat_url": "categoria-para-tu-negocio.html",
+  "url": "producto-guantes-nitrilo-uniseal-100.html",
+  "precio": "204",
+  "rating": "4.9",
+  "opiniones": "15,976",
+  "destacados": [
+   "Nitrilo",
+   "Sin látex",
+   "4.9 estrellas"
+  ],
+  "agotado": false
+ },
+ "charolas-barco-carton-antigrasa-250": {
+  "corto": "Charolas barco (250)",
+  "nombre": "Charolas barco de cartón kraft antigrasa, 250 piezas",
+  "sub": "insumos-para-negocios",
+  "sub_nombre": "Insumos para negocios de comida",
+  "cat": "negocios",
+  "cat_nombre": "Para tu negocio",
+  "cat_url": "categoria-para-tu-negocio.html",
+  "url": "producto-charolas-barco-carton-antigrasa-250.html",
+  "precio": "369",
+  "rating": "4.9",
+  "opiniones": "11",
+  "destacados": [
+   "250 piezas",
+   "Biodegradable",
+   "Antigrasa"
+  ],
+  "agotado": false
+ },
+ "charola-855-carton-ecologico-51": {
+  "corto": "Charola 855 (51)",
+  "nombre": "Charola 855 de cartón ecológico, 51 piezas",
+  "sub": "insumos-para-negocios",
+  "sub_nombre": "Insumos para negocios de comida",
+  "cat": "negocios",
+  "cat_nombre": "Para tu negocio",
+  "cat_url": "categoria-para-tu-negocio.html",
+  "url": "producto-charola-855-carton-ecologico-51.html",
+  "precio": "127",
+  "rating": "4.4",
+  "opiniones": "18",
+  "destacados": [
+   "Tamaño 855",
+   "Compostable",
+   "51 piezas"
+  ],
+  "agotado": false
+ },
+ "harina-trigo-hoja-de-plata-10kg": {
+  "corto": "Harina de trigo Hoja de Plata 10 kg",
+  "nombre": "Harina de trigo Hoja de Plata 10 kg",
+  "sub": "insumos-para-negocios",
+  "sub_nombre": "Insumos para negocios de comida",
+  "cat": "negocios",
+  "cat_nombre": "Para tu negocio",
+  "cat_url": "categoria-para-tu-negocio.html",
+  "url": "producto-harina-trigo-hoja-de-plata-10kg.html",
+  "precio": "222",
+  "rating": "4.9",
+  "opiniones": "2,051",
+  "destacados": [
+   "10 kg",
+   "Directo de fábrica",
+   "4.9 estrellas"
+  ],
+  "agotado": false
+ },
+ "mayonesa-mccormick-limon-1-2kg": {
+  "corto": "Mayonesa McCormick con jugo de limón 1.2 kg",
+  "nombre": "Mayonesa McCormick con jugo de limón 1.2 kg",
+  "sub": "insumos-para-negocios",
+  "sub_nombre": "Insumos para negocios de comida",
+  "cat": "negocios",
+  "cat_nombre": "Para tu negocio",
+  "cat_url": "categoria-para-tu-negocio.html",
+  "url": "producto-mayonesa-mccormick-limon-1-2kg.html",
+  "precio": "261",
+  "rating": "4.9",
+  "opiniones": "2,682",
+  "destacados": [
+   "1.2 kg",
+   "McCormick",
+   "4.9 estrellas"
+  ],
+  "agotado": false
+ },
+ "omron-x2-basico-baumanometro": {
+  "corto": "Omron X2 Básico",
+  "nombre": "Baumanómetro de brazo Omron X2 Básico (HEM-7121J)",
+  "sub": "salud-y-botiquin",
+  "sub_nombre": "Salud y botiquín",
+  "cat": "salud",
+  "cat_nombre": "Salud y botiquín",
+  "cat_url": "categoria-salud-y-botiquin.html",
+  "url": "producto-omron-x2-basico-baumanometro.html",
+  "precio": "1,244",
+  "rating": "4.6",
+  "opiniones": "191",
+  "destacados": [
+   "Omron",
+   "4.9 estrellas",
+   "Tienda oficial"
+  ],
+  "agotado": false
+ },
+ "beurer-bm27-baumanometro": {
+  "corto": "Beurer BM27",
+  "nombre": "Baumanómetro de brazo Beurer BM27 con detector de arritmias",
+  "sub": "salud-y-botiquin",
+  "sub_nombre": "Salud y botiquín",
+  "cat": "salud",
+  "cat_nombre": "Salud y botiquín",
+  "cat_url": "categoria-salud-y-botiquin.html",
+  "url": "producto-beurer-bm27-baumanometro.html",
+  "precio": "568",
+  "rating": "4.8",
+  "opiniones": "12,626",
+  "destacados": [
+   "4 usuarios",
+   "120 memorias",
+   "Tienda oficial"
+  ],
+  "agotado": false
+ },
+ "farmadar-termometro-infrarrojo-ad802": {
+  "corto": "Termómetro Farmadar",
+  "nombre": "Termómetro infrarrojo sin contacto Farmadar (AD-802)",
+  "sub": "salud-y-botiquin",
+  "sub_nombre": "Salud y botiquín",
+  "cat": "salud",
+  "cat_nombre": "Salud y botiquín",
+  "cat_url": "categoria-salud-y-botiquin.html",
+  "url": "producto-farmadar-termometro-infrarrojo-ad802.html",
+  "precio": "179",
+  "rating": "4.7",
+  "opiniones": "37",
+  "destacados": [
+   "Sin contacto",
+   "3 segundos",
+   "Registro COFEPRIS"
+  ],
+  "agotado": false
+ },
+ "sacre-termometro-infrarrojo-ad801": {
+  "corto": "Termómetro Sacré",
+  "nombre": "Termómetro infrarrojo Sacré Solutions (AD801)",
+  "sub": "salud-y-botiquin",
+  "sub_nombre": "Salud y botiquín",
+  "cat": "salud",
+  "cat_nombre": "Salud y botiquín",
+  "cat_url": "categoria-salud-y-botiquin.html",
+  "url": "producto-sacre-termometro-infrarrojo-ad801.html",
+  "precio": "159",
+  "rating": "4.5",
+  "opiniones": "160",
+  "destacados": [
+   "Sin contacto",
+   "+10 mil vendidos",
+   "Memoria"
+  ],
+  "agotado": false
+ },
+ "sonolife-oximetro-dedo-a12": {
+  "corto": "Oxímetro Sonolife",
+  "nombre": "Oxímetro de dedo Sonolife A12 para adultos y niños",
+  "sub": "salud-y-botiquin",
+  "sub_nombre": "Salud y botiquín",
+  "cat": "salud",
+  "cat_nombre": "Salud y botiquín",
+  "cat_url": "categoria-salud-y-botiquin.html",
+  "url": "producto-sonolife-oximetro-dedo-a12.html",
+  "precio": "194",
+  "rating": "4.6",
+  "opiniones": "530",
+  "destacados": [
+   "Adultos y niños",
+   "Con alarma",
+   "+5 mil vendidos"
+  ],
+  "agotado": false
+ },
+ "xignal-md300c2-oximetro": {
+  "corto": "Oxímetro Xignal MD300C2",
+  "nombre": "Oxímetro de dedo Xignal MD300C2 con pantalla OLED",
+  "sub": "salud-y-botiquin",
+  "sub_nombre": "Salud y botiquín",
+  "cat": "salud",
+  "cat_nombre": "Salud y botiquín",
+  "cat_url": "categoria-salud-y-botiquin.html",
+  "url": "producto-xignal-md300c2-oximetro.html",
+  "precio": "431",
+  "rating": "4.8",
+  "opiniones": "1,980",
+  "destacados": [
+   "Adultos y niños",
+   "OLED",
+   "+10 mil vendidos"
+  ],
+  "agotado": false
+ },
+ "jaloma-botiquin-22-piezas": {
+  "corto": "Botiquín de primeros auxilios Jaloma, 22 piezas",
+  "nombre": "Botiquín de primeros auxilios Jaloma, 22 piezas",
+  "sub": "salud-y-botiquin",
+  "sub_nombre": "Salud y botiquín",
+  "cat": "salud",
+  "cat_nombre": "Salud y botiquín",
+  "cat_url": "categoria-salud-y-botiquin.html",
+  "url": "producto-jaloma-botiquin-22-piezas.html",
+  "precio": "179",
+  "rating": "4.8",
+  "opiniones": "857",
+  "destacados": [
+   "22 piezas",
+   "Jaloma",
+   "Tienda oficial"
+  ],
+  "agotado": false
+ },
+ "caja-botiquin-organizadora-just-simple": {
+  "corto": "Caja organizadora para botiquín de primeros auxilios",
+  "nombre": "Caja organizadora para botiquín de primeros auxilios",
+  "sub": "salud-y-botiquin",
+  "sub_nombre": "Salud y botiquín",
+  "cat": "salud",
+  "cat_nombre": "Salud y botiquín",
+  "cat_url": "categoria-salud-y-botiquin.html",
+  "url": "producto-caja-botiquin-organizadora-just-simple.html",
+  "precio": "201",
+  "rating": "4.9",
+  "opiniones": "125",
+  "destacados": [
+   "Organizadora",
+   "Portátil",
+   "4.9 estrellas"
+  ],
+  "agotado": false
+ },
+ "hawkers-one-black-dark": {
+  "corto": "Hawkers One",
+  "nombre": "Lentes de sol Hawkers One Black Dark",
+  "sub": "accesorios-de-moda",
+  "sub_nombre": "Accesorios de moda",
+  "cat": "moda",
+  "cat_nombre": "Moda y accesorios",
+  "cat_url": "categoria-moda-y-elegancia.html",
+  "url": "producto-hawkers-one-black-dark.html",
+  "precio": "383",
+  "rating": "4.8",
+  "opiniones": "20,789",
+  "destacados": [
+   "Tienda oficial",
+   "UV",
+   "+100 mil vendidos"
+  ],
+  "agotado": false
+ },
+ "casio-vintage-aq-230a": {
+  "corto": "Casio Vintage AQ-230A",
+  "nombre": "Reloj Casio Vintage AQ-230A plateado unisex",
+  "sub": "accesorios-de-moda",
+  "sub_nombre": "Accesorios de moda",
+  "cat": "moda",
+  "cat_nombre": "Moda y accesorios",
+  "cat_url": "categoria-moda-y-elegancia.html",
+  "url": "producto-casio-vintage-aq-230a.html",
+  "precio": "654",
+  "rating": "4.7",
+  "opiniones": "2,855",
+  "destacados": [
+   "Retro",
+   "Acero",
+   "Unisex"
+  ],
+  "agotado": false
+ },
+ "casio-mtp-v001d-1b": {
+  "corto": "Casio MTP-V001",
+  "nombre": "Reloj Casio MTP-V001D-1B de acero, fondo negro",
+  "sub": "accesorios-de-moda",
+  "sub_nombre": "Accesorios de moda",
+  "cat": "moda",
+  "cat_nombre": "Moda y accesorios",
+  "cat_url": "categoria-moda-y-elegancia.html",
+  "url": "producto-casio-mtp-v001d-1b.html",
+  "precio": "1,099",
+  "rating": "4.8",
+  "opiniones": "14,868",
+  "destacados": [
+   "Clásico",
+   "Acero",
+   "+10 mil vendidos"
+  ],
+  "agotado": false
+ },
+ "lige-smartwatch-lavanda": {
+  "corto": "Smartwatch Lige color lavanda con correa de silicona",
+  "nombre": "Smartwatch Lige color lavanda con correa de silicona",
+  "sub": "accesorios-de-moda",
+  "sub_nombre": "Accesorios de moda",
+  "cat": "moda",
+  "cat_nombre": "Moda y accesorios",
+  "cat_url": "categoria-moda-y-elegancia.html",
+  "url": "producto-lige-smartwatch-lavanda.html",
+  "precio": "298",
+  "rating": "4.7",
+  "opiniones": "682",
+  "destacados": [
+   "Lavanda",
+   "Android e iOS",
+   "Económico"
+  ],
+  "agotado": false
+ },
+ "bolsa-tote-negra-antirrobo": {
+  "corto": "Bolsa tote negra para mujer con cierre antirrobo",
+  "nombre": "Bolsa tote negra para mujer con cierre antirrobo",
+  "sub": "accesorios-de-moda",
+  "sub_nombre": "Accesorios de moda",
+  "cat": "moda",
+  "cat_nombre": "Moda y accesorios",
+  "cat_url": "categoria-moda-y-elegancia.html",
+  "url": "producto-bolsa-tote-negra-antirrobo.html",
+  "precio": "368",
+  "rating": "4.8",
+  "opiniones": "87",
+  "destacados": [
+   "Tote",
+   "Antirrobo",
+   "Correa removible"
+  ],
+  "agotado": false
+ },
+ "aretes-zirconia-plata-925-4-pares": {
+  "corto": "Aretes de zirconia de plata 925, 4 pares",
+  "nombre": "Aretes de zirconia de plata 925, 4 pares",
+  "sub": "accesorios-de-moda",
+  "sub_nombre": "Accesorios de moda",
+  "cat": "moda",
+  "cat_nombre": "Moda y accesorios",
+  "cat_url": "categoria-moda-y-elegancia.html",
+  "url": "producto-aretes-zirconia-plata-925-4-pares.html",
+  "precio": "120",
+  "rating": "4.7",
+  "opiniones": "27",
+  "destacados": [
+   "4 pares",
+   "Plata 925",
+   "Hipoalergénicos"
+  ],
+  "agotado": false
+ },
+ "cinturon-vestir-piel-miel": {
+  "corto": "Cinturón de vestir de piel recuperada color miel",
+  "nombre": "Cinturón de vestir de piel recuperada color miel",
+  "sub": "accesorios-de-moda",
+  "sub_nombre": "Accesorios de moda",
+  "cat": "moda",
+  "cat_nombre": "Moda y accesorios",
+  "cat_url": "categoria-moda-y-elegancia.html",
+  "url": "producto-cinturon-vestir-piel-miel.html",
+  "precio": "199",
+  "rating": "4.5",
+  "opiniones": "3,511",
+  "destacados": [
+   "Color miel",
+   "Varias tallas",
+   "Reciclado"
+  ],
+  "agotado": false
+ },
+ "lentes-polarizados-fotocromaticos": {
+  "corto": "Lentes polarizados fotocromáticos",
+  "nombre": "Lentes de sol polarizados fotocromáticos con armazón de metal",
+  "sub": "accesorios-de-moda",
+  "sub_nombre": "Accesorios de moda",
+  "cat": "moda",
+  "cat_nombre": "Moda y accesorios",
+  "cat_url": "categoria-moda-y-elegancia.html",
+  "url": "producto-lentes-polarizados-fotocromaticos.html",
+  "precio": "98",
+  "rating": "4.5",
+  "opiniones": "1,590",
+  "destacados": [
+   "Polarizados",
+   "UV400",
+   "Muy económico"
+  ],
+  "agotado": false
+ },
+ "arbol-navidad-solnow-180cm": {
+  "corto": "Árbol Solnow 1.8 m",
+  "nombre": "Árbol de Navidad Solnow 1.8 m con 650 ramas",
+  "sub": "decoracion-navidena",
+  "sub_nombre": "Navidad y posadas",
+  "cat": "hogar",
+  "cat_nombre": "Hogar y Navidad",
+  "cat_url": "categoria-hogar-y-navidad.html",
+  "url": "producto-arbol-navidad-solnow-180cm.html",
+  "precio": "564",
+  "rating": "4.7",
+  "opiniones": "1,047",
+  "destacados": [
+   "1.8 m",
+   "650 ramas",
+   "Base de metal"
+  ],
+  "agotado": false
+ },
+ "cortina-luces-led-300-3x3-2pz": {
+  "corto": "Cortina de luces 300 LED",
+  "nombre": "Cortina de luces LED 3 × 3 m, 300 LED, 2 piezas, USB",
+  "sub": "decoracion-navidena",
+  "sub_nombre": "Navidad y posadas",
+  "cat": "hogar",
+  "cat_nombre": "Hogar y Navidad",
+  "cat_url": "categoria-hogar-y-navidad.html",
+  "url": "producto-cortina-luces-led-300-3x3-2pz.html",
+  "precio": "145",
+  "rating": "4.8",
+  "opiniones": "23,667",
+  "destacados": [
+   "300 LED",
+   "Control remoto",
+   "2 piezas"
+  ],
+  "agotado": false
+ },
+ "luces-navidad-laspang-62m-500led": {
+  "corto": "Luces Laspang 62 m",
+  "nombre": "Serie de luces de Navidad Laspang 62 m, 500 LED multicolor, 8 modos",
+  "sub": "decoracion-navidena",
+  "sub_nombre": "Navidad y posadas",
+  "cat": "hogar",
+  "cat_nombre": "Hogar y Navidad",
+  "cat_url": "categoria-hogar-y-navidad.html",
+  "url": "producto-luces-navidad-laspang-62m-500led.html",
+  "precio": "282",
+  "rating": "4.8",
+  "opiniones": "1,537",
+  "destacados": [
+   "62 m",
+   "500 LED",
+   "+10 mil vendidas"
+  ],
+  "agotado": false
+ },
+ "mesa-plegable-180m-portafolio": {
+  "corto": "Mesa plegable 1.80 m",
+  "nombre": "Mesa plegable blanca 1.80 m tipo portafolio",
+  "sub": "decoracion-navidena",
+  "sub_nombre": "Navidad y posadas",
+  "cat": "hogar",
+  "cat_nombre": "Hogar y Navidad",
+  "cat_url": "categoria-hogar-y-navidad.html",
+  "url": "producto-mesa-plegable-180m-portafolio.html",
+  "precio": "666",
+  "rating": "4.7",
+  "opiniones": "19,892",
+  "destacados": [
+   "1.80 m",
+   "8 personas",
+   "Plegable"
+  ],
+  "agotado": false
+ },
+ "espejo-led-touch-bano-vunesta": {
+  "corto": "Espejo LED Vunesta",
+  "nombre": "Espejo de pared con luz LED touch y 3 tonos de luz",
+  "sub": "hogar-y-organizacion",
+  "sub_nombre": "Hogar y organización",
+  "cat": "hogar",
+  "cat_nombre": "Hogar y Navidad",
+  "cat_url": "categoria-hogar-y-navidad.html",
+  "url": "producto-espejo-led-touch-bano-vunesta.html",
+  "precio": "198",
+  "rating": "4.8",
+  "opiniones": "7,342",
+  "destacados": [
+   "Luz LED",
+   "3 tonos",
+   "Touch"
+  ],
+  "agotado": false
+ },
+ "sabanas-matrimonial-cuory-3000-hilos": {
+  "corto": "Sábanas Cuory matrimonial",
+  "nombre": "Juego de sábanas matrimonial Cuory línea 3000, microfibra",
+  "sub": "hogar-y-organizacion",
+  "sub_nombre": "Hogar y organización",
+  "cat": "hogar",
+  "cat_nombre": "Hogar y Navidad",
+  "cat_url": "categoria-hogar-y-navidad.html",
+  "url": "producto-sabanas-matrimonial-cuory-3000-hilos.html",
+  "precio": "169",
+  "rating": "4.7",
+  "opiniones": "82,259",
+  "destacados": [
+   "Matrimonial",
+   "4 piezas",
+   "82 mil opiniones"
+  ],
+  "agotado": false
+ },
+ "recipientes-hermeticos-24-pz-raganet": {
+  "corto": "Recipientes 24 pz",
+  "nombre": "Recipientes herméticos de plástico, 24 piezas",
+  "sub": "hogar-y-organizacion",
+  "sub_nombre": "Hogar y organización",
+  "cat": "hogar",
+  "cat_nombre": "Hogar y Navidad",
+  "cat_url": "categoria-hogar-y-navidad.html",
+  "url": "producto-recipientes-hermeticos-24-pz-raganet.html",
+  "precio": "349",
+  "rating": "4.8",
+  "opiniones": "28,951",
+  "destacados": [
+   "24 piezas",
+   "Herméticos",
+   "Microondas"
+  ],
+  "agotado": false
+ },
+ "recipientes-vidrio-hermeticos-5-pz-raganet": {
+  "corto": "Recipientes de vidrio 5 pz",
+  "nombre": "Recipientes herméticos de vidrio, 5 piezas",
+  "sub": "hogar-y-organizacion",
+  "sub_nombre": "Hogar y organización",
+  "cat": "hogar",
+  "cat_nombre": "Hogar y Navidad",
+  "cat_url": "categoria-hogar-y-navidad.html",
+  "url": "producto-recipientes-vidrio-hermeticos-5-pz-raganet.html",
+  "precio": "248",
+  "rating": "4.8",
+  "opiniones": "6,267",
+  "destacados": [
+   "Vidrio",
+   "5 piezas",
+   "Herméticos"
+  ],
+  "agotado": false
+ },
+ "ganchos-terciopelo-50-selectshop": {
+  "corto": "Ganchos SelectShop 50 pz",
+  "nombre": "Ganchos de terciopelo antideslizantes SelectShop HG16C1, 50 piezas",
+  "sub": "hogar-y-organizacion",
+  "sub_nombre": "Hogar y organización",
+  "cat": "hogar",
+  "cat_nombre": "Hogar y Navidad",
+  "cat_url": "categoria-hogar-y-navidad.html",
+  "url": "producto-ganchos-terciopelo-50-selectshop.html",
+  "precio": "259",
+  "rating": "4.8",
+  "opiniones": "13,678",
+  "destacados": [
+   "50 piezas",
+   "+100 mil vendidos",
+   "Antideslizantes"
+  ],
+  "agotado": false
+ },
+ "xiaomi-redmi-buds-6-play": {
+  "corto": "Redmi Buds 6 Play",
+  "nombre": "Audífonos Xiaomi Redmi Buds 6 Play",
+  "sub": "audio-y-streaming",
+  "sub_nombre": "Audífonos, bocinas y streaming",
+  "cat": "compu",
+  "cat_nombre": "Audio y tecnología",
+  "cat_url": "categoria-audio-tecnologia.html",
+  "url": "producto-xiaomi-redmi-buds-6-play.html",
+  "precio": "209",
+  "rating": "4.8",
+  "opiniones": "238,423",
+  "destacados": [
+   "36 h",
+   "Bluetooth 5.4",
+   "238 mil opiniones"
+  ],
+  "agotado": false
+ },
+ "anker-soundcore-p30i": {
+  "corto": "Soundcore P30i",
+  "nombre": "Audífonos Anker Soundcore P30i con cancelación de ruido",
+  "sub": "audio-y-streaming",
+  "sub_nombre": "Audífonos, bocinas y streaming",
+  "cat": "compu",
+  "cat_nombre": "Audio y tecnología",
+  "cat_url": "categoria-audio-tecnologia.html",
+  "url": "producto-anker-soundcore-p30i.html",
+  "precio": "519",
+  "rating": "4.7",
+  "opiniones": "15",
+  "destacados": [
+   "ANC",
+   "45 h",
+   "+50 mil vendidos"
+  ],
+  "agotado": false
+ },
+ "jbl-vibe-beam-2": {
+  "corto": "JBL Vibe Beam 2",
+  "nombre": "Audífonos JBL Vibe Beam 2 con cancelación de ruido",
+  "sub": "audio-y-streaming",
+  "sub_nombre": "Audífonos, bocinas y streaming",
+  "cat": "compu",
+  "cat_nombre": "Audio y tecnología",
+  "cat_url": "categoria-audio-tecnologia.html",
+  "url": "producto-jbl-vibe-beam-2.html",
+  "precio": "1,210",
+  "rating": "4.8",
+  "opiniones": "1,038",
+  "destacados": [
+   "JBL",
+   "ANC",
+   "IP54"
+  ],
+  "agotado": false
+ },
+ "sony-wh-ch520": {
+  "corto": "Sony WH-CH520",
+  "nombre": "Audífonos de diadema Sony WH-CH520",
+  "sub": "audio-y-streaming",
+  "sub_nombre": "Audífonos, bocinas y streaming",
+  "cat": "compu",
+  "cat_nombre": "Audio y tecnología",
+  "cat_url": "categoria-audio-tecnologia.html",
+  "url": "producto-sony-wh-ch520.html",
+  "precio": "699",
+  "rating": "4.9",
+  "opiniones": "66,673",
+  "destacados": [
+   "Diadema",
+   "Sony",
+   "4.9"
+  ],
+  "agotado": false
+ },
+ "amazon-echo-dot-5": {
+  "corto": "Echo Dot 5ª gen",
+  "nombre": "Bocina inteligente Amazon Echo Dot 5ª generación con Alexa",
+  "sub": "audio-y-streaming",
+  "sub_nombre": "Audífonos, bocinas y streaming",
+  "cat": "compu",
+  "cat_nombre": "Audio y tecnología",
+  "cat_url": "categoria-audio-tecnologia.html",
+  "url": "producto-amazon-echo-dot-5.html",
+  "precio": "1,099",
+  "rating": "4.8",
+  "opiniones": "194,201",
+  "destacados": [
+   "Alexa",
+   "Wi-Fi",
+   "194 mil opiniones"
+  ],
+  "agotado": false
+ },
+ "roku-streaming-stick-3840": {
+  "corto": "Roku Streaming Stick",
+  "nombre": "Roku Streaming Stick (3840) con control de voz",
+  "sub": "audio-y-streaming",
+  "sub_nombre": "Audífonos, bocinas y streaming",
+  "cat": "compu",
+  "cat_nombre": "Audio y tecnología",
+  "cat_url": "categoria-audio-tecnologia.html",
+  "url": "producto-roku-streaming-stick-3840.html",
+  "precio": "756",
+  "rating": "4.9",
+  "opiniones": "82,261",
+  "destacados": [
+   "Convierte tu TV",
+   "Control de voz",
+   "4.9"
+  ],
+  "agotado": false
+ },
+ "starlink-mini": {
+  "corto": "Starlink Mini",
+  "nombre": "Kit de internet satelital Starlink Mini",
+  "sub": "accesorios-de-tecnologia",
+  "sub_nombre": "Accesorios de tecnología",
+  "cat": "compu",
+  "cat_nombre": "Audio y tecnología",
+  "cat_url": "categoria-audio-tecnologia.html",
+  "url": "producto-starlink-mini.html",
+  "precio": "2,099",
+  "rating": "4.9",
+  "opiniones": "78,443",
+  "destacados": [
+   "Internet satelital",
+   "Portátil",
+   "4.9"
+  ],
+  "agotado": false
+ },
+ "regulador-koblenz-rs-1410": {
+  "corto": "Koblenz RS-1410",
+  "nombre": "Regulador de voltaje Koblenz RS-1410, 8 contactos",
+  "sub": "accesorios-de-tecnologia",
+  "sub_nombre": "Accesorios de tecnología",
+  "cat": "compu",
+  "cat_nombre": "Audio y tecnología",
+  "cat_url": "categoria-audio-tecnologia.html",
+  "url": "producto-regulador-koblenz-rs-1410.html",
+  "precio": "369",
+  "rating": "4.8",
+  "opiniones": "49,975",
+  "destacados": [
+   "8 contactos",
+   "1410 VA",
+   "Koblenz"
+  ],
+  "agotado": false
+ },
+ "soporte-tv-articulado-14-55": {
+  "corto": "Soporte TV articulado",
+  "nombre": "Soporte de pared articulado para TV de 14\" a 55\"",
+  "sub": "accesorios-de-tecnologia",
+  "sub_nombre": "Accesorios de tecnología",
+  "cat": "compu",
+  "cat_nombre": "Audio y tecnología",
+  "cat_url": "categoria-audio-tecnologia.html",
+  "url": "producto-soporte-tv-articulado-14-55.html",
+  "precio": "196",
+  "rating": "4.8",
+  "opiniones": "4,024",
+  "destacados": [
+   "14\"–55\"",
+   "30 kg",
+   "Articulado"
+  ],
+  "agotado": false
+ },
+ "mouse-inalambrico-silencioso-recargable": {
+  "corto": "Mouse silencioso recargable",
+  "nombre": "Mouse inalámbrico silencioso recargable, Bluetooth y 2.4 G",
+  "sub": "accesorios-de-tecnologia",
+  "sub_nombre": "Accesorios de tecnología",
+  "cat": "compu",
+  "cat_nombre": "Audio y tecnología",
+  "cat_url": "categoria-audio-tecnologia.html",
+  "url": "producto-mouse-inalambrico-silencioso-recargable.html",
+  "precio": "78",
+  "rating": "4.8",
+  "opiniones": "1,860",
+  "destacados": [
+   "Silencioso",
+   "Recargable",
+   "Doble conexión"
+  ],
+  "agotado": false
+ },
+ "power-bank-1hora-20000mah": {
+  "corto": "Power bank 1Hora 20,000 mAh",
+  "nombre": "Batería externa 1Hora 20,000 mAh con carga rápida 22.5 W",
+  "sub": "accesorios-de-tecnologia",
+  "sub_nombre": "Accesorios de tecnología",
+  "cat": "compu",
+  "cat_nombre": "Audio y tecnología",
+  "cat_url": "categoria-audio-tecnologia.html",
+  "url": "producto-power-bank-1hora-20000mah.html",
+  "precio": "300",
+  "rating": "4.8",
+  "opiniones": "29,151",
+  "destacados": [
+   "20,000 mAh",
+   "22.5 W",
+   "3 puertos"
+  ],
+  "agotado": false
+ },
+ "birdman-creatina-450g": {
+  "corto": "Creatina Birdman 450 g",
+  "nombre": "Creatina monohidratada Birdman 450 g sin sabor",
+  "sub": "suplementos-deportivos",
+  "sub_nombre": "Suplementos deportivos",
+  "cat": "deportes",
+  "cat_nombre": "Deportes y fitness",
+  "cat_url": "categoria-deportes-y-fitness.html",
+  "url": "producto-birdman-creatina-450g.html",
+  "precio": "446",
+  "rating": "4.9",
+  "opiniones": "81,378",
+  "destacados": [
+   "90 porciones",
+   "Sin sabor",
+   "4.9"
+  ],
+  "agotado": false
+ },
+ "empower-whey-pro-2-2kg": {
+  "corto": "Empower Whey Pro 2.27 kg",
+  "nombre": "Proteína Empower Nutrition Whey Pro 2.27 kg",
+  "sub": "suplementos-deportivos",
+  "sub_nombre": "Suplementos deportivos",
+  "cat": "deportes",
+  "cat_nombre": "Deportes y fitness",
+  "cat_url": "categoria-deportes-y-fitness.html",
+  "url": "producto-empower-whey-pro-2-2kg.html",
+  "precio": "369",
+  "rating": "4.7",
+  "opiniones": "6,260",
+  "destacados": [
+   "2.27 kg",
+   "22 g de proteína",
+   "5 sabores"
+  ],
+  "agotado": false
+ },
+ "birdman-fitmingo-proteina-vegana-510g": {
+  "corto": "Birdman Fitmingo",
+  "nombre": "Proteína vegana Birdman Fitmingo 510 g",
+  "sub": "suplementos-deportivos",
+  "sub_nombre": "Suplementos deportivos",
+  "cat": "deportes",
+  "cat_nombre": "Deportes y fitness",
+  "cat_url": "categoria-deportes-y-fitness.html",
+  "url": "producto-birdman-fitmingo-proteina-vegana-510g.html",
+  "precio": "539",
+  "rating": "4.9",
+  "opiniones": "9,639",
+  "destacados": [
+   "Vegana",
+   "Sin lactosa",
+   "4.9"
+  ],
+  "agotado": false
+ },
+ "new-balance-530": {
+  "corto": "New Balance 530",
+  "nombre": "Tenis New Balance 530",
+  "sub": "ejercicio-y-aire-libre",
+  "sub_nombre": "Ejercicio y aire libre",
+  "cat": "deportes",
+  "cat_nombre": "Deportes y fitness",
+  "cat_url": "categoria-deportes-y-fitness.html",
+  "url": "producto-new-balance-530.html",
+  "precio": "699",
+  "rating": "4.7",
+  "opiniones": "1,613",
+  "destacados": [
+   "New Balance",
+   "Abzorb",
+   "Tendencia"
+  ],
+  "agotado": false
+ },
+ "tapete-yoga-muuk-8mm": {
+  "corto": "Tapete Muuk 8 mm",
+  "nombre": "Tapete de yoga Muuk de 8 mm",
+  "sub": "ejercicio-y-aire-libre",
+  "sub_nombre": "Ejercicio y aire libre",
+  "cat": "deportes",
+  "cat_nombre": "Deportes y fitness",
+  "cat_url": "categoria-deportes-y-fitness.html",
+  "url": "producto-tapete-yoga-muuk-8mm.html",
+  "precio": "209",
+  "rating": "4.7",
+  "opiniones": "3,630",
+  "destacados": [
+   "8 mm",
+   "Antideslizante",
+   "Con correa"
+  ],
+  "agotado": false
+ },
+ "step-aerobics-raganet": {
+  "corto": "Step Raganet",
+  "nombre": "Step para aerobics con 2 alturas",
+  "sub": "ejercicio-y-aire-libre",
+  "sub_nombre": "Ejercicio y aire libre",
+  "cat": "deportes",
+  "cat_nombre": "Deportes y fitness",
+  "cat_url": "categoria-deportes-y-fitness.html",
+  "url": "producto-step-aerobics-raganet.html",
+  "precio": "348",
+  "rating": "4.9",
+  "opiniones": "3,583",
+  "destacados": [
+   "2 alturas",
+   "150 kg",
+   "4.9"
+  ],
+  "agotado": false
+ },
+ "mancuernas-lawuto-15kg": {
+  "corto": "Mancuernas Lawuto 15 kg",
+  "nombre": "Juego de mancuernas ajustables Lawuto 15 kg con barra",
+  "sub": "ejercicio-y-aire-libre",
+  "sub_nombre": "Ejercicio y aire libre",
+  "cat": "deportes",
+  "cat_nombre": "Deportes y fitness",
+  "cat_url": "categoria-deportes-y-fitness.html",
+  "url": "producto-mancuernas-lawuto-15kg.html",
+  "precio": "697",
+  "rating": "4.8",
+  "opiniones": "14,576",
+  "destacados": [
+   "15 kg",
+   "Ajustables",
+   "Con barra"
+  ],
+  "agotado": false
+ },
+ "casa-campana-4-personas-raganet": {
+  "corto": "Casa de campaña 4 personas",
+  "nombre": "Casa de campaña para 3–4 personas, impermeable",
+  "sub": "ejercicio-y-aire-libre",
+  "sub_nombre": "Ejercicio y aire libre",
+  "cat": "deportes",
+  "cat_nombre": "Deportes y fitness",
+  "cat_url": "categoria-deportes-y-fitness.html",
+  "url": "producto-casa-campana-4-personas-raganet.html",
+  "precio": "498",
+  "rating": "4.7",
+  "opiniones": "3,892",
+  "destacados": [
+   "4 personas",
+   "Autoarmable",
+   "Impermeable"
+  ],
+  "agotado": false
+ },
+ "huggies-supreme-toallitas-12-pack": {
+  "corto": "Toallitas Huggies Supreme",
+  "nombre": "Toallitas húmedas Huggies Supreme, 12 paquetes de 80",
+  "sub": "bebes",
+  "sub_nombre": "Bebés",
+  "cat": "bebes",
+  "cat_nombre": "Bebés y juguetes",
+  "cat_url": "categoria-bebes-y-juguetes.html",
+  "url": "producto-huggies-supreme-toallitas-12-pack.html",
+  "precio": "534",
+  "rating": "4.9",
+  "opiniones": "6,781",
+  "destacados": [
+   "960 toallitas",
+   "Sin fragancia",
+   "Huggies"
+  ],
+  "agotado": false
+ },
+ "banera-plegable-bebe-raganet": {
+  "corto": "Bañera plegable",
+  "nombre": "Bañera plegable para bebé con cojín y termómetro",
+  "sub": "bebes",
+  "sub_nombre": "Bebés",
+  "cat": "bebes",
+  "cat_nombre": "Bebés y juguetes",
+  "cat_url": "categoria-bebes-y-juguetes.html",
+  "url": "producto-banera-plegable-bebe-raganet.html",
+  "precio": "479",
+  "rating": "4.9",
+  "opiniones": "5,858",
+  "destacados": [
+   "Plegable",
+   "Termómetro",
+   "4.9"
+  ],
+  "agotado": false
+ },
+ "cangurera-portabebe-raganet": {
+  "corto": "Cangurera Raganet",
+  "nombre": "Cangurera portabebé Raganet con asiento, 4 posiciones",
+  "sub": "bebes",
+  "sub_nombre": "Bebés",
+  "cat": "bebes",
+  "cat_nombre": "Bebés y juguetes",
+  "cat_url": "categoria-bebes-y-juguetes.html",
+  "url": "producto-cangurera-portabebe-raganet.html",
+  "precio": "339",
+  "rating": "4.9",
+  "opiniones": "18,507",
+  "destacados": [
+   "4 posiciones",
+   "0–24 meses",
+   "4.9"
+  ],
+  "agotado": false
+ },
+ "biberon-evenflo-advanced-270ml": {
+  "corto": "Biberón Evenflo 270 ml",
+  "nombre": "Biberón Evenflo Advanced 270 ml, flujo medio",
+  "sub": "bebes",
+  "sub_nombre": "Bebés",
+  "cat": "bebes",
+  "cat_nombre": "Bebés y juguetes",
+  "cat_url": "categoria-bebes-y-juguetes.html",
+  "url": "producto-biberon-evenflo-advanced-270ml.html",
+  "precio": "299",
+  "rating": "4.9",
+  "opiniones": "7,304",
+  "destacados": [
+   "Anticólico",
+   "Sin BPA",
+   "270 ml"
+  ],
+  "agotado": false
+ },
+ "barbie-casa-resbaladilla-jnt90": {
+  "corto": "Casa Barbie con resbaladilla",
+  "nombre": "Casa de juego Barbie con resbaladilla (JNT90)",
+  "sub": "juguetes",
+  "sub_nombre": "Juguetes",
+  "cat": "bebes",
+  "cat_nombre": "Bebés y juguetes",
+  "cat_url": "categoria-bebes-y-juguetes.html",
+  "url": "producto-barbie-casa-resbaladilla-jnt90.html",
+  "precio": "1,861",
+  "rating": "4.9",
+  "opiniones": "86",
+  "destacados": [
+   "3 pisos",
+   "Resbaladilla",
+   "Mattel"
+  ],
+  "agotado": false
+ },
+ "lego-speed-champions-delorean-77256": {
+  "corto": "LEGO DeLorean 77256",
+  "nombre": "LEGO Speed Champions Máquina del tiempo de Volver al futuro 77256",
+  "sub": "juguetes",
+  "sub_nombre": "Juguetes",
+  "cat": "bebes",
+  "cat_nombre": "Bebés y juguetes",
+  "cat_url": "categoria-bebes-y-juguetes.html",
+  "url": "producto-lego-speed-champions-delorean-77256.html",
+  "precio": "498",
+  "rating": "4.9",
+  "opiniones": "2,527",
+  "destacados": [
+   "357 piezas",
+   "2 minifiguras",
+   "Coleccionable"
+  ],
+  "agotado": false
+ },
+ "mega-bloks-60-piezas-dch55": {
+  "corto": "Mega Bloks 60 piezas",
+  "nombre": "Bloques Mega Bloks clásicos, 60 piezas",
+  "sub": "juguetes",
+  "sub_nombre": "Juguetes",
+  "cat": "bebes",
+  "cat_nombre": "Bebés y juguetes",
+  "cat_url": "categoria-bebes-y-juguetes.html",
+  "url": "producto-mega-bloks-60-piezas-dch55.html",
+  "precio": "177",
+  "rating": "4.9",
+  "opiniones": "6,374",
+  "destacados": [
+   "60 piezas",
+   "1 año +",
+   "4.9"
+  ],
+  "agotado": false
+ },
+ "pizarron-blanco-magnetico-90x60": {
+  "corto": "Pizarrón magnético 90 × 60",
+  "nombre": "Pizarrón blanco magnético 90 × 60 cm con 4 marcadores",
+  "sub": "juguetes",
+  "sub_nombre": "Juguetes",
+  "cat": "bebes",
+  "cat_nombre": "Bebés y juguetes",
+  "cat_url": "categoria-bebes-y-juguetes.html",
+  "url": "producto-pizarron-blanco-magnetico-90x60.html",
+  "precio": "294",
+  "rating": "4.8",
+  "opiniones": "1,244",
+  "destacados": [
+   "90 × 60 cm",
+   "Magnético",
+   "4 marcadores"
+  ],
+  "agotado": false
+ },
+ "trampolin-infantil-140cm-raganet": {
+  "corto": "Trampolín 1.40 m",
+  "nombre": "Trampolín infantil de 1.40 m con red de seguridad",
+  "sub": "juguetes",
+  "sub_nombre": "Juguetes",
+  "cat": "bebes",
+  "cat_nombre": "Bebés y juguetes",
+  "cat_url": "categoria-bebes-y-juguetes.html",
+  "url": "producto-trampolin-infantil-140cm-raganet.html",
+  "precio": "649",
+  "rating": "4.8",
+  "opiniones": "1,593",
+  "destacados": [
+   "1.40 m",
+   "Red de seguridad",
+   "100 kg"
+  ],
+  "agotado": false
+ },
+ "montable-electrico-buggy-control-remoto": {
+  "corto": "Montable buggy 12 V",
+  "nombre": "Carrito montable eléctrico tipo buggy con control remoto",
+  "sub": "juguetes",
+  "sub_nombre": "Juguetes",
+  "cat": "bebes",
+  "cat_nombre": "Bebés y juguetes",
+  "cat_url": "categoria-bebes-y-juguetes.html",
+  "url": "producto-montable-electrico-buggy-control-remoto.html",
+  "precio": "3,999",
+  "rating": "4.8",
+  "opiniones": "1,818",
+  "destacados": [
+   "12 V",
+   "Control remoto",
+   "2–5 años"
+  ],
+  "agotado": false
+ },
+ "arrancador-energyark-compresor": {
+  "corto": "Arrancador EnergyArk",
+  "nombre": "Arrancador de batería EnergyArk con compresor de aire y linterna",
+  "sub": "autos-y-motos",
+  "sub_nombre": "Accesorios para auto y moto",
+  "cat": "autos",
+  "cat_nombre": "Autos y motos",
+  "cat_url": "categoria-autos-y-motos.html",
+  "url": "producto-arrancador-energyark-compresor.html",
+  "precio": "896",
+  "rating": "4.7",
+  "opiniones": "3,364",
+  "destacados": [
+   "Arranca y infla",
+   "150 PSI",
+   "Linterna"
+  ],
+  "agotado": false
+ },
+ "compresor-aire-inalambrico-bupmova": {
+  "corto": "Compresor Bupmova",
+  "nombre": "Compresor de aire inalámbrico Bupmova 150 PSI",
+  "sub": "autos-y-motos",
+  "sub_nombre": "Accesorios para auto y moto",
+  "cat": "autos",
+  "cat_nombre": "Autos y motos",
+  "cat_url": "categoria-autos-y-motos.html",
+  "url": "producto-compresor-aire-inalambrico-bupmova.html",
+  "precio": "364",
+  "rating": "4.8",
+  "opiniones": "4,650",
+  "destacados": [
+   "Inalámbrico",
+   "Paro automático",
+   "5 modos"
+  ],
+  "agotado": false
+ },
+ "cargador-bateria-12v-brpom-ml163": {
+  "corto": "Cargador BRPOM 12 V",
+  "nombre": "Cargador inteligente de batería 12 V BRPOM ML163",
+  "sub": "autos-y-motos",
+  "sub_nombre": "Accesorios para auto y moto",
+  "cat": "autos",
+  "cat_nombre": "Autos y motos",
+  "cat_url": "categoria-autos-y-motos.html",
+  "url": "producto-cargador-bateria-12v-brpom-ml163.html",
+  "precio": "137",
+  "rating": "4.6",
+  "opiniones": "21,542",
+  "destacados": [
+   "12 V",
+   "6 A",
+   "Moto y auto"
+  ],
+  "agotado": false
+ },
+ "focos-led-punkzz-h4": {
+  "corto": "Focos LED PUNKZZ",
+  "nombre": "Kit de focos LED delanteros PUNKZZ de 4 caras (H4, H13, 9004, 9007)",
+  "sub": "autos-y-motos",
+  "sub_nombre": "Accesorios para auto y moto",
+  "cat": "autos",
+  "cat_nombre": "Autos y motos",
+  "cat_url": "categoria-autos-y-motos.html",
+  "url": "producto-focos-led-punkzz-h4.html",
+  "precio": "189",
+  "rating": "4.7",
+  "opiniones": "7,316",
+  "destacados": [
+   "LED",
+   "6,000 K",
+   "Varias medidas"
+  ],
+  "agotado": false
+ },
+ "fundas-asientos-auto-9-piezas": {
+  "corto": "Fundas para asientos",
+  "nombre": "Fundas universales para 5 asientos de auto, 9 piezas",
+  "sub": "autos-y-motos",
+  "sub_nombre": "Accesorios para auto y moto",
+  "cat": "autos",
+  "cat_nombre": "Autos y motos",
+  "cat_url": "categoria-autos-y-motos.html",
+  "url": "producto-fundas-asientos-auto-9-piezas.html",
+  "precio": "278",
+  "rating": "4.7",
+  "opiniones": "3,016",
+  "destacados": [
+   "9 piezas",
+   "Universal",
+   "5 asientos"
+  ],
+  "agotado": false
+ },
+ "castrol-edge-5w30-4-73l": {
+  "corto": "Castrol Edge 5W-30",
+  "nombre": "Aceite sintético Castrol Edge 5W-30, 4.73 L",
+  "sub": "autos-y-motos",
+  "sub_nombre": "Accesorios para auto y moto",
+  "cat": "autos",
+  "cat_nombre": "Autos y motos",
+  "cat_url": "categoria-autos-y-motos.html",
+  "url": "producto-castrol-edge-5w30-4-73l.html",
+  "precio": "1,099",
+  "rating": "4.9",
+  "opiniones": "11,525",
+  "destacados": [
+   "5W-30",
+   "Sintético",
+   "4.73 L"
+  ],
+  "agotado": false
+ },
+ "hp-245-g9-ryzen3-16gb-512gb": {
+  "corto": "HP 245 G9",
+  "nombre": "Laptop HP 245 G9 14\" Ryzen 3 7330U, 16 GB RAM, 512 GB SSD",
+  "sub": "laptops",
+  "sub_nombre": "Laptops",
+  "cat": "computadoras",
+  "cat_nombre": "Computadoras, laptops y tablets",
+  "cat_url": "categoria-computadoras-y-laptops.html",
+  "url": "producto-hp-245-g9-ryzen3-16gb-512gb.html",
+  "precio": "10,999",
+  "rating": "4.8",
+  "opiniones": "4,470",
+  "destacados": [
+   "16 GB RAM",
+   "SSD 512 GB",
+   "+10 mil vendidos"
+  ],
+  "agotado": false
+ },
+ "hp-255-g10-ryzen3-8gb-512gb": {
+  "corto": "HP 255 G10",
+  "nombre": "Laptop HP 255 G10 15.6\" Full HD Ryzen 3 7335U, 8 GB DDR5, 512 GB SSD",
+  "sub": "laptops",
+  "sub_nombre": "Laptops",
+  "cat": "computadoras",
+  "cat_nombre": "Computadoras, laptops y tablets",
+  "cat_url": "categoria-computadoras-y-laptops.html",
+  "url": "producto-hp-255-g10-ryzen3-8gb-512gb.html",
+  "precio": "9,479",
+  "rating": "4.9",
+  "opiniones": "608",
+  "destacados": [
+   "Full HD",
+   "Wi-Fi 6",
+   "Teclado iluminado"
+  ],
+  "agotado": false
+ },
+ "hp-14-dq6015dx-n150-4gb-128gb": {
+  "corto": "HP 14 (N150)",
+  "nombre": "Laptop HP 14-dq6015dx 14\" Intel N150, 4 GB RAM, 128 GB",
+  "sub": "laptops",
+  "sub_nombre": "Laptops",
+  "cat": "computadoras",
+  "cat_nombre": "Computadoras, laptops y tablets",
+  "cat_url": "categoria-computadoras-y-laptops.html",
+  "url": "producto-hp-14-dq6015dx-n150-4gb-128gb.html",
+  "precio": "4,176",
+  "rating": "4.8",
+  "opiniones": "810",
+  "destacados": [
+   "La más barata",
+   "14\"",
+   "Windows 11"
+  ],
+  "agotado": false
+ },
+ "lenovo-ideapad-slim-3-14-oled-core3-8gb-512gb": {
+  "corto": "IdeaPad Slim 3 OLED",
+  "nombre": "Laptop Lenovo IdeaPad Slim 3 14\" OLED Intel Core 3 304 (2026), 8 GB, 512 GB",
+  "sub": "laptops",
+  "sub_nombre": "Laptops",
+  "cat": "computadoras",
+  "cat_nombre": "Computadoras, laptops y tablets",
+  "cat_url": "categoria-computadoras-y-laptops.html",
+  "url": "producto-lenovo-ideapad-slim-3-14-oled-core3-8gb-512gb.html",
+  "precio": "10,999",
+  "rating": "4.8",
+  "opiniones": "25",
+  "destacados": [
+   "OLED",
+   "Modelo 2026",
+   "Tienda oficial"
+  ],
+  "agotado": false
+ },
+ "apple-macbook-neo-13-a18-pro-256gb": {
+  "corto": "MacBook Neo",
+  "nombre": "Apple MacBook Neo 13\" (2026) chip A18 Pro, 8 GB, 256 GB",
+  "sub": "laptops",
+  "sub_nombre": "Laptops",
+  "cat": "computadoras",
+  "cat_nombre": "Computadoras, laptops y tablets",
+  "cat_url": "categoria-computadoras-y-laptops.html",
+  "url": "producto-apple-macbook-neo-13-a18-pro-256gb.html",
+  "precio": "15,999",
+  "rating": "4.9",
+  "opiniones": "2,789",
+  "destacados": [
+   "Hasta 16 h",
+   "macOS",
+   "Tienda oficial Apple"
+  ],
+  "agotado": false
+ },
+ "hp-victus-15-i5-13420h-rtx3050": {
+  "corto": "HP Victus RTX 3050",
+  "nombre": "Laptop gamer HP Victus 15.6\" Core i5-13420H, RTX 3050, 8 GB, 512 GB",
+  "sub": "laptops",
+  "sub_nombre": "Laptops",
+  "cat": "computadoras",
+  "cat_nombre": "Computadoras, laptops y tablets",
+  "cat_url": "categoria-computadoras-y-laptops.html",
+  "url": "producto-hp-victus-15-i5-13420h-rtx3050.html",
+  "precio": "16,999",
+  "rating": "4.8",
+  "opiniones": "768",
+  "destacados": [
+   "RTX 3050",
+   "144 Hz",
+   "+5 mil vendidos"
+  ],
+  "agotado": false
+ },
+ "lenovo-loq-15-ryzen7-rtx4050-16gb": {
+  "corto": "Lenovo LOQ RTX 4050",
+  "nombre": "Laptop gamer Lenovo LOQ 15.6\" Ryzen 7 170, RTX 4050 6 GB, 16 GB, 512 GB",
+  "sub": "laptops",
+  "sub_nombre": "Laptops",
+  "cat": "computadoras",
+  "cat_nombre": "Computadoras, laptops y tablets",
+  "cat_url": "categoria-computadoras-y-laptops.html",
+  "url": "producto-lenovo-loq-15-ryzen7-rtx4050-16gb.html",
+  "precio": "19,996",
+  "rating": "4.9",
+  "opiniones": "52",
+  "destacados": [
+   "RTX 4050",
+   "16 GB RAM",
+   "144 Hz"
+  ],
+  "agotado": false
+ },
+ "akioek-all-in-one-19-i5-8gb-256gb": {
+  "corto": "All in One AKIOEK 19\"",
+  "nombre": "Computadora All in One AKIOEK 19\" Intel Core i5, 8 GB, 256 GB SSD",
+  "sub": "computadoras-de-escritorio",
+  "sub_nombre": "Computadoras de escritorio y All in One",
+  "cat": "computadoras",
+  "cat_nombre": "Computadoras, laptops y tablets",
+  "cat_url": "categoria-computadoras-y-laptops.html",
+  "url": "producto-akioek-all-in-one-19-i5-8gb-256gb.html",
+  "precio": "4,081",
+  "rating": "4.7",
+  "opiniones": "318",
+  "destacados": [
+   "La más barata",
+   "SSD",
+   "+1,000 vendidos"
+  ],
+  "agotado": false
+ },
+ "all-in-one-24-curva-i5-16gb-512gb": {
+  "corto": "All in One 24\" curva",
+  "nombre": "All in One 24\" pantalla curva, Intel Core i5, 16 GB, 512 GB SSD, con teclado y mouse",
+  "sub": "computadoras-de-escritorio",
+  "sub_nombre": "Computadoras de escritorio y All in One",
+  "cat": "computadoras",
+  "cat_nombre": "Computadoras, laptops y tablets",
+  "cat_url": "categoria-computadoras-y-laptops.html",
+  "url": "producto-all-in-one-24-curva-i5-16gb-512gb.html",
+  "precio": "7,620",
+  "rating": "4.7",
+  "opiniones": "211",
+  "destacados": [
+   "24\" curva",
+   "16 GB RAM",
+   "Teclado y mouse"
+  ],
+  "agotado": false
+ },
+ "xtreme-pc-gaming-ryzen5-16gb-1tb-monitor": {
+  "corto": "Xtreme PC Ryzen 5",
+  "nombre": "Computadora completa Xtreme PC Gaming Ryzen 5 3400G, 16 GB, SSD 1 TB, monitor 23.8\"",
+  "sub": "computadoras-de-escritorio",
+  "sub_nombre": "Computadoras de escritorio y All in One",
+  "cat": "computadoras",
+  "cat_nombre": "Computadoras, laptops y tablets",
+  "cat_url": "categoria-computadoras-y-laptops.html",
+  "url": "producto-xtreme-pc-gaming-ryzen5-16gb-1tb-monitor.html",
+  "precio": "12,099",
+  "rating": "4.7",
+  "opiniones": "75",
+  "destacados": [
+   "Equipo completo",
+   "SSD 1 TB",
+   "Se puede mejorar"
+  ],
+  "agotado": false
+ },
+ "lenovo-ideacentre-a100-i3-n305-8gb-512gb": {
+  "corto": "Lenovo IdeaCentre A100",
+  "nombre": "All in One Lenovo IdeaCentre A100 23.8\" Core i3-N305, 8 GB, 512 GB",
+  "sub": "computadoras-de-escritorio",
+  "sub_nombre": "Computadoras de escritorio y All in One",
+  "cat": "computadoras",
+  "cat_nombre": "Computadoras, laptops y tablets",
+  "cat_url": "categoria-computadoras-y-laptops.html",
+  "url": "producto-lenovo-ideacentre-a100-i3-n305-8gb-512gb.html",
+  "precio": "14,999",
+  "rating": "4.9",
+  "opiniones": "47",
+  "destacados": [
+   "Lenovo",
+   "23.8\" Full HD",
+   "Calificación 4.9"
+  ],
+  "agotado": false
+ },
+ "apple-mac-mini-m6-16gb-512gb": {
+  "corto": "Mac mini M6",
+  "nombre": "Apple Mac mini (2026) chip M6, 16 GB, 512 GB",
+  "sub": "computadoras-de-escritorio",
+  "sub_nombre": "Computadoras de escritorio y All in One",
+  "cat": "computadoras",
+  "cat_nombre": "Computadoras, laptops y tablets",
+  "cat_url": "categoria-computadoras-y-laptops.html",
+  "url": "producto-apple-mac-mini-m6-16gb-512gb.html",
+  "precio": "25,141",
+  "rating": "5.0",
+  "opiniones": "17",
+  "destacados": [
+   "Chip M6",
+   "Muy compacta",
+   "Tienda oficial Apple"
+  ],
+  "agotado": false
+ },
+ "sudadera-termica-forro-polar-hombre": {
+  "corto": "Sudadera forro polar",
+  "nombre": "Sudadera térmica para hombre con forro polar, cierre y capucha",
+  "sub": "ropa-de-invierno",
+  "sub_nombre": "Ropa de invierno",
+  "cat": "moda",
+  "cat_nombre": "Moda y accesorios",
+  "cat_url": "categoria-moda-y-elegancia.html",
+  "url": "producto-sudadera-termica-forro-polar-hombre.html",
+  "precio": "298",
+  "rating": "4.6",
+  "opiniones": "619",
+  "destacados": [
+   "Forro polar",
+   "+5 mil vendidas",
+   "Con cierre"
+  ],
+  "agotado": false
+ },
+ "sudadera-hoodie-hombre-canguro": {
+  "corto": "Sudadera canguro",
+  "nombre": "Sudadera hoodie para hombre con capucha y bolsa canguro",
+  "sub": "ropa-de-invierno",
+  "sub_nombre": "Ropa de invierno",
+  "cat": "moda",
+  "cat_nombre": "Moda y accesorios",
+  "cat_url": "categoria-moda-y-elegancia.html",
+  "url": "producto-sudadera-hoodie-hombre-canguro.html",
+  "precio": "165",
+  "rating": "4.8",
+  "opiniones": "3,853",
+  "destacados": [
+   "+10 mil vendidas",
+   "4.8 estrellas",
+   "Tienda oficial"
+  ],
+  "agotado": false
+ },
+ "sudadera-hoodie-hombre-con-cierre": {
+  "corto": "Sudadera con cierre",
+  "nombre": "Sudadera hoodie para hombre con cierre y capucha",
+  "sub": "ropa-de-invierno",
+  "sub_nombre": "Ropa de invierno",
+  "cat": "moda",
+  "cat_nombre": "Moda y accesorios",
+  "cat_url": "categoria-moda-y-elegancia.html",
+  "url": "producto-sudadera-hoodie-hombre-con-cierre.html",
+  "precio": "189",
+  "rating": "4.9",
+  "opiniones": "1,099",
+  "destacados": [
+   "4.9 estrellas",
+   "Con cierre",
+   "+10 mil vendidas"
+  ],
+  "agotado": false
+ },
+ "chamarra-nino-capitonada-forro-termico": {
+  "corto": "Chamarra de niño",
+  "nombre": "Chamarra capitonada para niño con forro térmico y capucha",
+  "sub": "ropa-de-invierno",
+  "sub_nombre": "Ropa de invierno",
+  "cat": "moda",
+  "cat_nombre": "Moda y accesorios",
+  "cat_url": "categoria-moda-y-elegancia.html",
+  "url": "producto-chamarra-nino-capitonada-forro-termico.html",
+  "precio": "209",
+  "rating": "4.7",
+  "opiniones": "1,514",
+  "destacados": [
+   "Para niños",
+   "Forro térmico",
+   "+10 mil vendidas"
+  ],
+  "agotado": false
+ },
+ "pants-jogger-deportivo-slim-fit": {
+  "corto": "Pants jogger",
+  "nombre": "Pants jogger deportivo slim fit",
+  "sub": "ropa-deportiva",
+  "sub_nombre": "Ropa deportiva y básicos",
+  "cat": "moda",
+  "cat_nombre": "Moda y accesorios",
+  "cat_url": "categoria-moda-y-elegancia.html",
+  "url": "producto-pants-jogger-deportivo-slim-fit.html",
+  "precio": "148",
+  "rating": "4.4",
+  "opiniones": "23,200",
+  "destacados": [
+   "+250 mil vendidos",
+   "9 colores",
+   "Muy barato"
+  ],
+  "agotado": false
+ },
+ "leggings-deportivos-mujer-licra-vetega": {
+  "corto": "Leggings VETEGA",
+  "nombre": "Leggings deportivos para mujer de licra",
+  "sub": "ropa-deportiva",
+  "sub_nombre": "Ropa deportiva y básicos",
+  "cat": "moda",
+  "cat_nombre": "Moda y accesorios",
+  "cat_url": "categoria-moda-y-elegancia.html",
+  "url": "producto-leggings-deportivos-mujer-licra-vetega.html",
+  "precio": "",
+  "rating": "4.8",
+  "opiniones": "4,619",
+  "destacados": [
+   "4.8 estrellas",
+   "Más de 4 mil opiniones",
+   "Para gym"
+  ],
+  "agotado": true
+ },
+ "conjunto-deportivo-mujer-yoga-secado-rapido": {
+  "corto": "Conjunto de yoga",
+  "nombre": "Conjunto deportivo para mujer de licra, secado rápido",
+  "sub": "ropa-deportiva",
+  "sub_nombre": "Ropa deportiva y básicos",
+  "cat": "moda",
+  "cat_nombre": "Moda y accesorios",
+  "cat_url": "categoria-moda-y-elegancia.html",
+  "url": "producto-conjunto-deportivo-mujer-yoga-secado-rapido.html",
+  "precio": "286",
+  "rating": "4.8",
+  "opiniones": "1,367",
+  "destacados": [
+   "Conjunto completo",
+   "Secado rápido",
+   "+10 mil vendidos"
+  ],
+  "agotado": false
+ },
+ "calcetines-cortos-unisex-12-pares": {
+  "corto": "Calcetines 12 pares",
+  "nombre": "Calcetines cortos unisex, paquete de 12 pares",
+  "sub": "ropa-deportiva",
+  "sub_nombre": "Ropa deportiva y básicos",
+  "cat": "moda",
+  "cat_nombre": "Moda y accesorios",
+  "cat_url": "categoria-moda-y-elegancia.html",
+  "url": "producto-calcetines-cortos-unisex-12-pares.html",
+  "precio": "66",
+  "rating": "4.7",
+  "opiniones": "13,666",
+  "destacados": [
+   "+250 mil vendidos",
+   "12 pares",
+   "Muy barato"
+  ],
+  "agotado": false
+ },
+ "tenis-sneakers-dama-confort-memory-foam": {
+  "corto": "Tenis memory foam",
+  "nombre": "Tenis sneakers para mujer, confort con memory foam",
+  "sub": "calzado",
+  "sub_nombre": "Tenis, botas y sandalias",
+  "cat": "moda",
+  "cat_nombre": "Moda y accesorios",
+  "cat_url": "categoria-moda-y-elegancia.html",
+  "url": "producto-tenis-sneakers-dama-confort-memory-foam.html",
+  "precio": "199",
+  "rating": "4.8",
+  "opiniones": "4,352",
+  "destacados": [
+   "Memory foam",
+   "4.8 estrellas",
+   "+10 mil vendidos"
+  ],
+  "agotado": false
+ },
+ "botines-mujer-plataforma-afelpados-getac": {
+  "corto": "Botines afelpados",
+  "nombre": "Botines para mujer de plataforma, afelpados para el frío",
+  "sub": "calzado",
+  "sub_nombre": "Tenis, botas y sandalias",
+  "cat": "moda",
+  "cat_nombre": "Moda y accesorios",
+  "cat_url": "categoria-moda-y-elegancia.html",
+  "url": "producto-botines-mujer-plataforma-afelpados-getac.html",
+  "precio": "298",
+  "rating": "4.8",
+  "opiniones": "742",
+  "destacados": [
+   "Afelpados",
+   "Plataforma",
+   "+5 mil vendidos"
+  ],
+  "agotado": false
+ },
+ "sandalia-pantufla-eva-plataforma": {
+  "corto": "Pantufla EVA",
+  "nombre": "Sandalia pantufla de EVA con plataforma de 4 cm",
+  "sub": "calzado",
+  "sub_nombre": "Tenis, botas y sandalias",
+  "cat": "moda",
+  "cat_nombre": "Moda y accesorios",
+  "cat_url": "categoria-moda-y-elegancia.html",
+  "url": "producto-sandalia-pantufla-eva-plataforma.html",
+  "precio": "86",
+  "rating": "4.4",
+  "opiniones": "6,744",
+  "destacados": [
+   "+50 mil vendidas",
+   "Tipo almohada",
+   "Muy barata"
+  ],
+  "agotado": false
+ },
+ "zuecos-corcho-pana-getac": {
+  "corto": "Zuecos de corcho",
+  "nombre": "Zuecos de corcho y pana para dama y hombre con correa ajustable",
+  "sub": "calzado",
+  "sub_nombre": "Tenis, botas y sandalias",
+  "cat": "moda",
+  "cat_nombre": "Moda y accesorios",
+  "cat_url": "categoria-moda-y-elegancia.html",
+  "url": "producto-zuecos-corcho-pana-getac.html",
+  "precio": "298",
+  "rating": "4.7",
+  "opiniones": "500",
+  "destacados": [
+   "Corcho",
+   "Pana",
+   "+1000 vendidos"
+  ],
+  "agotado": false
+ },
+ "mochila-viaje-mujer-taygeer-avion": {
+  "corto": "Mochila de viaje",
+  "nombre": "Mochila de viaje para mujer, equipaje de mano para avión",
+  "sub": "bolsas-y-mochilas",
+  "sub_nombre": "Mochilas, bolsas y carteras",
+  "cat": "moda",
+  "cat_nombre": "Moda y accesorios",
+  "cat_url": "categoria-moda-y-elegancia.html",
+  "url": "producto-mochila-viaje-mujer-taygeer-avion.html",
+  "precio": "397",
+  "rating": "4.9",
+  "opiniones": "15,570",
+  "destacados": [
+   "4.9 estrellas",
+   "+15 mil opiniones",
+   "Para avión"
+  ],
+  "agotado": false
+ },
+ "adidas-mochila-classic-is7041": {
+  "corto": "Mochila adidas",
+  "nombre": "Mochila adidas Classic Bars, negra con logo blanco",
+  "sub": "bolsas-y-mochilas",
+  "sub_nombre": "Mochilas, bolsas y carteras",
+  "cat": "moda",
+  "cat_nombre": "Moda y accesorios",
+  "cat_url": "categoria-moda-y-elegancia.html",
+  "url": "producto-adidas-mochila-classic-is7041.html",
+  "precio": "599",
+  "rating": "4.9",
+  "opiniones": "6,573",
+  "destacados": [
+   "adidas",
+   "4.9 estrellas",
+   "+1000 vendidos"
+  ],
+  "agotado": false
+ },
+ "lonchera-termica-10l": {
+  "corto": "Lonchera térmica",
+  "nombre": "Lonchera térmica de 10 L para trabajo y escuela",
+  "sub": "bolsas-y-mochilas",
+  "sub_nombre": "Mochilas, bolsas y carteras",
+  "cat": "moda",
+  "cat_nombre": "Moda y accesorios",
+  "cat_url": "categoria-moda-y-elegancia.html",
+  "url": "producto-lonchera-termica-10l.html",
+  "precio": "139",
+  "rating": "4.7",
+  "opiniones": "9,595",
+  "destacados": [
+   "+50 mil vendidas",
+   "10 litros",
+   "Térmica"
+  ],
+  "agotado": false
+ },
+ "perry-ellis-cartera-piel-harry": {
+  "corto": "Cartera Perry Ellis",
+  "nombre": "Cartera Perry Ellis de piel para hombre, multitarjetas",
+  "sub": "bolsas-y-mochilas",
+  "sub_nombre": "Mochilas, bolsas y carteras",
+  "cat": "moda",
+  "cat_nombre": "Moda y accesorios",
+  "cat_url": "categoria-moda-y-elegancia.html",
+  "url": "producto-perry-ellis-cartera-piel-harry.html",
+  "precio": "499",
+  "rating": "4.9",
+  "opiniones": "1,184",
+  "destacados": [
+   "Perry Ellis",
+   "4.9 estrellas",
+   "+5 mil vendidas"
+  ],
+  "agotado": false
+ },
+ "sokany-sk-4000-extractor-800w": {
+  "corto": "Sokany SK-4000",
+  "nombre": "Extractor de jugos Sokany SK-4000 800 W, boca ancha, 1.6 L",
+  "sub": "extractores-de-jugo",
+  "sub_nombre": "Extractores de jugo y exprimidores",
+  "cat": "electro",
+  "cat_nombre": "Electrodomésticos y audio",
+  "cat_url": "categoria-electrodomesticos-y-electronicos.html",
+  "url": "producto-sokany-sk-4000-extractor-800w.html",
+  "precio": "637",
+  "rating": "4.6",
+  "opiniones": "3,464",
+  "destacados": [
+   "+10 mil vendidos",
+   "800 W",
+   "El más económico"
+  ],
+  "agotado": false
+ },
+ "hamilton-beach-67608z-big-mouth": {
+  "corto": "Hamilton Beach Big Mouth",
+  "nombre": "Extractor de jugos Hamilton Beach Big Mouth Pro 67608Z 800 W",
+  "sub": "extractores-de-jugo",
+  "sub_nombre": "Extractores de jugo y exprimidores",
+  "cat": "electro",
+  "cat_nombre": "Electrodomésticos y audio",
+  "cat_url": "categoria-electrodomesticos-y-electronicos.html",
+  "url": "producto-hamilton-beach-67608z-big-mouth.html",
+  "precio": "1,219",
+  "rating": "4.8",
+  "opiniones": "2,650",
+  "destacados": [
+   "+10 mil vendidos",
+   "Boca ancha",
+   "4.8 estrellas"
+  ],
+  "agotado": false
+ },
+ "xinest-je2106-extractor-1200w": {
+  "corto": "XINEST 1200 W",
+  "nombre": "Extractor de jugos XINEST JE2106 1200 W, 2 velocidades, 2 L",
+  "sub": "extractores-de-jugo",
+  "sub_nombre": "Extractores de jugo y exprimidores",
+  "cat": "electro",
+  "cat_nombre": "Electrodomésticos y audio",
+  "cat_url": "categoria-electrodomesticos-y-electronicos.html",
+  "url": "producto-xinest-je2106-extractor-1200w.html",
+  "precio": "1,058",
+  "rating": "4.6",
+  "opiniones": "1,293",
+  "destacados": [
+   "1200 W",
+   "Boca de 8 cm",
+   "+5 mil vendidos"
+  ],
+  "agotado": false
+ },
+ "trench-extractor-800w-1-6l": {
+  "corto": "Trench 800 W",
+  "nombre": "Extractor de jugos Trench 800 W de acero inoxidable, 1.6 L",
+  "sub": "extractores-de-jugo",
+  "sub_nombre": "Extractores de jugo y exprimidores",
+  "cat": "electro",
+  "cat_nombre": "Electrodomésticos y audio",
+  "cat_url": "categoria-electrodomesticos-y-electronicos.html",
+  "url": "producto-trench-extractor-800w-1-6l.html",
+  "precio": "876",
+  "rating": "4.5",
+  "opiniones": "360",
+  "destacados": [
+   "Acero inoxidable",
+   "Seguro de cierre",
+   "+1000 vendidos"
+  ],
+  "agotado": false
+ },
+ "sangkee-jc2-extractor-1000w": {
+  "corto": "SANGKEE 1000 W",
+  "nombre": "Extractor de jugos SANGKEE JC2 1000 W, boca de 8 cm, 2 velocidades",
+  "sub": "extractores-de-jugo",
+  "sub_nombre": "Extractores de jugo y exprimidores",
+  "cat": "electro",
+  "cat_nombre": "Electrodomésticos y audio",
+  "cat_url": "categoria-electrodomesticos-y-electronicos.html",
+  "url": "producto-sangkee-jc2-extractor-1000w.html",
+  "precio": "1,799",
+  "rating": "4.8",
+  "opiniones": "71",
+  "destacados": [
+   "Boca de 8 cm",
+   "Cepillo incluido",
+   "4.8 estrellas"
+  ],
+  "agotado": false
+ },
+ "shtark-shtej500-extractor-1000w": {
+  "corto": "SHTARK 1000 W",
+  "nombre": "Extractor de jugos SHTARK SHTEJ500 1000 W, jarra de 500 ml",
+  "sub": "extractores-de-jugo",
+  "sub_nombre": "Extractores de jugo y exprimidores",
+  "cat": "electro",
+  "cat_nombre": "Electrodomésticos y audio",
+  "cat_url": "categoria-electrodomesticos-y-electronicos.html",
+  "url": "producto-shtark-shtej500-extractor-1000w.html",
+  "precio": "551",
+  "rating": "4.6",
+  "opiniones": "994",
+  "destacados": [
+   "El más barato",
+   "1000 W",
+   "+5 mil vendidos"
+  ],
+  "agotado": false
+ },
+ "t-fal-power-press-exprimidor-1l": {
+  "corto": "T-fal Power Press",
+  "nombre": "Exprimidor de cítricos T-fal Power Press 1 L, 40 W",
+  "sub": "extractores-de-jugo",
+  "sub_nombre": "Extractores de jugo y exprimidores",
+  "cat": "electro",
+  "cat_nombre": "Electrodomésticos y audio",
+  "cat_url": "categoria-electrodomesticos-y-electronicos.html",
+  "url": "producto-t-fal-power-press-exprimidor-1l.html",
+  "precio": "511",
+  "rating": "4.7",
+  "opiniones": "664",
+  "destacados": [
+   "+5 mil vendidos",
+   "Jarra de 1 L",
+   "2 conos"
+  ],
+  "agotado": false
+ },
+ "t-fal-turbo-press-zp520dmx": {
+  "corto": "T-fal Turbo Press",
+  "nombre": "Exprimidor T-fal Turbo Press ZP520DMX de acero inoxidable, 100 W",
+  "sub": "extractores-de-jugo",
+  "sub_nombre": "Extractores de jugo y exprimidores",
+  "cat": "electro",
+  "cat_nombre": "Electrodomésticos y audio",
+  "cat_url": "categoria-electrodomesticos-y-electronicos.html",
+  "url": "producto-t-fal-turbo-press-zp520dmx.html",
+  "precio": "887",
+  "rating": "4.7",
+  "opiniones": "294",
+  "destacados": [
+   "Acero inoxidable",
+   "100 W",
+   "Con palanca"
+  ],
+  "agotado": false
+ },
+ "apple-ipad-11-a16-128gb-plata": {
+  "corto": "iPad 11 (A16)",
+  "nombre": "Apple iPad 11 (chip A16) Wi-Fi 128 GB, plata",
+  "sub": "tablets",
+  "sub_nombre": "Tablets",
+  "cat": "computadoras",
+  "cat_nombre": "Computadoras, laptops y tablets",
+  "cat_url": "categoria-computadoras-y-laptops.html",
+  "url": "producto-apple-ipad-11-a16-128gb-plata.html",
+  "precio": "10,399",
+  "rating": "4.9",
+  "opiniones": "6,822",
+  "destacados": [
+   "+10 mil vendidos",
+   "Chip A16",
+   "Vendido por Mercado Libre"
+  ],
+  "agotado": false
+ },
+ "samsung-galaxy-tab-s10-lite-128gb": {
+  "corto": "Galaxy Tab S10 Lite",
+  "nombre": "Samsung Galaxy Tab S10 Lite 10.9\" 6 GB / 128 GB con S Pen",
+  "sub": "tablets",
+  "sub_nombre": "Tablets",
+  "cat": "computadoras",
+  "cat_nombre": "Computadoras, laptops y tablets",
+  "cat_url": "categoria-computadoras-y-laptops.html",
+  "url": "producto-samsung-galaxy-tab-s10-lite-128gb.html",
+  "precio": "6,799",
+  "rating": "4.9",
+  "opiniones": "17,062",
+  "destacados": [
+   "Incluye S Pen",
+   "+17 mil opiniones",
+   "90 Hz"
+  ],
+  "agotado": false
+ },
+ "samsung-galaxy-tab-s10-fe-128gb": {
+  "corto": "Galaxy Tab S10 FE",
+  "nombre": "Samsung Galaxy Tab S10 FE 10.9\" 8 GB / 128 GB, gris",
+  "sub": "tablets",
+  "sub_nombre": "Tablets",
+  "cat": "computadoras",
+  "cat_nombre": "Computadoras, laptops y tablets",
+  "cat_url": "categoria-computadoras-y-laptops.html",
+  "url": "producto-samsung-galaxy-tab-s10-fe-128gb.html",
+  "precio": "6,599",
+  "rating": "4.9",
+  "opiniones": "319",
+  "destacados": [
+   "8 GB RAM",
+   "Exynos 1580",
+   "+1000 vendidos"
+  ],
+  "agotado": false
+ },
+ "xiaomi-redmi-pad-2-8gb-256gb": {
+  "corto": "Redmi Pad 2 (256 GB)",
+  "nombre": "Xiaomi Redmi Pad 2 11\" 8 GB / 256 GB, gris",
+  "sub": "tablets",
+  "sub_nombre": "Tablets",
+  "cat": "computadoras",
+  "cat_nombre": "Computadoras, laptops y tablets",
+  "cat_url": "categoria-computadoras-y-laptops.html",
+  "url": "producto-xiaomi-redmi-pad-2-8gb-256gb.html",
+  "precio": "5,099",
+  "rating": "4.9",
+  "opiniones": "27,104",
+  "destacados": [
+   "+27 mil opiniones",
+   "256 GB",
+   "9,000 mAh"
+  ],
+  "agotado": false
+ },
+ "xiaomi-redmi-pad-2-4gb-128gb": {
+  "corto": "Redmi Pad 2 (128 GB)",
+  "nombre": "Xiaomi Redmi Pad 2 11\" 4 GB / 128 GB Wi-Fi, verde",
+  "sub": "tablets",
+  "sub_nombre": "Tablets",
+  "cat": "computadoras",
+  "cat_nombre": "Computadoras, laptops y tablets",
+  "cat_url": "categoria-computadoras-y-laptops.html",
+  "url": "producto-xiaomi-redmi-pad-2-4gb-128gb.html",
+  "precio": "4,084",
+  "rating": "4.9",
+  "opiniones": "4,750",
+  "destacados": [
+   "La más barata",
+   "Pantalla 2.5K",
+   "microSD"
+  ],
+  "agotado": false
+ },
+ "samsung-galaxy-tab-a11-plus-256gb": {
+  "corto": "Galaxy Tab A11+",
+  "nombre": "Samsung Galaxy Tab A11+ 11\" 8 GB / 256 GB, gris",
+  "sub": "tablets",
+  "sub_nombre": "Tablets",
+  "cat": "computadoras",
+  "cat_nombre": "Computadoras, laptops y tablets",
+  "cat_url": "categoria-computadoras-y-laptops.html",
+  "url": "producto-samsung-galaxy-tab-a11-plus-256gb.html",
+  "precio": "7,256",
+  "rating": "4.9",
+  "opiniones": "1,686",
+  "destacados": [
+   "Android 16",
+   "256 GB",
+   "Dimensity 7300"
+  ],
+  "agotado": false
+ },
+ "aiwa-roku-55-qled-4k-aw55rkq": {
+  "corto": "Aiwa Roku 55\"",
+  "nombre": "Pantalla Smart TV Aiwa Roku 55\" QLED 4K (AW55RKQ)",
+  "sub": "pantallas-smart-tv",
+  "sub_nombre": "Pantallas y Smart TV",
+  "cat": "tecno",
+  "cat_nombre": "Celulares, pantallas y videojuegos",
+  "cat_url": "categoria-celulares-y-videojuegos.html",
+  "url": "producto-aiwa-roku-55-qled-4k-aw55rkq.html",
+  "precio": "6,299",
+  "rating": "4.9",
+  "opiniones": "727",
+  "destacados": [
+   "QLED 4K",
+   "Roku",
+   "4 HDMI"
+  ],
+  "agotado": false
+ },
+ "hisense-55qd5sr-hi-qled-roku": {
+  "corto": "Hisense 55\" Roku",
+  "nombre": "Pantalla Hisense 55\" Hi-QLED 4K 55QD5SR con Roku",
+  "sub": "pantallas-smart-tv",
+  "sub_nombre": "Pantallas y Smart TV",
+  "cat": "tecno",
+  "cat_nombre": "Celulares, pantallas y videojuegos",
+  "cat_url": "categoria-celulares-y-videojuegos.html",
+  "url": "producto-hisense-55qd5sr-hi-qled-roku.html",
+  "precio": "5,999",
+  "rating": "4.9",
+  "opiniones": "89",
+  "destacados": [
+   "Hi-QLED 4K",
+   "Roku",
+   "Control por voz"
+  ],
+  "agotado": false
+ },
+ "samsung-55-mini-led-m70haf-2026": {
+  "corto": "Samsung 55\" Mini LED",
+  "nombre": "Pantalla Samsung 55\" Mini LED M70HAF 4K Vision AI (2026)",
+  "sub": "pantallas-smart-tv",
+  "sub_nombre": "Pantallas y Smart TV",
+  "cat": "tecno",
+  "cat_nombre": "Celulares, pantallas y videojuegos",
+  "cat_url": "categoria-celulares-y-videojuegos.html",
+  "url": "producto-samsung-55-mini-led-m70haf-2026.html",
+  "precio": "7,394",
+  "rating": "4.8",
+  "opiniones": "209",
+  "destacados": [
+   "Mini LED",
+   "Modelo 2026",
+   "Samsung"
+  ],
+  "agotado": false
+ },
+ "tcl-55qm6k-qd-mini-led": {
+  "corto": "TCL QM6K 55\"",
+  "nombre": "Pantalla TCL 55\" QM6K QD-Mini LED con Google TV",
+  "sub": "pantallas-smart-tv",
+  "sub_nombre": "Pantallas y Smart TV",
+  "cat": "tecno",
+  "cat_nombre": "Celulares, pantallas y videojuegos",
+  "cat_url": "categoria-celulares-y-videojuegos.html",
+  "url": "producto-tcl-55qm6k-qd-mini-led.html",
+  "precio": "7,900",
+  "rating": "4.8",
+  "opiniones": "773",
+  "destacados": [
+   "QD-Mini LED",
+   "5 HDMI",
+   "Google TV"
+  ],
+  "agotado": false
+ },
+ "lg-55-nano-4k-55nu855bpsa": {
+  "corto": "LG Nano 55\"",
+  "nombre": "Pantalla LG 55\" Nano 4K UHD Smart TV 2026 (55NU855BPSA)",
+  "sub": "pantallas-smart-tv",
+  "sub_nombre": "Pantallas y Smart TV",
+  "cat": "tecno",
+  "cat_nombre": "Celulares, pantallas y videojuegos",
+  "cat_url": "categoria-celulares-y-videojuegos.html",
+  "url": "producto-lg-55-nano-4k-55nu855bpsa.html",
+  "precio": "7,152",
+  "rating": "4.8",
+  "opiniones": "239",
+  "destacados": [
+   "LG Nano",
+   "webOS 26",
+   "Modelo 2026"
+  ],
+  "agotado": false
+ },
+ "lg-32-smart-tv-hd-32lb660bpsb": {
+  "corto": "LG 32\"",
+  "nombre": "Pantalla LG 32\" Smart TV LED HD webOS 2026 (32LB660BPSB)",
+  "sub": "pantallas-smart-tv",
+  "sub_nombre": "Pantallas y Smart TV",
+  "cat": "tecno",
+  "cat_nombre": "Celulares, pantallas y videojuegos",
+  "cat_url": "categoria-celulares-y-videojuegos.html",
+  "url": "producto-lg-32-smart-tv-hd-32lb660bpsb.html",
+  "precio": "3,579",
+  "rating": "4.9",
+  "opiniones": "174",
+  "destacados": [
+   "32\"",
+   "webOS",
+   "La más barata"
+  ],
+  "agotado": false
+ },
+ "samsung-galaxy-a57-5g-256gb": {
+  "corto": "Galaxy A57",
+  "nombre": "Samsung Galaxy A57 5G 256 GB, 8 GB RAM, gris",
+  "sub": "celulares",
+  "sub_nombre": "Celulares",
+  "cat": "tecno",
+  "cat_nombre": "Celulares, pantallas y videojuegos",
+  "cat_url": "categoria-celulares-y-videojuegos.html",
+  "url": "producto-samsung-galaxy-a57-5g-256gb.html",
+  "precio": "8,759",
+  "rating": "4.9",
+  "opiniones": "4,017",
+  "destacados": [
+   "5G",
+   "Super AMOLED",
+   "Exynos 1680"
+  ],
+  "agotado": false
+ },
+ "samsung-galaxy-a37-5g-256gb": {
+  "corto": "Galaxy A37",
+  "nombre": "Samsung Galaxy A37 5G 256 GB, 8 GB RAM, cámara de 50 MP",
+  "sub": "celulares",
+  "sub_nombre": "Celulares",
+  "cat": "tecno",
+  "cat_nombre": "Celulares, pantallas y videojuegos",
+  "cat_url": "categoria-celulares-y-videojuegos.html",
+  "url": "producto-samsung-galaxy-a37-5g-256gb.html",
+  "precio": "6,284",
+  "rating": "4.9",
+  "opiniones": "9,142",
+  "destacados": [
+   "+9 mil opiniones",
+   "5G",
+   "50 MP"
+  ],
+  "agotado": false
+ },
+ "motorola-edge-60-pro-512gb": {
+  "corto": "Motorola Edge 60 Pro",
+  "nombre": "Motorola Edge 60 Pro 12 GB / 512 GB",
+  "sub": "celulares",
+  "sub_nombre": "Celulares",
+  "cat": "tecno",
+  "cat_nombre": "Celulares, pantallas y videojuegos",
+  "cat_url": "categoria-celulares-y-videojuegos.html",
+  "url": "producto-motorola-edge-60-pro-512gb.html",
+  "precio": "9,999",
+  "rating": "4.8",
+  "opiniones": "1,320",
+  "destacados": [
+   "512 GB",
+   "12 GB RAM",
+   "+1000 vendidos"
+  ],
+  "agotado": false
+ },
+ "oppo-reno14-f-5g-256gb": {
+  "corto": "Oppo Reno14 F",
+  "nombre": "Oppo Reno14 F 5G 256 GB, 12 GB RAM + audífonos Enco Buds3",
+  "sub": "celulares",
+  "sub_nombre": "Celulares",
+  "cat": "tecno",
+  "cat_nombre": "Celulares, pantallas y videojuegos",
+  "cat_url": "categoria-celulares-y-videojuegos.html",
+  "url": "producto-oppo-reno14-f-5g-256gb.html",
+  "precio": "7,669",
+  "rating": "4.9",
+  "opiniones": "1,793",
+  "destacados": [
+   "Audífonos de regalo",
+   "12 GB RAM",
+   "5G"
+  ],
+  "agotado": false
+ },
+ "nintendo-switch-oled-mario-wonder": {
+  "corto": "Switch OLED + Mario Wonder",
+  "nombre": "Nintendo Switch OLED + Super Mario Bros. Wonder + 3 meses de Online",
+  "sub": "videojuegos",
+  "sub_nombre": "Videojuegos y consolas",
+  "cat": "tecno",
+  "cat_nombre": "Celulares, pantallas y videojuegos",
+  "cat_url": "categoria-celulares-y-videojuegos.html",
+  "url": "producto-nintendo-switch-oled-mario-wonder.html",
+  "precio": "6,199",
+  "rating": "4.9",
+  "opiniones": "1,357",
+  "destacados": [
+   "+10 mil vendidos",
+   "Juego incluido",
+   "Pantalla OLED"
+  ],
+  "agotado": false
+ },
+ "gamesir-g7-pro-xbox-pc": {
+  "corto": "GameSir G7 Pro",
+  "nombre": "Control GameSir G7 Pro para Xbox Series X|S, Xbox One y PC",
+  "sub": "videojuegos",
+  "sub_nombre": "Videojuegos y consolas",
+  "cat": "tecno",
+  "cat_nombre": "Celulares, pantallas y videojuegos",
+  "cat_url": "categoria-celulares-y-videojuegos.html",
+  "url": "producto-gamesir-g7-pro-xbox-pc.html",
+  "precio": "1,699",
+  "rating": "4.8",
+  "opiniones": "8,569",
+  "destacados": [
+   "Palancas TMR",
+   "+10 mil vendidos",
+   "1000 Hz en PC"
+  ],
+  "agotado": false
+ },
+ "sony-wf-c510-negro": {
+  "corto": "Sony WF-C510",
+  "nombre": "Audífonos Sony WF-C510 True Wireless, negros",
+  "sub": "audio-y-streaming",
+  "sub_nombre": "Audífonos, bocinas y streaming",
+  "cat": "compu",
+  "cat_nombre": "Audio y tecnología",
+  "cat_url": "categoria-audio-tecnologia.html",
+  "url": "producto-sony-wf-c510-negro.html",
+  "precio": "1,079",
+  "rating": "4.8",
+  "opiniones": "19,628",
+  "destacados": [
+   "Sony",
+   "+19 mil opiniones",
+   "11 h"
+  ],
+  "agotado": false
+ },
+ "huawei-watch-fit-3-negro": {
+  "corto": "Huawei Watch Fit 3",
+  "nombre": "Reloj inteligente Huawei Watch Fit 3 1.82\", negro",
+  "sub": "relojes-inteligentes",
+  "sub_nombre": "Relojes inteligentes",
+  "cat": "compu",
+  "cat_nombre": "Audio y tecnología",
+  "cat_url": "categoria-audio-tecnologia.html",
+  "url": "producto-huawei-watch-fit-3-negro.html",
+  "precio": "1,949",
+  "rating": "4.9",
+  "opiniones": "22,841",
+  "destacados": [
+   "+22 mil opiniones",
+   "GPS",
+   "10 días"
+  ],
+  "agotado": false
+ },
+ "xiaomi-redmi-watch-5-active": {
+  "corto": "Redmi Watch 5 Active",
+  "nombre": "Reloj Xiaomi Redmi Watch 5 Active, plateado con correa milanesa",
+  "sub": "relojes-inteligentes",
+  "sub_nombre": "Relojes inteligentes",
+  "cat": "compu",
+  "cat_nombre": "Audio y tecnología",
+  "cat_url": "categoria-audio-tecnologia.html",
+  "url": "producto-xiaomi-redmi-watch-5-active.html",
+  "precio": "799",
+  "rating": "4.8",
+  "opiniones": "2,873",
+  "destacados": [
+   "El más barato",
+   "Pantalla de 2\"",
+   "+1000 vendidos"
+  ],
+  "agotado": false
+ },
+ "amazfit-bip-6-46mm": {
+  "corto": "Amazfit Bip 6",
+  "nombre": "Smartwatch Amazfit Bip 6 de 46 mm, negro",
+  "sub": "relojes-inteligentes",
+  "sub_nombre": "Relojes inteligentes",
+  "cat": "compu",
+  "cat_nombre": "Audio y tecnología",
+  "cat_url": "categoria-audio-tecnologia.html",
+  "url": "producto-amazfit-bip-6-46mm.html",
+  "precio": "1,603",
+  "rating": "4.8",
+  "opiniones": "372",
+  "destacados": [
+   "Pantalla grande",
+   "Caja de aluminio",
+   "+1000 vendidos"
+  ],
+  "agotado": false
+ },
+ "samsung-galaxy-watch9-44mm-plata": {
+  "corto": "Galaxy Watch9",
+  "nombre": "Samsung Galaxy Watch9, plata",
+  "sub": "relojes-inteligentes",
+  "sub_nombre": "Relojes inteligentes",
+  "cat": "compu",
+  "cat_nombre": "Audio y tecnología",
+  "cat_url": "categoria-audio-tecnologia.html",
+  "url": "producto-samsung-galaxy-watch9-44mm-plata.html",
+  "precio": "6,131",
+  "rating": "4.9",
+  "opiniones": "336",
+  "destacados": [
+   "Modelo nuevo",
+   "32 GB",
+   "Wi-Fi"
+  ],
+  "agotado": false
+ },
+ "apple-watch-series-10-46mm-gps": {
+  "corto": "Apple Watch Series 10",
+  "nombre": "Apple Watch Series 10 GPS 46 mm, aluminio plata",
+  "sub": "relojes-inteligentes",
+  "sub_nombre": "Relojes inteligentes",
+  "cat": "compu",
+  "cat_nombre": "Audio y tecnología",
+  "cat_url": "categoria-audio-tecnologia.html",
+  "url": "producto-apple-watch-series-10-46mm-gps.html",
+  "precio": "6,899",
+  "rating": "4.9",
+  "opiniones": "1,775",
+  "destacados": [
+   "Apple",
+   "46 mm",
+   "Carga rápida"
+  ],
+  "agotado": false
+ },
+ "rasasi-hawas-ice-edp-100": {
+  "corto": "Rasasi Hawas Ice",
+  "nombre": "Rasasi Hawas Ice Eau de Parfum 100 ml para hombre",
+  "sub": "perfumes-arabes",
+  "sub_nombre": "Perfumes árabes",
+  "cat": "perfumes",
+  "cat_nombre": "Perfumes",
+  "cat_url": "categoria-perfumes.html",
+  "url": "producto-rasasi-hawas-ice-edp-100.html",
+  "precio": "658",
+  "rating": "4.8",
+  "opiniones": "19,148",
+  "destacados": [
+   "+100 mil vendidos",
+   "Fresco",
+   "Con estuche"
+  ],
+  "agotado": false
+ },
+ "rasasi-hawas-kobra-edp-100": {
+  "corto": "Rasasi Hawas Kobra",
+  "nombre": "Rasasi Hawas Kobra Eau de Parfum 100 ml para hombre",
+  "sub": "perfumes-arabes",
+  "sub_nombre": "Perfumes árabes",
+  "cat": "perfumes",
+  "cat_nombre": "Perfumes",
+  "cat_url": "categoria-perfumes.html",
+  "url": "producto-rasasi-hawas-kobra-edp-100.html",
+  "precio": "618",
+  "rating": "4.8",
+  "opiniones": "7,031",
+  "destacados": [
+   "+50 mil vendidos",
+   "Amaderado",
+   "Novedad Hawas"
+  ],
+  "agotado": false
+ },
+ "armaf-odyssey-candee-edp-100": {
+  "corto": "Odyssey Candee",
+  "nombre": "Armaf Odyssey Candee Eau de Parfum 100 ml para mujer",
+  "sub": "perfumes-arabes",
+  "sub_nombre": "Perfumes árabes",
+  "cat": "perfumes",
+  "cat_nombre": "Perfumes",
+  "cat_url": "categoria-perfumes.html",
+  "url": "producto-armaf-odyssey-candee-edp-100.html",
+  "precio": "554",
+  "rating": "4.8",
+  "opiniones": "7,921",
+  "destacados": [
+   "+50 mil vendidos",
+   "Dulce",
+   "Edición limitada"
+  ],
+  "agotado": false
+ },
+ "lbel-bleu-intense-night-100": {
+  "corto": "L'Bel Bleu Intense Night",
+  "nombre": "L'Bel Bleu Intense Night 100 ml para hombre",
+  "sub": "perfumes-mas-vendidos",
+  "sub_nombre": "Perfumes más vendidos",
+  "cat": "perfumes",
+  "cat_nombre": "Perfumes",
+  "cat_url": "categoria-perfumes.html",
+  "url": "producto-lbel-bleu-intense-night-100.html",
+  "precio": "299",
+  "rating": "4.8",
+  "opiniones": "14,393",
+  "destacados": [
+   "+100 mil vendidos",
+   "Aromático",
+   "Para la noche"
+  ],
+  "agotado": false
+ },
+ "lego-harry-potter-ford-anglia-76424": {
+  "corto": "LEGO Ford Anglia",
+  "nombre": "LEGO Harry Potter Ford Anglia volador 76424 (165 piezas)",
+  "sub": "juguetes",
+  "sub_nombre": "Juguetes",
+  "cat": "bebes",
+  "cat_nombre": "Bebés y juguetes",
+  "cat_url": "categoria-bebes-y-juguetes.html",
+  "url": "producto-lego-harry-potter-ford-anglia-76424.html",
+  "precio": "254",
+  "rating": "4.9",
+  "opiniones": "9,158",
+  "destacados": [
+   "+10 mil vendidos",
+   "165 piezas",
+   "Harry Potter"
+  ],
+  "agotado": false
+ },
+ "lego-speed-champions-rayo-mcqueen-77255": {
+  "corto": "LEGO Rayo McQueen",
+  "nombre": "LEGO Speed Champions Rayo McQueen 77255 (270 piezas)",
+  "sub": "juguetes",
+  "sub_nombre": "Juguetes",
+  "cat": "bebes",
+  "cat_nombre": "Bebés y juguetes",
+  "cat_url": "categoria-bebes-y-juguetes.html",
+  "url": "producto-lego-speed-champions-rayo-mcqueen-77255.html",
+  "precio": "512",
+  "rating": "4.9",
+  "opiniones": "2,756",
+  "destacados": [
+   "+10 mil vendidos",
+   "Cars",
+   "270 piezas"
+  ],
+  "agotado": false
+ },
+ "play-doh-licuadora-batidos": {
+  "corto": "Play-Doh licuadora",
+  "nombre": "Play-Doh licuadora de batidos coloridos",
+  "sub": "juguetes",
+  "sub_nombre": "Juguetes",
+  "cat": "bebes",
+  "cat_nombre": "Bebés y juguetes",
+  "cat_url": "categoria-bebes-y-juguetes.html",
+  "url": "producto-play-doh-licuadora-batidos.html",
+  "precio": "153",
+  "rating": "4.9",
+  "opiniones": "3,842",
+  "destacados": [
+   "+10 mil vendidos",
+   "Desde 3 años",
+   "No tóxico"
+  ],
+  "agotado": false
+ },
+ "lego-minecraft-steve-taiga-21583": {
+  "corto": "LEGO Minecraft Taiga",
+  "nombre": "LEGO Minecraft La aventura de Steve en la taiga 21583 (79 piezas)",
+  "sub": "juguetes",
+  "sub_nombre": "Juguetes",
+  "cat": "bebes",
+  "cat_nombre": "Bebés y juguetes",
+  "cat_url": "categoria-bebes-y-juguetes.html",
+  "url": "producto-lego-minecraft-steve-taiga-21583.html",
+  "precio": "220",
+  "rating": "4.9",
+  "opiniones": "1,462",
+  "destacados": [
+   "Minecraft",
+   "+5 mil vendidos",
+   "79 piezas"
+  ],
+  "agotado": false
+ },
+ "gimnasio-bebe-tortuga-raganet-bb008": {
+  "corto": "Gimnasio tortuga",
+  "nombre": "Gimnasio para bebé con tapete, alberca de pelotas y tortuga, verde",
+  "sub": "bebes",
+  "sub_nombre": "Bebés",
+  "cat": "bebes",
+  "cat_nombre": "Bebés y juguetes",
+  "cat_url": "categoria-bebes-y-juguetes.html",
+  "url": "producto-gimnasio-bebe-tortuga-raganet-bb008.html",
+  "precio": "479",
+  "rating": "4.7",
+  "opiniones": "1,768",
+  "destacados": [
+   "+10 mil vendidos",
+   "30 pelotas",
+   "2 en 1"
+  ],
+  "agotado": false
+ },
+ "silla-periquera-amulay-milo-3en1": {
+  "corto": "Periquera Amulay Milo",
+  "nombre": "Silla periquera Amulay Milo 3 en 1, plegable, gris",
+  "sub": "bebes",
+  "sub_nombre": "Bebés",
+  "cat": "bebes",
+  "cat_nombre": "Bebés y juguetes",
+  "cat_url": "categoria-bebes-y-juguetes.html",
+  "url": "producto-silla-periquera-amulay-milo-3en1.html",
+  "precio": "799",
+  "rating": "4.8",
+  "opiniones": "5,261",
+  "destacados": [
+   "3 en 1",
+   "Arnés de 5 puntos",
+   "+5 mil vendidos"
+  ],
+  "agotado": false
+ },
+ "minino-plus-gato-adulto-1-3kg": {
+  "corto": "Minino Plus 1.3 kg",
+  "nombre": "Minino Plus alimento seco para gato adulto 1.3 kg",
+  "sub": "mascotas-tendencia",
+  "sub_nombre": "Lo que está de moda para mascotas",
+  "cat": "mascotas",
+  "cat_nombre": "Mascotas",
+  "cat_url": "categoria-mascotas.html",
+  "url": "producto-minino-plus-gato-adulto-1-3kg.html",
+  "precio": "263",
+  "rating": "4.9",
+  "opiniones": "19,263",
+  "destacados": [
+   "+19 mil opiniones",
+   "Económico",
+   "Gato adulto"
+  ],
+  "agotado": false
+ },
+ "whiskas-humedo-multisabor-24": {
+  "corto": "Whiskas 24 sobres",
+  "nombre": "Whiskas alimento húmedo para gato multisabor, 24 sobres de 85 g",
+  "sub": "mascotas-tendencia",
+  "sub_nombre": "Lo que está de moda para mascotas",
+  "cat": "mascotas",
+  "cat_nombre": "Mascotas",
+  "cat_url": "categoria-mascotas.html",
+  "url": "producto-whiskas-humedo-multisabor-24.html",
+  "precio": "234",
+  "rating": "4.9",
+  "opiniones": "3,676",
+  "destacados": [
+   "+50 mil vendidos",
+   "24 sobres",
+   "Sabores surtidos"
+  ],
+  "agotado": false
+ },
+ "ganador-premium-cachorro-4kg": {
+  "corto": "Ganador Cachorro 4 kg",
+  "nombre": "Ganador Premium alimento seco para cachorro mediano y grande 4 kg",
+  "sub": "mascotas-tendencia",
+  "sub_nombre": "Lo que está de moda para mascotas",
+  "cat": "mascotas",
+  "cat_nombre": "Mascotas",
+  "cat_url": "categoria-mascotas.html",
+  "url": "producto-ganador-premium-cachorro-4kg.html",
+  "precio": "410",
+  "rating": "4.9",
+  "opiniones": "16,986",
+  "destacados": [
+   "+16 mil opiniones",
+   "Cachorro",
+   "4 kg"
+  ],
+  "agotado": false
+ },
+ "pijama-familiar-navidena-reno": {
+  "corto": "Pijama navideña",
+  "nombre": "Pijama familiar navideña de reno para mujer y hombre",
+  "sub": "ropa-de-invierno",
+  "sub_nombre": "Ropa de invierno",
+  "cat": "moda",
+  "cat_nombre": "Moda y accesorios",
+  "cat_url": "categoria-moda-y-elegancia.html",
+  "url": "producto-pijama-familiar-navidena-reno.html",
+  "precio": "148",
+  "rating": "4.7",
+  "opiniones": "3,142",
+  "destacados": [
+   "+50 mil vendidos",
+   "Para la foto familiar",
+   "Reno navideño"
+  ],
+  "agotado": false
+ },
+ "sudadera-cobija-hoodie-afelpada-4pz": {
+  "corto": "Sudadera cobija",
+  "nombre": "Sudadera cobija hoodie afelpada con capucha, set de 4 piezas",
+  "sub": "ropa-de-invierno",
+  "sub_nombre": "Ropa de invierno",
+  "cat": "moda",
+  "cat_nombre": "Moda y accesorios",
+  "cat_url": "categoria-moda-y-elegancia.html",
+  "url": "producto-sudadera-cobija-hoodie-afelpada-4pz.html",
+  "precio": "298",
+  "rating": "4.6",
+  "opiniones": "2,023",
+  "destacados": [
+   "+10 mil vendidos",
+   "4 piezas",
+   "Para el frío"
+  ],
+  "agotado": false
+ },
+ "reimay-peluches-my-hero-academia-3pz": {
+  "corto": "Peluches My Hero Academia",
+  "nombre": "Peluches My Hero Academia REIMAY, set de 3 (Izuku, Katsuki y Shoto) de 12 cm",
+  "sub": "juguetes",
+  "sub_nombre": "Juguetes",
+  "cat": "bebes",
+  "cat_nombre": "Bebés y juguetes",
+  "cat_url": "categoria-bebes-y-juguetes.html",
+  "url": "producto-reimay-peluches-my-hero-academia-3pz.html",
+  "precio": "275",
+  "rating": "5.0",
+  "opiniones": "5",
+  "destacados": [
+   "My Hero Academia",
+   "Set de 3",
+   "Felpa hipoalergénica"
+  ],
+  "agotado": false
+ },
+ "sktto-crema-acido-tranexamico-niacinamida-50ml": {
+  "corto": "Crema SKTTO tranexámico",
+  "nombre": "Crema SKTTO con ácido tranexámico y niacinamida para manchas, 50 ml",
+  "sub": "serums-faciales",
+  "sub_nombre": "Sérums faciales",
+  "cat": "belleza",
+  "cat_nombre": "Belleza y cuidado personal",
+  "cat_url": "categoria-belleza-y-cuidado-de-la-salud.html",
+  "url": "producto-sktto-crema-acido-tranexamico-niacinamida-50ml.html",
+  "precio": "168",
+  "rating": "4.7",
+  "opiniones": "49",
+  "destacados": [
+   "Ácido tranexámico",
+   "Niacinamida",
+   "+500 vendidos"
+  ],
+  "agotado": false
+ },
+ "ingrid-protector-termico-300ml": {
+  "corto": "Ingrid protector térmico",
+  "nombre": "Ingrid Protector térmico para el cabello con ácido hialurónico, spray de 300 ml",
+  "sub": "maquillaje-y-cabello",
+  "sub_nombre": "Maquillaje y cuidado del cabello",
+  "cat": "belleza",
+  "cat_nombre": "Belleza y cuidado personal",
+  "cat_url": "categoria-belleza-y-cuidado-de-la-salud.html",
+  "url": "producto-ingrid-protector-termico-300ml.html",
+  "precio": "160",
+  "rating": "",
+  "opiniones": "",
+  "destacados": [
+   "Protector térmico",
+   "300 ml",
+   "Tienda oficial"
+  ],
+  "agotado": false
+ }
+}
