@@ -30,11 +30,32 @@
    "oliver_a.c._",
    "alexandra.campas",
    "marialuzobeso",
-   "chuymts"
+   "chuymts",
+   "cristianyarely",
+   "claudia_davalos487",
+   "helix.151",
+   "vick_hz14",
+   "car.litosgta",
+   "j_100708_m",
+   "miguel_angel_bjj_",
+   "guanpi_16",
+   "drcazarez.orl",
+   "nhh.mar",
+   "aagpp19_",
+   "18_aguilar_0",
+   "keto.sua",
+   "richelle_rba",
+   "guevitochopecha123",
+   "yuriinz",
+   "faustoramoslopez",
+   "hr_audio_systems",
+   "andres991244",
+   "dr.arturoalanisotorrino"
   ],
   "fechas": {
    "2026-12-18": 15,
-   "2026-12-19": 15
+   "2026-12-19": 15,
+   "2026-12-22": 20
   },
   "omitidos": [
    "sylvia_0782",
@@ -58,30 +79,38 @@
    "tkikrnkgcjay",
    "alexlopez13157",
    "carlos.mondragon243",
-   "teofilodavila3"
+   "teofilodavila3",
+   "chulada685",
+   "juanisrael45",
+   "macariocardoso4",
+   "yesli.gomezita",
+   "irmaguzman915",
+   "pedromartinez.com2",
+   "olmoucpebhpi",
+   "teodoro.301",
+   "segundo.jose.zapa4",
+   "cosmic.dreadd",
+   "willliam1265789",
+   "marcoscr7773",
+   "ediberto.ton.perez"
   ],
   "fechas": {
-   "2026-12-19": 15
+   "2026-12-19": 15,
+   "2026-12-22": 13
   },
   "omitidos": [
-   "orventina15 (TikTok no permite chatear con esa cuenta)"
+   "orventina15 (TikTok no permite chatear con esa cuenta)",
+   "erick.anaya_ (cuenta no existe)",
+   "user7686961528818 (no permite chatear)",
+   "johnywalker407 (no permite chatear)",
+   "afizzzzz15 (no permite chatear)",
+   "pedromendezlope27 (no permite chatear)"
   ],
   "nota": "Solo amigos mutuos (botón 'Amigos' en la lista Siguiendo de @loquieres_mx). Método: perfil → Mensaje → pegar (await) → Enter → verificar.",
   "por_verificar": [],
-  "siguientes": [
-   "chulada685",
-   "juanisrael45",
-   "erick.anaya_",
-   "segundo.jose.zapa4",
-   "johnywalker407",
-   "cosmic.dreadd",
-   "willliam1265789",
-   "afizzzzz15",
-   "marcoscr7773",
-   "pedromendezlope27",
-   "ediberto.ton.perez"
-  ],
-  "metodo": "Perfil → JS clic en Mensaje con setTimeout (la página navega) → esperar 4 s → JS espera el chat con /@usuario, pega con paste → Enter → verificar caja vacía. Lotes de 2 cuentas."
+  "siguientes": [],
+  "metodo": "Perfil → JS clic en Mensaje con setTimeout (la página navega) → esperar 4 s → JS espera el chat con /@usuario, pega con paste → Enter → verificar caja vacía. Lotes de 2 cuentas.",
+  "nota_lista": "22 dic: ya se escribió a todos los amigos mutuos visibles; revisar nuevos amigos mutuos cada día (los que siguen de vuelta)."
  },
  "propuestas_recibidas": [],
  "alertas": [
