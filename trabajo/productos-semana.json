@@ -46,7 +46,7 @@
   "cat_nombre": "Electrodomésticos y audio",
   "cat_url": "categoria-electrodomesticos-y-electronicos.html",
   "url": "producto-ninja-foodi-dz201.html",
-  "precio": "3,749",
+  "precio": "4,999",
   "rating": "",
   "opiniones": "",
   "destacados": [
@@ -65,7 +65,7 @@
   "cat_nombre": "Electrodomésticos y audio",
   "cat_url": "categoria-electrodomesticos-y-electronicos.html",
   "url": "producto-sony-wh-1000xm5.html",
-  "precio": "4,699",
+  "precio": "4,999",
   "rating": "",
   "opiniones": "",
   "destacados": [
@@ -84,7 +84,7 @@
   "cat_nombre": "Electrodomésticos y audio",
   "cat_url": "categoria-electrodomesticos-y-electronicos.html",
   "url": "producto-jbl-tune-520bt.html",
-  "precio": "410",
+  "precio": "659",
   "rating": "",
   "opiniones": "",
   "destacados": [
@@ -122,7 +122,7 @@
   "cat_nombre": "Belleza y cuidado personal",
   "cat_url": "categoria-belleza-y-cuidado-de-la-salud.html",
   "url": "producto-loreal-revitalift-acido-hialuronico.html",
-  "precio": "198",
+  "precio": "171",
   "rating": "",
   "opiniones": "",
   "destacados": [
@@ -141,7 +141,7 @@
   "cat_nombre": "Belleza y cuidado personal",
   "cat_url": "categoria-belleza-y-cuidado-de-la-salud.html",
   "url": "producto-garnier-express-aclara-serum.html",
-  "precio": "140",
+  "precio": "123",
   "rating": "",
   "opiniones": "",
   "destacados": [
@@ -217,7 +217,7 @@
   "cat_nombre": "Belleza y cuidado personal",
   "cat_url": "categoria-belleza-y-cuidado-de-la-salud.html",
   "url": "producto-eucerin-sun-oil-control-dry-touch.html",
-  "precio": "299",
+  "precio": "252",
   "rating": "",
   "opiniones": "",
   "destacados": [
@@ -236,7 +236,7 @@
   "cat_nombre": "Moda y accesorios",
   "cat_url": "categoria-moda-y-elegancia.html",
   "url": "producto-casio-a158wa-1.html",
-  "precio": "550",
+  "precio": "640",
   "rating": "",
   "opiniones": "",
   "destacados": [
@@ -274,7 +274,7 @@
   "cat_nombre": "Moda y accesorios",
   "cat_url": "categoria-moda-y-elegancia.html",
   "url": "producto-casio-ae-1200whd-world-time.html",
-  "precio": "799",
+  "precio": "849",
   "rating": "4.9",
   "opiniones": "13,110",
   "destacados": [
@@ -293,7 +293,7 @@
   "cat_nombre": "Perfumes",
   "cat_url": "categoria-perfumes.html",
   "url": "producto-ariana-grande-cloud-edp.html",
-  "precio": "998",
+  "precio": "1,264",
   "rating": "",
   "opiniones": "",
   "destacados": [
@@ -312,7 +312,7 @@
   "cat_nombre": "Perfumes",
   "cat_url": "categoria-perfumes.html",
   "url": "producto-carolina-herrera-good-girl-edp.html",
-  "precio": "1,890",
+  "precio": "1,781",
   "rating": "",
   "opiniones": "",
   "destacados": [
@@ -331,7 +331,7 @@
   "cat_nombre": "Perfumes",
   "cat_url": "categoria-perfumes.html",
   "url": "producto-armani-acqua-di-gio-edt.html",
-  "precio": "1,736",
+  "precio": "2,093",
   "rating": "",
   "opiniones": "",
   "destacados": [
@@ -369,7 +369,7 @@
   "cat_nombre": "Mascotas",
   "cat_url": "categoria-mascotas.html",
   "url": "producto-bebedero-acero-inoxidable-2l.html",
-  "precio": "507",
+  "precio": "517",
   "rating": "",
   "opiniones": "",
   "destacados": [
@@ -388,7 +388,7 @@
   "cat_nombre": "Mascotas",
   "cat_url": "categoria-mascotas.html",
   "url": "producto-oneisall-pfd-002-pro.html",
-  "precio": "1,092",
+  "precio": "1,343",
   "rating": "",
   "opiniones": "",
   "destacados": [
@@ -407,7 +407,7 @@
   "cat_nombre": "Mascotas",
   "cat_url": "categoria-mascotas.html",
   "url": "producto-dakuly-comedero-wifi-4l.html",
-  "precio": "696",
+  "precio": "701",
   "rating": "",
   "opiniones": "",
   "destacados": [
@@ -445,7 +445,7 @@
   "cat_nombre": "Celulares, pantallas y videojuegos",
   "cat_url": "categoria-celulares-y-videojuegos.html",
   "url": "producto-xiaomi-poco-m7-256gb.html",
-  "precio": "3,910",
+  "precio": "4,399",
   "rating": "4.8",
   "opiniones": "11,161",
   "destacados": [
@@ -483,7 +483,7 @@
   "cat_nombre": "Celulares, pantallas y videojuegos",
   "cat_url": "categoria-celulares-y-videojuegos.html",
   "url": "producto-xiaomi-redmi-note-15-128gb.html",
-  "precio": "4,249",
+  "precio": "4,530",
   "rating": "4.9",
   "opiniones": "238",
   "destacados": [
@@ -495,20 +495,20 @@
  },
  "honor-x5c-plus-256gb": {
   "corto": "Honor X5C Plus",
-  "nombre": "Honor X5C Plus 256 GB, 6 GB RAM",
+  "nombre": "Honor X5C Plus 256 GB, 4 GB RAM",
   "sub": "celulares",
   "sub_nombre": "Celulares",
   "cat": "tecno",
   "cat_nombre": "Celulares, pantallas y videojuegos",
   "cat_url": "categoria-celulares-y-videojuegos.html",
   "url": "producto-honor-x5c-plus-256gb.html",
-  "precio": "3,139",
+  "precio": "3,049",
   "rating": "4.8",
-  "opiniones": "2,318",
+  "opiniones": "3,048",
   "destacados": [
    "256 GB",
-   "Tienda oficial",
-   "Jack 3.5 mm"
+   "4 GB RAM",
+   "+1000 vendidos"
   ],
   "agotado": false
  },
@@ -521,7 +521,7 @@
   "cat_nombre": "Celulares, pantallas y videojuegos",
   "cat_url": "categoria-celulares-y-videojuegos.html",
   "url": "producto-xiaomi-poco-x8-pro-256gb.html",
-  "precio": "8,627",
+  "precio": "8,899",
   "rating": "4.9",
   "opiniones": "8,934",
   "destacados": [
@@ -540,7 +540,7 @@
   "cat_nombre": "Celulares, pantallas y videojuegos",
   "cat_url": "categoria-celulares-y-videojuegos.html",
   "url": "producto-samsung-galaxy-s26-ultra-512gb.html",
-  "precio": "25,999",
+  "precio": "22,999",
   "rating": "4.9",
   "opiniones": "6,257",
   "destacados": [
@@ -597,7 +597,7 @@
   "cat_nombre": "Celulares, pantallas y videojuegos",
   "cat_url": "categoria-celulares-y-videojuegos.html",
   "url": "producto-ps5-slim-1tb-astro-bot-gt7.html",
-  "precio": "19,564",
+  "precio": "15,563",
   "rating": "4.9",
   "opiniones": "1,914",
   "destacados": [
@@ -616,7 +616,7 @@
   "cat_nombre": "Celulares, pantallas y videojuegos",
   "cat_url": "categoria-celulares-y-videojuegos.html",
   "url": "producto-xbox-series-s-512gb.html",
-  "precio": "10,399",
+  "precio": "11,572",
   "rating": "4.9",
   "opiniones": "40,267",
   "destacados": [
@@ -635,7 +635,7 @@
   "cat_nombre": "Celulares, pantallas y videojuegos",
   "cat_url": "categoria-celulares-y-videojuegos.html",
   "url": "producto-control-dualsense-ps5-blanco.html",
-  "precio": "1,289",
+  "precio": "1,189",
   "rating": "4.8",
   "opiniones": "300",
   "destacados": [
@@ -654,7 +654,7 @@
   "cat_nombre": "Celulares, pantallas y videojuegos",
   "cat_url": "categoria-celulares-y-videojuegos.html",
   "url": "producto-gta-vi-ps5.html",
-  "precio": "1,571",
+  "precio": "1,724",
   "rating": "5.0",
   "opiniones": "1,852",
   "destacados": [
@@ -673,7 +673,7 @@
   "cat_nombre": "Celulares, pantallas y videojuegos",
   "cat_url": "categoria-celulares-y-videojuegos.html",
   "url": "producto-ea-sports-fc-27-xbox.html",
-  "precio": "1,399",
+  "precio": "1,111",
   "rating": "4.9",
   "opiniones": "1,168",
   "destacados": [
@@ -692,7 +692,7 @@
   "cat_nombre": "Celulares, pantallas y videojuegos",
   "cat_url": "categoria-celulares-y-videojuegos.html",
   "url": "producto-mario-kart-8-deluxe-switch.html",
-  "precio": "919",
+  "precio": "899",
   "rating": "4.9",
   "opiniones": "29,861",
   "destacados": [
@@ -711,7 +711,7 @@
   "cat_nombre": "Celulares, pantallas y videojuegos",
   "cat_url": "categoria-celulares-y-videojuegos.html",
   "url": "producto-donkey-kong-bananza-switch-2.html",
-  "precio": "1,299",
+  "precio": "1,159",
   "rating": "5.0",
   "opiniones": "2,455",
   "destacados": [
@@ -730,7 +730,7 @@
   "cat_nombre": "Perfumes",
   "cat_url": "categoria-perfumes.html",
   "url": "producto-lattafa-khamrah-edp-100.html",
-  "precio": "687",
+  "precio": "593",
   "rating": "4.8",
   "opiniones": "24,798",
   "destacados": [
@@ -749,7 +749,7 @@
   "cat_nombre": "Perfumes",
   "cat_url": "categoria-perfumes.html",
   "url": "producto-lattafa-yara-edp-100.html",
-  "precio": "498",
+  "precio": "601",
   "rating": "4.8",
   "opiniones": "27,544",
   "destacados": [
@@ -768,7 +768,7 @@
   "cat_nombre": "Perfumes",
   "cat_url": "categoria-perfumes.html",
   "url": "producto-lattafa-yara-moi-edp-100.html",
-  "precio": "390",
+  "precio": "522",
   "rating": "4.8",
   "opiniones": "5,597",
   "destacados": [
@@ -787,7 +787,7 @@
   "cat_nombre": "Perfumes",
   "cat_url": "categoria-perfumes.html",
   "url": "producto-lattafa-yara-tous-edp-100.html",
-  "precio": "389",
+  "precio": "507",
   "rating": "4.8",
   "opiniones": "519",
   "destacados": [
@@ -806,7 +806,7 @@
   "cat_nombre": "Perfumes",
   "cat_url": "categoria-perfumes.html",
   "url": "producto-armaf-club-de-nuit-intense-man-200.html",
-  "precio": "854",
+  "precio": "1,061",
   "rating": "4.8",
   "opiniones": "4,564",
   "destacados": [
@@ -825,7 +825,7 @@
   "cat_nombre": "Perfumes",
   "cat_url": "categoria-perfumes.html",
   "url": "producto-rasasi-hawas-for-him-100.html",
-  "precio": "581",
+  "precio": "595",
   "rating": "4.8",
   "opiniones": "9,601",
   "destacados": [
@@ -844,7 +844,7 @@
   "cat_nombre": "Perfumes",
   "cat_url": "categoria-perfumes.html",
   "url": "producto-afnan-9pm-edp-100.html",
-  "precio": "619",
+  "precio": "618",
   "rating": "4.8",
   "opiniones": "27,650",
   "destacados": [
@@ -863,7 +863,7 @@
   "cat_nombre": "Perfumes",
   "cat_url": "categoria-perfumes.html",
   "url": "producto-armaf-odyssey-mandarin-sky-100.html",
-  "precio": "612",
+  "precio": "713",
   "rating": "4.9",
   "opiniones": "28,126",
   "destacados": [
@@ -882,7 +882,7 @@
   "cat_nombre": "Perfumes",
   "cat_url": "categoria-perfumes.html",
   "url": "producto-nautica-voyage-edt-200.html",
-  "precio": "395",
+  "precio": "606",
   "rating": "4.8",
   "opiniones": "165,390",
   "destacados": [
@@ -901,7 +901,7 @@
   "cat_nombre": "Perfumes",
   "cat_url": "categoria-perfumes.html",
   "url": "producto-halloween-man-hero-edt-125.html",
-  "precio": "574",
+  "precio": "615",
   "rating": "4.7",
   "opiniones": "2,362",
   "destacados": [
@@ -920,7 +920,7 @@
   "cat_nombre": "Perfumes",
   "cat_url": "categoria-perfumes.html",
   "url": "producto-halloween-man-x-edt-125.html",
-  "precio": "709",
+  "precio": "741",
   "rating": "4.8",
   "opiniones": "7,999",
   "destacados": [
@@ -939,7 +939,7 @@
   "cat_nombre": "Perfumes",
   "cat_url": "categoria-perfumes.html",
   "url": "producto-paris-hilton-edp-100.html",
-  "precio": "522",
+  "precio": "450",
   "rating": "4.6",
   "opiniones": "3,790",
   "destacados": [
@@ -958,7 +958,7 @@
   "cat_nombre": "Perfumes",
   "cat_url": "categoria-perfumes.html",
   "url": "producto-lbel-bleu-glacial-100.html",
-  "precio": "289",
+  "precio": "272",
   "rating": "4.8",
   "opiniones": "5,276",
   "destacados": [
@@ -996,7 +996,7 @@
   "cat_nombre": "Perfumes",
   "cat_url": "categoria-perfumes.html",
   "url": "producto-cyzone-sweet-black-intense-50.html",
-  "precio": "249",
+  "precio": "140",
   "rating": "4.8",
   "opiniones": "6,596",
   "destacados": [
@@ -1015,7 +1015,7 @@
   "cat_nombre": "Perfumes",
   "cat_url": "categoria-perfumes.html",
   "url": "producto-azzaro-most-wanted-intense-100.html",
-  "precio": "1,040",
+  "precio": "705",
   "rating": "4.8",
   "opiniones": "13,079",
   "destacados": [
@@ -1034,7 +1034,7 @@
   "cat_nombre": "Perfumes",
   "cat_url": "categoria-perfumes.html",
   "url": "producto-victorias-secret-coconut-passion-250.html",
-  "precio": "298",
+  "precio": "366",
   "rating": "4.7",
   "opiniones": "5,079",
   "destacados": [
@@ -1072,7 +1072,7 @@
   "cat_nombre": "Perfumes",
   "cat_url": "categoria-perfumes.html",
   "url": "producto-victorias-secret-bare-vanilla-shimmer-250.html",
-  "precio": "360",
+  "precio": "392",
   "rating": "4.8",
   "opiniones": "1,608",
   "destacados": [
@@ -1091,7 +1091,7 @@
   "cat_nombre": "Perfumes",
   "cat_url": "categoria-perfumes.html",
   "url": "producto-victorias-secret-pure-seduction-250.html",
-  "precio": "389",
+  "precio": "392",
   "rating": "4.7",
   "opiniones": "500",
   "destacados": [
@@ -1110,7 +1110,7 @@
   "cat_nombre": "Perfumes",
   "cat_url": "categoria-perfumes.html",
   "url": "producto-ariana-grande-cloud-body-mist-236.html",
-  "precio": "531",
+  "precio": "296",
   "rating": "4.6",
   "opiniones": "8,875",
   "destacados": [
@@ -1148,7 +1148,7 @@
   "cat_nombre": "Perfumes",
   "cat_url": "categoria-perfumes.html",
   "url": "producto-dior-sauvage-edt-200.html",
-  "precio": "3,577",
+  "precio": "3,349",
   "rating": "4.7",
   "opiniones": "3,095",
   "destacados": [
@@ -1167,7 +1167,7 @@
   "cat_nombre": "Perfumes",
   "cat_url": "categoria-perfumes.html",
   "url": "producto-lattafa-khamrah-qahwa-100.html",
-  "precio": "786",
+  "precio": "1,147",
   "rating": "4.8",
   "opiniones": "12,904",
   "destacados": [
@@ -1186,7 +1186,7 @@
   "cat_nombre": "Belleza y cuidado personal",
   "cat_url": "categoria-belleza-y-cuidado-de-la-salud.html",
   "url": "producto-maybelline-superstay-matte-ink.html",
-  "precio": "229",
+  "precio": "156",
   "rating": "4.8",
   "opiniones": "137,301",
   "destacados": [
@@ -1205,7 +1205,7 @@
   "cat_nombre": "Belleza y cuidado personal",
   "cat_url": "categoria-belleza-y-cuidado-de-la-salud.html",
   "url": "producto-maybelline-superstay-lumi-matte.html",
-  "precio": "174",
+  "precio": "208",
   "rating": "4.9",
   "opiniones": "42,039",
   "destacados": [
@@ -1224,7 +1224,7 @@
   "cat_nombre": "Belleza y cuidado personal",
   "cat_url": "categoria-belleza-y-cuidado-de-la-salud.html",
   "url": "producto-maybelline-teddy-tint.html",
-  "precio": "131",
+  "precio": "136",
   "rating": "4.8",
   "opiniones": "55,436",
   "destacados": [
@@ -1262,7 +1262,7 @@
   "cat_nombre": "Belleza y cuidado personal",
   "cat_url": "categoria-belleza-y-cuidado-de-la-salud.html",
   "url": "producto-yuya-mascara-10-aceites.html",
-  "precio": "159",
+  "precio": "169",
   "rating": "4.8",
   "opiniones": "27,622",
   "destacados": [
@@ -1281,7 +1281,7 @@
   "cat_nombre": "Belleza y cuidado personal",
   "cat_url": "categoria-belleza-y-cuidado-de-la-salud.html",
   "url": "producto-cerave-gel-limpieza-454.html",
-  "precio": "282",
+  "precio": "284",
   "rating": "4.9",
   "opiniones": "155,059",
   "destacados": [
@@ -1319,7 +1319,7 @@
   "cat_nombre": "Belleza y cuidado personal",
   "cat_url": "categoria-belleza-y-cuidado-de-la-salud.html",
   "url": "producto-revlon-secadora-frizz-iones-1875w.html",
-  "precio": "437",
+  "precio": "425",
   "rating": "4.8",
   "opiniones": "16,455",
   "destacados": [
@@ -1357,7 +1357,7 @@
   "cat_nombre": "Electrodomésticos y audio",
   "cat_url": "categoria-electrodomesticos-y-electronicos.html",
   "url": "producto-ninja-licuadora-profesional-plus-bn701.html",
-  "precio": "1,858",
+  "precio": "1,759",
   "rating": "4.9",
   "opiniones": "11,857",
   "destacados": [
@@ -1376,7 +1376,7 @@
   "cat_nombre": "Electrodomésticos y audio",
   "cat_url": "categoria-electrodomesticos-y-electronicos.html",
   "url": "producto-mirage-microondas-mwd020e.html",
-  "precio": "1,370",
+  "precio": "1,499",
   "rating": "4.8",
   "opiniones": "16,128",
   "destacados": [
@@ -1395,7 +1395,7 @@
   "cat_nombre": "Electrodomésticos y audio",
   "cat_url": "categoria-electrodomesticos-y-electronicos.html",
   "url": "producto-mirage-boiler-de-paso-flux-6l.html",
-  "precio": "1,286",
+  "precio": "1,310",
   "rating": "4.8",
   "opiniones": "36,813",
   "destacados": [
@@ -1452,7 +1452,7 @@
   "cat_nombre": "Electrodomésticos y audio",
   "cat_url": "categoria-electrodomesticos-y-electronicos.html",
   "url": "producto-kozfule-aspiradora-de-mano-5en1.html",
-  "precio": "249",
+  "precio": "259",
   "rating": "4.6",
   "opiniones": "2,254",
   "destacados": [
@@ -1471,7 +1471,7 @@
   "cat_nombre": "Electrodomésticos y audio",
   "cat_url": "categoria-electrodomesticos-y-electronicos.html",
   "url": "producto-hervidor-electrico-acero-1-8l.html",
-  "precio": "168",
+  "precio": "198",
   "rating": "4.7",
   "opiniones": "7,139",
   "destacados": [
@@ -1528,7 +1528,7 @@
   "cat_nombre": "Mascotas",
   "cat_url": "categoria-mascotas.html",
   "url": "producto-rascador-poste-gato-53cm.html",
-  "precio": "212",
+  "precio": "211",
   "rating": "4.8",
   "opiniones": "293",
   "destacados": [
@@ -1585,7 +1585,7 @@
   "cat_nombre": "Mascotas",
   "cat_url": "categoria-mascotas.html",
   "url": "producto-nupec-felino-indoor-3kg.html",
-  "precio": "531",
+  "precio": "510",
   "rating": "4.9",
   "opiniones": "24,149",
   "destacados": [
@@ -1604,7 +1604,7 @@
   "cat_nombre": "Mascotas",
   "cat_url": "categoria-mascotas.html",
   "url": "producto-panos-entrenadores-perro-100.html",
-  "precio": "182",
+  "precio": "180",
   "rating": "4.6",
   "opiniones": "803",
   "destacados": [
@@ -1699,7 +1699,7 @@
   "cat_nombre": "Para tu negocio",
   "cat_url": "categoria-para-tu-negocio.html",
   "url": "producto-guantes-nitrilo-uniseal-100.html",
-  "precio": "204",
+  "precio": "199",
   "rating": "4.9",
   "opiniones": "15,976",
   "destacados": [
@@ -1718,7 +1718,7 @@
   "cat_nombre": "Para tu negocio",
   "cat_url": "categoria-para-tu-negocio.html",
   "url": "producto-charolas-barco-carton-antigrasa-250.html",
-  "precio": "369",
+  "precio": "357",
   "rating": "4.9",
   "opiniones": "11",
   "destacados": [
@@ -1737,7 +1737,7 @@
   "cat_nombre": "Para tu negocio",
   "cat_url": "categoria-para-tu-negocio.html",
   "url": "producto-charola-855-carton-ecologico-51.html",
-  "precio": "127",
+  "precio": "134",
   "rating": "4.4",
   "opiniones": "18",
   "destacados": [
@@ -1794,7 +1794,7 @@
   "cat_nombre": "Salud y botiquín",
   "cat_url": "categoria-salud-y-botiquin.html",
   "url": "producto-omron-x2-basico-baumanometro.html",
-  "precio": "1,244",
+  "precio": "1,025",
   "rating": "4.6",
   "opiniones": "191",
   "destacados": [
@@ -1813,7 +1813,7 @@
   "cat_nombre": "Salud y botiquín",
   "cat_url": "categoria-salud-y-botiquin.html",
   "url": "producto-beurer-bm27-baumanometro.html",
-  "precio": "568",
+  "precio": "904",
   "rating": "4.8",
   "opiniones": "12,626",
   "destacados": [
@@ -1832,7 +1832,7 @@
   "cat_nombre": "Salud y botiquín",
   "cat_url": "categoria-salud-y-botiquin.html",
   "url": "producto-farmadar-termometro-infrarrojo-ad802.html",
-  "precio": "179",
+  "precio": "162",
   "rating": "4.7",
   "opiniones": "37",
   "destacados": [
@@ -1851,7 +1851,7 @@
   "cat_nombre": "Salud y botiquín",
   "cat_url": "categoria-salud-y-botiquin.html",
   "url": "producto-sacre-termometro-infrarrojo-ad801.html",
-  "precio": "159",
+  "precio": "",
   "rating": "4.5",
   "opiniones": "160",
   "destacados": [
@@ -1859,7 +1859,7 @@
    "+10 mil vendidos",
    "Memoria"
   ],
-  "agotado": false
+  "agotado": true
  },
  "sonolife-oximetro-dedo-a12": {
   "corto": "Oxímetro Sonolife",
@@ -1870,7 +1870,7 @@
   "cat_nombre": "Salud y botiquín",
   "cat_url": "categoria-salud-y-botiquin.html",
   "url": "producto-sonolife-oximetro-dedo-a12.html",
-  "precio": "194",
+  "precio": "189",
   "rating": "4.6",
   "opiniones": "530",
   "destacados": [
@@ -1889,7 +1889,7 @@
   "cat_nombre": "Salud y botiquín",
   "cat_url": "categoria-salud-y-botiquin.html",
   "url": "producto-xignal-md300c2-oximetro.html",
-  "precio": "431",
+  "precio": "459",
   "rating": "4.8",
   "opiniones": "1,980",
   "destacados": [
@@ -1908,7 +1908,7 @@
   "cat_nombre": "Salud y botiquín",
   "cat_url": "categoria-salud-y-botiquin.html",
   "url": "producto-jaloma-botiquin-22-piezas.html",
-  "precio": "179",
+  "precio": "252",
   "rating": "4.8",
   "opiniones": "857",
   "destacados": [
@@ -1946,7 +1946,7 @@
   "cat_nombre": "Moda y accesorios",
   "cat_url": "categoria-moda-y-elegancia.html",
   "url": "producto-hawkers-one-black-dark.html",
-  "precio": "383",
+  "precio": "399",
   "rating": "4.8",
   "opiniones": "20,789",
   "destacados": [
@@ -1984,7 +1984,7 @@
   "cat_nombre": "Moda y accesorios",
   "cat_url": "categoria-moda-y-elegancia.html",
   "url": "producto-casio-mtp-v001d-1b.html",
-  "precio": "1,099",
+  "precio": "1,087",
   "rating": "4.8",
   "opiniones": "14,868",
   "destacados": [
@@ -2003,7 +2003,7 @@
   "cat_nombre": "Moda y accesorios",
   "cat_url": "categoria-moda-y-elegancia.html",
   "url": "producto-lige-smartwatch-lavanda.html",
-  "precio": "298",
+  "precio": "341",
   "rating": "4.7",
   "opiniones": "682",
   "destacados": [
@@ -2022,7 +2022,7 @@
   "cat_nombre": "Moda y accesorios",
   "cat_url": "categoria-moda-y-elegancia.html",
   "url": "producto-bolsa-tote-negra-antirrobo.html",
-  "precio": "368",
+  "precio": "459",
   "rating": "4.8",
   "opiniones": "87",
   "destacados": [
@@ -2060,7 +2060,7 @@
   "cat_nombre": "Moda y accesorios",
   "cat_url": "categoria-moda-y-elegancia.html",
   "url": "producto-cinturon-vestir-piel-miel.html",
-  "precio": "199",
+  "precio": "174",
   "rating": "4.5",
   "opiniones": "3,511",
   "destacados": [
@@ -2098,7 +2098,7 @@
   "cat_nombre": "Hogar y Navidad",
   "cat_url": "categoria-hogar-y-navidad.html",
   "url": "producto-arbol-navidad-solnow-180cm.html",
-  "precio": "564",
+  "precio": "370",
   "rating": "4.7",
   "opiniones": "1,047",
   "destacados": [
@@ -2136,7 +2136,7 @@
   "cat_nombre": "Hogar y Navidad",
   "cat_url": "categoria-hogar-y-navidad.html",
   "url": "producto-luces-navidad-laspang-62m-500led.html",
-  "precio": "282",
+  "precio": "188",
   "rating": "4.8",
   "opiniones": "1,537",
   "destacados": [
@@ -2155,7 +2155,7 @@
   "cat_nombre": "Hogar y Navidad",
   "cat_url": "categoria-hogar-y-navidad.html",
   "url": "producto-mesa-plegable-180m-portafolio.html",
-  "precio": "666",
+  "precio": "642",
   "rating": "4.7",
   "opiniones": "19,892",
   "destacados": [
@@ -2231,7 +2231,7 @@
   "cat_nombre": "Hogar y Navidad",
   "cat_url": "categoria-hogar-y-navidad.html",
   "url": "producto-recipientes-vidrio-hermeticos-5-pz-raganet.html",
-  "precio": "248",
+  "precio": "249",
   "rating": "4.8",
   "opiniones": "6,267",
   "destacados": [
@@ -2250,7 +2250,7 @@
   "cat_nombre": "Hogar y Navidad",
   "cat_url": "categoria-hogar-y-navidad.html",
   "url": "producto-ganchos-terciopelo-50-selectshop.html",
-  "precio": "259",
+  "precio": "298",
   "rating": "4.8",
   "opiniones": "13,678",
   "destacados": [
@@ -2269,7 +2269,7 @@
   "cat_nombre": "Audio y tecnología",
   "cat_url": "categoria-audio-tecnologia.html",
   "url": "producto-xiaomi-redmi-buds-6-play.html",
-  "precio": "209",
+  "precio": "219",
   "rating": "4.8",
   "opiniones": "238,423",
   "destacados": [
@@ -2307,7 +2307,7 @@
   "cat_nombre": "Audio y tecnología",
   "cat_url": "categoria-audio-tecnologia.html",
   "url": "producto-jbl-vibe-beam-2.html",
-  "precio": "1,210",
+  "precio": "887",
   "rating": "4.8",
   "opiniones": "1,038",
   "destacados": [
@@ -2326,7 +2326,7 @@
   "cat_nombre": "Audio y tecnología",
   "cat_url": "categoria-audio-tecnologia.html",
   "url": "producto-sony-wh-ch520.html",
-  "precio": "699",
+  "precio": "999",
   "rating": "4.9",
   "opiniones": "66,673",
   "destacados": [
@@ -2345,7 +2345,7 @@
   "cat_nombre": "Audio y tecnología",
   "cat_url": "categoria-audio-tecnologia.html",
   "url": "producto-amazon-echo-dot-5.html",
-  "precio": "1,099",
+  "precio": "1,089",
   "rating": "4.8",
   "opiniones": "194,201",
   "destacados": [
@@ -2364,7 +2364,7 @@
   "cat_nombre": "Audio y tecnología",
   "cat_url": "categoria-audio-tecnologia.html",
   "url": "producto-roku-streaming-stick-3840.html",
-  "precio": "756",
+  "precio": "730",
   "rating": "4.9",
   "opiniones": "82,261",
   "destacados": [
@@ -2402,7 +2402,7 @@
   "cat_nombre": "Audio y tecnología",
   "cat_url": "categoria-audio-tecnologia.html",
   "url": "producto-regulador-koblenz-rs-1410.html",
-  "precio": "369",
+  "precio": "353",
   "rating": "4.8",
   "opiniones": "49,975",
   "destacados": [
@@ -2421,7 +2421,7 @@
   "cat_nombre": "Audio y tecnología",
   "cat_url": "categoria-audio-tecnologia.html",
   "url": "producto-soporte-tv-articulado-14-55.html",
-  "precio": "196",
+  "precio": "245",
   "rating": "4.8",
   "opiniones": "4,024",
   "destacados": [
@@ -2440,7 +2440,7 @@
   "cat_nombre": "Audio y tecnología",
   "cat_url": "categoria-audio-tecnologia.html",
   "url": "producto-mouse-inalambrico-silencioso-recargable.html",
-  "precio": "78",
+  "precio": "74",
   "rating": "4.8",
   "opiniones": "1,860",
   "destacados": [
@@ -2459,7 +2459,7 @@
   "cat_nombre": "Audio y tecnología",
   "cat_url": "categoria-audio-tecnologia.html",
   "url": "producto-power-bank-1hora-20000mah.html",
-  "precio": "300",
+  "precio": "329",
   "rating": "4.8",
   "opiniones": "29,151",
   "destacados": [
@@ -2478,7 +2478,7 @@
   "cat_nombre": "Deportes y fitness",
   "cat_url": "categoria-deportes-y-fitness.html",
   "url": "producto-birdman-creatina-450g.html",
-  "precio": "446",
+  "precio": "447",
   "rating": "4.9",
   "opiniones": "81,378",
   "destacados": [
@@ -2516,7 +2516,7 @@
   "cat_nombre": "Deportes y fitness",
   "cat_url": "categoria-deportes-y-fitness.html",
   "url": "producto-birdman-fitmingo-proteina-vegana-510g.html",
-  "precio": "539",
+  "precio": "503",
   "rating": "4.9",
   "opiniones": "9,639",
   "destacados": [
@@ -2535,7 +2535,7 @@
   "cat_nombre": "Deportes y fitness",
   "cat_url": "categoria-deportes-y-fitness.html",
   "url": "producto-new-balance-530.html",
-  "precio": "699",
+  "precio": "575",
   "rating": "4.7",
   "opiniones": "1,613",
   "destacados": [
@@ -2573,7 +2573,7 @@
   "cat_nombre": "Deportes y fitness",
   "cat_url": "categoria-deportes-y-fitness.html",
   "url": "producto-step-aerobics-raganet.html",
-  "precio": "348",
+  "precio": "379",
   "rating": "4.9",
   "opiniones": "3,583",
   "destacados": [
@@ -2611,7 +2611,7 @@
   "cat_nombre": "Deportes y fitness",
   "cat_url": "categoria-deportes-y-fitness.html",
   "url": "producto-casa-campana-4-personas-raganet.html",
-  "precio": "498",
+  "precio": "472",
   "rating": "4.7",
   "opiniones": "3,892",
   "destacados": [
@@ -2630,7 +2630,7 @@
   "cat_nombre": "Bebés y juguetes",
   "cat_url": "categoria-bebes-y-juguetes.html",
   "url": "producto-huggies-supreme-toallitas-12-pack.html",
-  "precio": "534",
+  "precio": "700",
   "rating": "4.9",
   "opiniones": "6,781",
   "destacados": [
@@ -2649,7 +2649,7 @@
   "cat_nombre": "Bebés y juguetes",
   "cat_url": "categoria-bebes-y-juguetes.html",
   "url": "producto-banera-plegable-bebe-raganet.html",
-  "precio": "479",
+  "precio": "498",
   "rating": "4.9",
   "opiniones": "5,858",
   "destacados": [
@@ -2668,7 +2668,7 @@
   "cat_nombre": "Bebés y juguetes",
   "cat_url": "categoria-bebes-y-juguetes.html",
   "url": "producto-cangurera-portabebe-raganet.html",
-  "precio": "339",
+  "precio": "348",
   "rating": "4.9",
   "opiniones": "18,507",
   "destacados": [
@@ -2687,7 +2687,7 @@
   "cat_nombre": "Bebés y juguetes",
   "cat_url": "categoria-bebes-y-juguetes.html",
   "url": "producto-biberon-evenflo-advanced-270ml.html",
-  "precio": "299",
+  "precio": "253",
   "rating": "4.9",
   "opiniones": "7,304",
   "destacados": [
@@ -2706,7 +2706,7 @@
   "cat_nombre": "Bebés y juguetes",
   "cat_url": "categoria-bebes-y-juguetes.html",
   "url": "producto-barbie-casa-resbaladilla-jnt90.html",
-  "precio": "1,861",
+  "precio": "2,800",
   "rating": "4.9",
   "opiniones": "86",
   "destacados": [
@@ -2725,7 +2725,7 @@
   "cat_nombre": "Bebés y juguetes",
   "cat_url": "categoria-bebes-y-juguetes.html",
   "url": "producto-lego-speed-champions-delorean-77256.html",
-  "precio": "498",
+  "precio": "544",
   "rating": "4.9",
   "opiniones": "2,527",
   "destacados": [
@@ -2744,7 +2744,7 @@
   "cat_nombre": "Bebés y juguetes",
   "cat_url": "categoria-bebes-y-juguetes.html",
   "url": "producto-mega-bloks-60-piezas-dch55.html",
-  "precio": "177",
+  "precio": "399",
   "rating": "4.9",
   "opiniones": "6,374",
   "destacados": [
@@ -2763,7 +2763,7 @@
   "cat_nombre": "Bebés y juguetes",
   "cat_url": "categoria-bebes-y-juguetes.html",
   "url": "producto-pizarron-blanco-magnetico-90x60.html",
-  "precio": "294",
+  "precio": "298",
   "rating": "4.8",
   "opiniones": "1,244",
   "destacados": [
@@ -2782,7 +2782,7 @@
   "cat_nombre": "Bebés y juguetes",
   "cat_url": "categoria-bebes-y-juguetes.html",
   "url": "producto-trampolin-infantil-140cm-raganet.html",
-  "precio": "649",
+  "precio": "",
   "rating": "4.8",
   "opiniones": "1,593",
   "destacados": [
@@ -2790,7 +2790,7 @@
    "Red de seguridad",
    "100 kg"
   ],
-  "agotado": false
+  "agotado": true
  },
  "montable-electrico-buggy-control-remoto": {
   "corto": "Montable buggy 12 V",
@@ -2801,7 +2801,7 @@
   "cat_nombre": "Bebés y juguetes",
   "cat_url": "categoria-bebes-y-juguetes.html",
   "url": "producto-montable-electrico-buggy-control-remoto.html",
-  "precio": "3,999",
+  "precio": "3,379",
   "rating": "4.8",
   "opiniones": "1,818",
   "destacados": [
@@ -2820,7 +2820,7 @@
   "cat_nombre": "Autos y motos",
   "cat_url": "categoria-autos-y-motos.html",
   "url": "producto-arrancador-energyark-compresor.html",
-  "precio": "896",
+  "precio": "827",
   "rating": "4.7",
   "opiniones": "3,364",
   "destacados": [
@@ -2839,7 +2839,7 @@
   "cat_nombre": "Autos y motos",
   "cat_url": "categoria-autos-y-motos.html",
   "url": "producto-compresor-aire-inalambrico-bupmova.html",
-  "precio": "364",
+  "precio": "382",
   "rating": "4.8",
   "opiniones": "4,650",
   "destacados": [
@@ -2858,7 +2858,7 @@
   "cat_nombre": "Autos y motos",
   "cat_url": "categoria-autos-y-motos.html",
   "url": "producto-cargador-bateria-12v-brpom-ml163.html",
-  "precio": "137",
+  "precio": "159",
   "rating": "4.6",
   "opiniones": "21,542",
   "destacados": [
@@ -2877,7 +2877,7 @@
   "cat_nombre": "Autos y motos",
   "cat_url": "categoria-autos-y-motos.html",
   "url": "producto-focos-led-punkzz-h4.html",
-  "precio": "189",
+  "precio": "219",
   "rating": "4.7",
   "opiniones": "7,316",
   "destacados": [
@@ -2896,7 +2896,7 @@
   "cat_nombre": "Autos y motos",
   "cat_url": "categoria-autos-y-motos.html",
   "url": "producto-fundas-asientos-auto-9-piezas.html",
-  "precio": "278",
+  "precio": "293",
   "rating": "4.7",
   "opiniones": "3,016",
   "destacados": [
@@ -2915,7 +2915,7 @@
   "cat_nombre": "Autos y motos",
   "cat_url": "categoria-autos-y-motos.html",
   "url": "producto-castrol-edge-5w30-4-73l.html",
-  "precio": "1,099",
+  "precio": "1,039",
   "rating": "4.9",
   "opiniones": "11,525",
   "destacados": [
@@ -2934,7 +2934,7 @@
   "cat_nombre": "Computadoras, laptops y tablets",
   "cat_url": "categoria-computadoras-y-laptops.html",
   "url": "producto-hp-245-g9-ryzen3-16gb-512gb.html",
-  "precio": "10,999",
+  "precio": "12,499",
   "rating": "4.8",
   "opiniones": "4,470",
   "destacados": [
@@ -2972,7 +2972,7 @@
   "cat_nombre": "Computadoras, laptops y tablets",
   "cat_url": "categoria-computadoras-y-laptops.html",
   "url": "producto-hp-14-dq6015dx-n150-4gb-128gb.html",
-  "precio": "4,176",
+  "precio": "4,969",
   "rating": "4.8",
   "opiniones": "810",
   "destacados": [
@@ -2991,7 +2991,7 @@
   "cat_nombre": "Computadoras, laptops y tablets",
   "cat_url": "categoria-computadoras-y-laptops.html",
   "url": "producto-lenovo-ideapad-slim-3-14-oled-core3-8gb-512gb.html",
-  "precio": "10,999",
+  "precio": "10,407",
   "rating": "4.8",
   "opiniones": "25",
   "destacados": [
@@ -3029,7 +3029,7 @@
   "cat_nombre": "Computadoras, laptops y tablets",
   "cat_url": "categoria-computadoras-y-laptops.html",
   "url": "producto-hp-victus-15-i5-13420h-rtx3050.html",
-  "precio": "16,999",
+  "precio": "15,889",
   "rating": "4.8",
   "opiniones": "768",
   "destacados": [
@@ -3048,7 +3048,7 @@
   "cat_nombre": "Computadoras, laptops y tablets",
   "cat_url": "categoria-computadoras-y-laptops.html",
   "url": "producto-lenovo-loq-15-ryzen7-rtx4050-16gb.html",
-  "precio": "19,996",
+  "precio": "25,949",
   "rating": "4.9",
   "opiniones": "52",
   "destacados": [
@@ -3067,7 +3067,7 @@
   "cat_nombre": "Computadoras, laptops y tablets",
   "cat_url": "categoria-computadoras-y-laptops.html",
   "url": "producto-akioek-all-in-one-19-i5-8gb-256gb.html",
-  "precio": "4,081",
+  "precio": "4,355",
   "rating": "4.7",
   "opiniones": "318",
   "destacados": [
@@ -3086,7 +3086,7 @@
   "cat_nombre": "Computadoras, laptops y tablets",
   "cat_url": "categoria-computadoras-y-laptops.html",
   "url": "producto-all-in-one-24-curva-i5-16gb-512gb.html",
-  "precio": "7,620",
+  "precio": "7,677",
   "rating": "4.7",
   "opiniones": "211",
   "destacados": [
@@ -3105,7 +3105,7 @@
   "cat_nombre": "Computadoras, laptops y tablets",
   "cat_url": "categoria-computadoras-y-laptops.html",
   "url": "producto-xtreme-pc-gaming-ryzen5-16gb-1tb-monitor.html",
-  "precio": "12,099",
+  "precio": "11,999",
   "rating": "4.7",
   "opiniones": "75",
   "destacados": [
@@ -3124,7 +3124,7 @@
   "cat_nombre": "Computadoras, laptops y tablets",
   "cat_url": "categoria-computadoras-y-laptops.html",
   "url": "producto-lenovo-ideacentre-a100-i3-n305-8gb-512gb.html",
-  "precio": "14,999",
+  "precio": "14,391",
   "rating": "4.9",
   "opiniones": "47",
   "destacados": [
@@ -3143,7 +3143,7 @@
   "cat_nombre": "Computadoras, laptops y tablets",
   "cat_url": "categoria-computadoras-y-laptops.html",
   "url": "producto-apple-mac-mini-m6-16gb-512gb.html",
-  "precio": "25,141",
+  "precio": "26,582",
   "rating": "5.0",
   "opiniones": "17",
   "destacados": [
@@ -3162,7 +3162,7 @@
   "cat_nombre": "Moda y accesorios",
   "cat_url": "categoria-moda-y-elegancia.html",
   "url": "producto-sudadera-termica-forro-polar-hombre.html",
-  "precio": "298",
+  "precio": "",
   "rating": "4.6",
   "opiniones": "619",
   "destacados": [
@@ -3170,7 +3170,7 @@
    "+5 mil vendidas",
    "Con cierre"
   ],
-  "agotado": false
+  "agotado": true
  },
  "sudadera-hoodie-hombre-canguro": {
   "corto": "Sudadera canguro",
@@ -3276,7 +3276,7 @@
   "cat_nombre": "Moda y accesorios",
   "cat_url": "categoria-moda-y-elegancia.html",
   "url": "producto-conjunto-deportivo-mujer-yoga-secado-rapido.html",
-  "precio": "286",
+  "precio": "368",
   "rating": "4.8",
   "opiniones": "1,367",
   "destacados": [
@@ -3295,7 +3295,7 @@
   "cat_nombre": "Moda y accesorios",
   "cat_url": "categoria-moda-y-elegancia.html",
   "url": "producto-calcetines-cortos-unisex-12-pares.html",
-  "precio": "66",
+  "precio": "78",
   "rating": "4.7",
   "opiniones": "13,666",
   "destacados": [
@@ -3314,7 +3314,7 @@
   "cat_nombre": "Moda y accesorios",
   "cat_url": "categoria-moda-y-elegancia.html",
   "url": "producto-tenis-sneakers-dama-confort-memory-foam.html",
-  "precio": "199",
+  "precio": "181",
   "rating": "4.8",
   "opiniones": "4,352",
   "destacados": [
@@ -3333,7 +3333,7 @@
   "cat_nombre": "Moda y accesorios",
   "cat_url": "categoria-moda-y-elegancia.html",
   "url": "producto-botines-mujer-plataforma-afelpados-getac.html",
-  "precio": "298",
+  "precio": "",
   "rating": "4.8",
   "opiniones": "742",
   "destacados": [
@@ -3341,7 +3341,7 @@
    "Plataforma",
    "+5 mil vendidos"
   ],
-  "agotado": false
+  "agotado": true
  },
  "sandalia-pantufla-eva-plataforma": {
   "corto": "Pantufla EVA",
@@ -3390,7 +3390,7 @@
   "cat_nombre": "Moda y accesorios",
   "cat_url": "categoria-moda-y-elegancia.html",
   "url": "producto-mochila-viaje-mujer-taygeer-avion.html",
-  "precio": "397",
+  "precio": "399",
   "rating": "4.9",
   "opiniones": "15,570",
   "destacados": [
@@ -3402,20 +3402,20 @@
  },
  "adidas-mochila-classic-is7041": {
   "corto": "Mochila adidas",
-  "nombre": "Mochila adidas Classic Bars, negra con logo blanco",
+  "nombre": "Mochila adidas Classic Foundation HT4768, negra",
   "sub": "bolsas-y-mochilas",
   "sub_nombre": "Mochilas, bolsas y carteras",
   "cat": "moda",
   "cat_nombre": "Moda y accesorios",
   "cat_url": "categoria-moda-y-elegancia.html",
   "url": "producto-adidas-mochila-classic-is7041.html",
-  "precio": "599",
-  "rating": "4.9",
-  "opiniones": "6,573",
+  "precio": "360",
+  "rating": "4.8",
+  "opiniones": "2,635",
   "destacados": [
    "adidas",
-   "4.9 estrellas",
-   "+1000 vendidos"
+   "+10 mil vendidos",
+   "2 bolsillos"
   ],
   "agotado": false
  },
@@ -3428,7 +3428,7 @@
   "cat_nombre": "Moda y accesorios",
   "cat_url": "categoria-moda-y-elegancia.html",
   "url": "producto-lonchera-termica-10l.html",
-  "precio": "139",
+  "precio": "134",
   "rating": "4.7",
   "opiniones": "9,595",
   "destacados": [
@@ -3440,16 +3440,16 @@
  },
  "perry-ellis-cartera-piel-harry": {
   "corto": "Cartera Perry Ellis",
-  "nombre": "Cartera Perry Ellis de piel para hombre, multitarjetas",
+  "nombre": "Cartera Perry Ellis Harry de piel para hombre, multitarjetas, marrón",
   "sub": "bolsas-y-mochilas",
   "sub_nombre": "Mochilas, bolsas y carteras",
   "cat": "moda",
   "cat_nombre": "Moda y accesorios",
   "cat_url": "categoria-moda-y-elegancia.html",
   "url": "producto-perry-ellis-cartera-piel-harry.html",
-  "precio": "499",
+  "precio": "428",
   "rating": "4.9",
-  "opiniones": "1,184",
+  "opiniones": "1,302",
   "destacados": [
    "Perry Ellis",
    "4.9 estrellas",
@@ -3466,7 +3466,7 @@
   "cat_nombre": "Electrodomésticos y audio",
   "cat_url": "categoria-electrodomesticos-y-electronicos.html",
   "url": "producto-sokany-sk-4000-extractor-800w.html",
-  "precio": "637",
+  "precio": "617",
   "rating": "4.6",
   "opiniones": "3,464",
   "destacados": [
@@ -3504,7 +3504,7 @@
   "cat_nombre": "Electrodomésticos y audio",
   "cat_url": "categoria-electrodomesticos-y-electronicos.html",
   "url": "producto-xinest-je2106-extractor-1200w.html",
-  "precio": "1,058",
+  "precio": "1,171",
   "rating": "4.6",
   "opiniones": "1,293",
   "destacados": [
@@ -3523,7 +3523,7 @@
   "cat_nombre": "Electrodomésticos y audio",
   "cat_url": "categoria-electrodomesticos-y-electronicos.html",
   "url": "producto-trench-extractor-800w-1-6l.html",
-  "precio": "876",
+  "precio": "1,599",
   "rating": "4.5",
   "opiniones": "360",
   "destacados": [
@@ -3561,7 +3561,7 @@
   "cat_nombre": "Electrodomésticos y audio",
   "cat_url": "categoria-electrodomesticos-y-electronicos.html",
   "url": "producto-shtark-shtej500-extractor-1000w.html",
-  "precio": "551",
+  "precio": "569",
   "rating": "4.6",
   "opiniones": "994",
   "destacados": [
@@ -3599,7 +3599,7 @@
   "cat_nombre": "Electrodomésticos y audio",
   "cat_url": "categoria-electrodomesticos-y-electronicos.html",
   "url": "producto-t-fal-turbo-press-zp520dmx.html",
-  "precio": "887",
+  "precio": "819",
   "rating": "4.7",
   "opiniones": "294",
   "destacados": [
@@ -3618,7 +3618,7 @@
   "cat_nombre": "Computadoras, laptops y tablets",
   "cat_url": "categoria-computadoras-y-laptops.html",
   "url": "producto-apple-ipad-11-a16-128gb-plata.html",
-  "precio": "10,399",
+  "precio": "9,039",
   "rating": "4.9",
   "opiniones": "6,822",
   "destacados": [
@@ -3637,7 +3637,7 @@
   "cat_nombre": "Computadoras, laptops y tablets",
   "cat_url": "categoria-computadoras-y-laptops.html",
   "url": "producto-samsung-galaxy-tab-s10-lite-128gb.html",
-  "precio": "6,799",
+  "precio": "6,299",
   "rating": "4.9",
   "opiniones": "17,062",
   "destacados": [
@@ -3656,7 +3656,7 @@
   "cat_nombre": "Computadoras, laptops y tablets",
   "cat_url": "categoria-computadoras-y-laptops.html",
   "url": "producto-samsung-galaxy-tab-s10-fe-128gb.html",
-  "precio": "6,599",
+  "precio": "10,257",
   "rating": "4.9",
   "opiniones": "319",
   "destacados": [
@@ -3675,7 +3675,7 @@
   "cat_nombre": "Computadoras, laptops y tablets",
   "cat_url": "categoria-computadoras-y-laptops.html",
   "url": "producto-xiaomi-redmi-pad-2-8gb-256gb.html",
-  "precio": "5,099",
+  "precio": "4,299",
   "rating": "4.9",
   "opiniones": "27,104",
   "destacados": [
@@ -3694,7 +3694,7 @@
   "cat_nombre": "Computadoras, laptops y tablets",
   "cat_url": "categoria-computadoras-y-laptops.html",
   "url": "producto-xiaomi-redmi-pad-2-4gb-128gb.html",
-  "precio": "4,084",
+  "precio": "",
   "rating": "4.9",
   "opiniones": "4,750",
   "destacados": [
@@ -3702,7 +3702,7 @@
    "Pantalla 2.5K",
    "microSD"
   ],
-  "agotado": false
+  "agotado": true
  },
  "samsung-galaxy-tab-a11-plus-256gb": {
   "corto": "Galaxy Tab A11+",
@@ -3713,7 +3713,7 @@
   "cat_nombre": "Computadoras, laptops y tablets",
   "cat_url": "categoria-computadoras-y-laptops.html",
   "url": "producto-samsung-galaxy-tab-a11-plus-256gb.html",
-  "precio": "7,256",
+  "precio": "7,097",
   "rating": "4.9",
   "opiniones": "1,686",
   "destacados": [
@@ -3732,7 +3732,7 @@
   "cat_nombre": "Celulares, pantallas y videojuegos",
   "cat_url": "categoria-celulares-y-videojuegos.html",
   "url": "producto-aiwa-roku-55-qled-4k-aw55rkq.html",
-  "precio": "6,299",
+  "precio": "6,399",
   "rating": "4.9",
   "opiniones": "727",
   "destacados": [
@@ -3751,7 +3751,7 @@
   "cat_nombre": "Celulares, pantallas y videojuegos",
   "cat_url": "categoria-celulares-y-videojuegos.html",
   "url": "producto-hisense-55qd5sr-hi-qled-roku.html",
-  "precio": "5,999",
+  "precio": "6,799",
   "rating": "4.9",
   "opiniones": "89",
   "destacados": [
@@ -3770,7 +3770,7 @@
   "cat_nombre": "Celulares, pantallas y videojuegos",
   "cat_url": "categoria-celulares-y-videojuegos.html",
   "url": "producto-samsung-55-mini-led-m70haf-2026.html",
-  "precio": "7,394",
+  "precio": "6,999",
   "rating": "4.8",
   "opiniones": "209",
   "destacados": [
@@ -3789,7 +3789,7 @@
   "cat_nombre": "Celulares, pantallas y videojuegos",
   "cat_url": "categoria-celulares-y-videojuegos.html",
   "url": "producto-tcl-55qm6k-qd-mini-led.html",
-  "precio": "7,900",
+  "precio": "7,799",
   "rating": "4.8",
   "opiniones": "773",
   "destacados": [
@@ -3827,7 +3827,7 @@
   "cat_nombre": "Celulares, pantallas y videojuegos",
   "cat_url": "categoria-celulares-y-videojuegos.html",
   "url": "producto-lg-32-smart-tv-hd-32lb660bpsb.html",
-  "precio": "3,579",
+  "precio": "3,749",
   "rating": "4.9",
   "opiniones": "174",
   "destacados": [
@@ -3865,7 +3865,7 @@
   "cat_nombre": "Celulares, pantallas y videojuegos",
   "cat_url": "categoria-celulares-y-videojuegos.html",
   "url": "producto-samsung-galaxy-a37-5g-256gb.html",
-  "precio": "6,284",
+  "precio": "6,990",
   "rating": "4.9",
   "opiniones": "9,142",
   "destacados": [
@@ -3877,16 +3877,16 @@
  },
  "motorola-edge-60-pro-512gb": {
   "corto": "Motorola Edge 60 Pro",
-  "nombre": "Motorola Edge 60 Pro 12 GB / 512 GB",
+  "nombre": "Motorola Edge 60 Pro 12 GB / 512 GB, azul",
   "sub": "celulares",
   "sub_nombre": "Celulares",
   "cat": "tecno",
   "cat_nombre": "Celulares, pantallas y videojuegos",
   "cat_url": "categoria-celulares-y-videojuegos.html",
   "url": "producto-motorola-edge-60-pro-512gb.html",
-  "precio": "9,999",
+  "precio": "9,209",
   "rating": "4.8",
-  "opiniones": "1,320",
+  "opiniones": "2,710",
   "destacados": [
    "512 GB",
    "12 GB RAM",
@@ -3896,20 +3896,20 @@
  },
  "oppo-reno14-f-5g-256gb": {
   "corto": "Oppo Reno14 F",
-  "nombre": "Oppo Reno14 F 5G 256 GB, 12 GB RAM + audífonos Enco Buds3",
+  "nombre": "Oppo Reno14 F 5G 256 GB, 12 GB RAM, verde",
   "sub": "celulares",
   "sub_nombre": "Celulares",
   "cat": "tecno",
   "cat_nombre": "Celulares, pantallas y videojuegos",
   "cat_url": "categoria-celulares-y-videojuegos.html",
   "url": "producto-oppo-reno14-f-5g-256gb.html",
-  "precio": "7,669",
-  "rating": "4.9",
-  "opiniones": "1,793",
+  "precio": "8,953",
+  "rating": "4.8",
+  "opiniones": "1,439",
   "destacados": [
-   "Audífonos de regalo",
    "12 GB RAM",
-   "5G"
+   "5G",
+   "+1000 vendidos"
   ],
   "agotado": false
  },
@@ -3922,7 +3922,7 @@
   "cat_nombre": "Celulares, pantallas y videojuegos",
   "cat_url": "categoria-celulares-y-videojuegos.html",
   "url": "producto-nintendo-switch-oled-mario-wonder.html",
-  "precio": "6,199",
+  "precio": "6,599",
   "rating": "4.9",
   "opiniones": "1,357",
   "destacados": [
@@ -3941,7 +3941,7 @@
   "cat_nombre": "Celulares, pantallas y videojuegos",
   "cat_url": "categoria-celulares-y-videojuegos.html",
   "url": "producto-gamesir-g7-pro-xbox-pc.html",
-  "precio": "1,699",
+  "precio": "1,583",
   "rating": "4.8",
   "opiniones": "8,569",
   "destacados": [
@@ -3960,7 +3960,7 @@
   "cat_nombre": "Audio y tecnología",
   "cat_url": "categoria-audio-tecnologia.html",
   "url": "producto-sony-wf-c510-negro.html",
-  "precio": "1,079",
+  "precio": "1,067",
   "rating": "4.8",
   "opiniones": "19,628",
   "destacados": [
@@ -3979,7 +3979,7 @@
   "cat_nombre": "Audio y tecnología",
   "cat_url": "categoria-audio-tecnologia.html",
   "url": "producto-huawei-watch-fit-3-negro.html",
-  "precio": "1,949",
+  "precio": "1,899",
   "rating": "4.9",
   "opiniones": "22,841",
   "destacados": [
@@ -3991,16 +3991,16 @@
  },
  "xiaomi-redmi-watch-5-active": {
   "corto": "Redmi Watch 5 Active",
-  "nombre": "Reloj Xiaomi Redmi Watch 5 Active, plateado con correa milanesa",
+  "nombre": "Reloj Xiaomi Redmi Watch 5 Active, correa de silicona",
   "sub": "relojes-inteligentes",
   "sub_nombre": "Relojes inteligentes",
   "cat": "compu",
   "cat_nombre": "Audio y tecnología",
   "cat_url": "categoria-audio-tecnologia.html",
   "url": "producto-xiaomi-redmi-watch-5-active.html",
-  "precio": "799",
+  "precio": "999",
   "rating": "4.8",
-  "opiniones": "2,873",
+  "opiniones": "1,101",
   "destacados": [
    "El más barato",
    "Pantalla de 2\"",
@@ -4017,7 +4017,7 @@
   "cat_nombre": "Audio y tecnología",
   "cat_url": "categoria-audio-tecnologia.html",
   "url": "producto-amazfit-bip-6-46mm.html",
-  "precio": "1,603",
+  "precio": "1,799",
   "rating": "4.8",
   "opiniones": "372",
   "destacados": [
@@ -4036,7 +4036,7 @@
   "cat_nombre": "Audio y tecnología",
   "cat_url": "categoria-audio-tecnologia.html",
   "url": "producto-samsung-galaxy-watch9-44mm-plata.html",
-  "precio": "6,131",
+  "precio": "6,175",
   "rating": "4.9",
   "opiniones": "336",
   "destacados": [
@@ -4055,7 +4055,7 @@
   "cat_nombre": "Audio y tecnología",
   "cat_url": "categoria-audio-tecnologia.html",
   "url": "producto-apple-watch-series-10-46mm-gps.html",
-  "precio": "6,899",
+  "precio": "7,199",
   "rating": "4.9",
   "opiniones": "1,775",
   "destacados": [
@@ -4074,7 +4074,7 @@
   "cat_nombre": "Perfumes",
   "cat_url": "categoria-perfumes.html",
   "url": "producto-rasasi-hawas-ice-edp-100.html",
-  "precio": "658",
+  "precio": "664",
   "rating": "4.8",
   "opiniones": "19,148",
   "destacados": [
@@ -4093,7 +4093,7 @@
   "cat_nombre": "Perfumes",
   "cat_url": "categoria-perfumes.html",
   "url": "producto-rasasi-hawas-kobra-edp-100.html",
-  "precio": "618",
+  "precio": "593",
   "rating": "4.8",
   "opiniones": "7,031",
   "destacados": [
@@ -4112,7 +4112,7 @@
   "cat_nombre": "Perfumes",
   "cat_url": "categoria-perfumes.html",
   "url": "producto-armaf-odyssey-candee-edp-100.html",
-  "precio": "554",
+  "precio": "418",
   "rating": "4.8",
   "opiniones": "7,921",
   "destacados": [
@@ -4150,7 +4150,7 @@
   "cat_nombre": "Bebés y juguetes",
   "cat_url": "categoria-bebes-y-juguetes.html",
   "url": "producto-lego-harry-potter-ford-anglia-76424.html",
-  "precio": "254",
+  "precio": "680",
   "rating": "4.9",
   "opiniones": "9,158",
   "destacados": [
@@ -4169,7 +4169,7 @@
   "cat_nombre": "Bebés y juguetes",
   "cat_url": "categoria-bebes-y-juguetes.html",
   "url": "producto-lego-speed-champions-rayo-mcqueen-77255.html",
-  "precio": "512",
+  "precio": "490",
   "rating": "4.9",
   "opiniones": "2,756",
   "destacados": [
@@ -4188,7 +4188,7 @@
   "cat_nombre": "Bebés y juguetes",
   "cat_url": "categoria-bebes-y-juguetes.html",
   "url": "producto-play-doh-licuadora-batidos.html",
-  "precio": "153",
+  "precio": "299",
   "rating": "4.9",
   "opiniones": "3,842",
   "destacados": [
@@ -4207,7 +4207,7 @@
   "cat_nombre": "Bebés y juguetes",
   "cat_url": "categoria-bebes-y-juguetes.html",
   "url": "producto-lego-minecraft-steve-taiga-21583.html",
-  "precio": "220",
+  "precio": "489",
   "rating": "4.9",
   "opiniones": "1,462",
   "destacados": [
@@ -4226,7 +4226,7 @@
   "cat_nombre": "Bebés y juguetes",
   "cat_url": "categoria-bebes-y-juguetes.html",
   "url": "producto-gimnasio-bebe-tortuga-raganet-bb008.html",
-  "precio": "479",
+  "precio": "498",
   "rating": "4.7",
   "opiniones": "1,768",
   "destacados": [
@@ -4245,7 +4245,7 @@
   "cat_nombre": "Bebés y juguetes",
   "cat_url": "categoria-bebes-y-juguetes.html",
   "url": "producto-silla-periquera-amulay-milo-3en1.html",
-  "precio": "799",
+  "precio": "819",
   "rating": "4.8",
   "opiniones": "5,261",
   "destacados": [
@@ -4283,7 +4283,7 @@
   "cat_nombre": "Mascotas",
   "cat_url": "categoria-mascotas.html",
   "url": "producto-whiskas-humedo-multisabor-24.html",
-  "precio": "234",
+  "precio": "359",
   "rating": "4.9",
   "opiniones": "3,676",
   "destacados": [
@@ -4321,7 +4321,7 @@
   "cat_nombre": "Moda y accesorios",
   "cat_url": "categoria-moda-y-elegancia.html",
   "url": "producto-pijama-familiar-navidena-reno.html",
-  "precio": "148",
+  "precio": "",
   "rating": "4.7",
   "opiniones": "3,142",
   "destacados": [
@@ -4329,7 +4329,7 @@
    "Para la foto familiar",
    "Reno navideño"
   ],
-  "agotado": false
+  "agotado": true
  },
  "sudadera-cobija-hoodie-afelpada-4pz": {
   "corto": "Sudadera cobija",
@@ -4340,7 +4340,7 @@
   "cat_nombre": "Moda y accesorios",
   "cat_url": "categoria-moda-y-elegancia.html",
   "url": "producto-sudadera-cobija-hoodie-afelpada-4pz.html",
-  "precio": "298",
+  "precio": "418",
   "rating": "4.6",
   "opiniones": "2,023",
   "destacados": [
@@ -4359,7 +4359,7 @@
   "cat_nombre": "Bebés y juguetes",
   "cat_url": "categoria-bebes-y-juguetes.html",
   "url": "producto-reimay-peluches-my-hero-academia-3pz.html",
-  "precio": "275",
+  "precio": "293",
   "rating": "5.0",
   "opiniones": "5",
   "destacados": [
@@ -4404,6 +4404,158 @@
    "Protector térmico",
    "300 ml",
    "Tienda oficial"
+  ],
+  "agotado": false
+ },
+ "hasbro-adivina-quien-f6105": {
+  "corto": "Juego de mesa ¿Adivina quién? Hasbro Gaming F6105, en español",
+  "nombre": "Juego de mesa ¿Adivina quién? Hasbro Gaming F6105, en español",
+  "sub": "juguetes",
+  "sub_nombre": "Juguetes",
+  "cat": "bebes",
+  "cat_nombre": "Bebés y juguetes",
+  "cat_url": "categoria-bebes-y-juguetes.html",
+  "url": "producto-hasbro-adivina-quien-f6105.html",
+  "precio": "296",
+  "rating": "4.9",
+  "opiniones": "2,454",
+  "destacados": [
+   "Tienda oficial Hasbro",
+   "+10 mil vendidos",
+   "Desde 6 años"
+  ],
+  "agotado": false
+ },
+ "lego-speed-champions-toyota-supra-77260": {
+  "corto": "LEGO Speed Champions Toyota Supra MK4 de Rápido y Furioso 77260 (292 piezas)",
+  "nombre": "LEGO Speed Champions Toyota Supra MK4 de Rápido y Furioso 77260 (292 piezas)",
+  "sub": "juguetes",
+  "sub_nombre": "Juguetes",
+  "cat": "bebes",
+  "cat_nombre": "Bebés y juguetes",
+  "cat_url": "categoria-bebes-y-juguetes.html",
+  "url": "producto-lego-speed-champions-toyota-supra-77260.html",
+  "precio": "553",
+  "rating": "4.9",
+  "opiniones": "1,164",
+  "destacados": [
+   "Rápido y Furioso",
+   "292 piezas",
+   "+5 mil vendidos"
+  ],
+  "agotado": false
+ },
+ "super-smash-bros-ultimate-switch": {
+  "corto": "Super Smash Bros. Ultimate para Nintendo Switch y Switch 2, juego físico",
+  "nombre": "Super Smash Bros. Ultimate para Nintendo Switch y Switch 2, juego físico",
+  "sub": "videojuegos",
+  "sub_nombre": "Videojuegos y consolas",
+  "cat": "tecno",
+  "cat_nombre": "Celulares, pantallas y videojuegos",
+  "cat_url": "categoria-celulares-y-videojuegos.html",
+  "url": "producto-super-smash-bros-ultimate-switch.html",
+  "precio": "879",
+  "rating": "4.9",
+  "opiniones": "22,374",
+  "destacados": [
+   "+100 mil vendidos",
+   "Hasta 8 jugadores",
+   "Tienda oficial"
+  ],
+  "agotado": false
+ },
+ "raganet-andadera-bebe-2en1-musical-bb029": {
+  "corto": "Andadera para bebé 2 en 1 Raganet BB029, musical con juguetes, azul",
+  "nombre": "Andadera para bebé 2 en 1 Raganet BB029, musical con juguetes, azul",
+  "sub": "bebes",
+  "sub_nombre": "Bebés",
+  "cat": "bebes",
+  "cat_nombre": "Bebés y juguetes",
+  "cat_url": "categoria-bebes-y-juguetes.html",
+  "url": "producto-raganet-andadera-bebe-2en1-musical-bb029.html",
+  "precio": "659",
+  "rating": "4.9",
+  "opiniones": "1,240",
+  "destacados": [
+   "2 en 1",
+   "Con sonido",
+   "+1000 vendidos"
+  ],
+  "agotado": false
+ },
+ "kwala-rocker-silla-vibradora-bebe": {
+  "corto": "Silla vibradora mecedora para bebé Kwala Rocker, musical con juguetes, rosa",
+  "nombre": "Silla vibradora mecedora para bebé Kwala Rocker, musical con juguetes, rosa",
+  "sub": "bebes",
+  "sub_nombre": "Bebés",
+  "cat": "bebes",
+  "cat_nombre": "Bebés y juguetes",
+  "cat_url": "categoria-bebes-y-juguetes.html",
+  "url": "producto-kwala-rocker-silla-vibradora-bebe.html",
+  "precio": "595",
+  "rating": "4.7",
+  "opiniones": "9,442",
+  "destacados": [
+   "+10 mil vendidos",
+   "Vibración",
+   "Arnés de 3 puntos"
+  ],
+  "agotado": false
+ },
+ "fancy-pets-arena-gato-12-5kg": {
+  "corto": "Arena para gato Fancy Pets 12.5 kg, bentonita aglutinante",
+  "nombre": "Arena para gato Fancy Pets 12.5 kg, bentonita aglutinante",
+  "sub": "mascotas-tendencia",
+  "sub_nombre": "Lo que está de moda para mascotas",
+  "cat": "mascotas",
+  "cat_nombre": "Mascotas",
+  "cat_url": "categoria-mascotas.html",
+  "url": "producto-fancy-pets-arena-gato-12-5kg.html",
+  "precio": "287",
+  "rating": "4.5",
+  "opiniones": "10,243",
+  "destacados": [
+   "+100 mil vendidos",
+   "12.5 kg",
+   "Aglutinante"
+  ],
+  "agotado": false
+ },
+ "ganador-premium-superfoods-perro-20kg": {
+  "corto": "Alimento Ganador Premium Superfoods para perro adulto mediano y grande, 20 kg",
+  "nombre": "Alimento Ganador Premium Superfoods para perro adulto mediano y grande, 20 kg",
+  "sub": "mascotas-tendencia",
+  "sub_nombre": "Lo que está de moda para mascotas",
+  "cat": "mascotas",
+  "cat_nombre": "Mascotas",
+  "cat_url": "categoria-mascotas.html",
+  "url": "producto-ganador-premium-superfoods-perro-20kg.html",
+  "precio": "957",
+  "rating": "4.9",
+  "opiniones": "5,855",
+  "destacados": [
+   "+50 mil vendidos",
+   "20 kg",
+   "Con chía y avena"
+  ],
+  "agotado": false
+ },
+ "honeywhale-scooter-electrico-e9-pro": {
+  "corto": "Scooter eléctrico HONEYWHALE E9 Pro, 32 km/h, autonomía de 25 km, negro",
+  "nombre": "Scooter eléctrico HONEYWHALE E9 Pro, 32 km/h, autonomía de 25 km, negro",
+  "sub": "ejercicio-y-aire-libre",
+  "sub_nombre": "Ejercicio y aire libre",
+  "cat": "deportes",
+  "cat_nombre": "Deportes y fitness",
+  "cat_url": "categoria-deportes-y-fitness.html",
+  "url": "producto-honeywhale-scooter-electrico-e9-pro.html",
+  "precio": "4,799",
+  "rating": "4.8",
+  "opiniones": "7,319",
+  "destacados": [
+   "+10 mil vendidos",
+   "32 km/h",
+   "Plegable"
   ],
   "agotado": false
  }

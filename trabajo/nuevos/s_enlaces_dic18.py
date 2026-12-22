@@ -59,3 +59,36 @@ CAMBIOS = {
     destacados=["Corcho", "Pana", "+1000 vendidos"],
     ventajas=["Soporte de arco y plantilla acolchada", "Correa ajustable", "Disponible en 6 colores"]),
 }
+
+# 22 de diciembre de 2026: revisión semanal. Estos enlaces volvieron a llevar al perfil vacío; se generaron
+# desde la página de catálogo (/p/) del mismo producto. Si la variante cambió, se ajustan nombre y textos.
+CAMBIOS_DIC22 = {
+ "honor-x5c-plus-256gb": _e("1Tyaxar", "992741-MLA106965134980_022026", "3,049", "4.8", "3,048",
+    nombre="Honor X5C Plus 256 GB, 4 GB RAM",
+    specs={"Pantalla": "6.74\" HD+, 90 Hz", "Almacenamiento": "256 GB (ampliable con microSDXC)", "RAM": "4 GB",
+           "Cámara principal": "50 MP", "Batería": "No especificada en la publicación", "Red": "4G LTE, Dual SIM"},
+    destacados=["256 GB", "4 GB RAM", "+1000 vendidos"],
+    lead="Uno de los celulares más baratos con 256 GB de almacenamiento.",
+    ventajas=["256 GB por alrededor de $3,000", "Cámara de 50 MP", "Más de 1000 vendidos y 4.8 estrellas"],
+    contras=["La versión disponible ahora trae 4 GB de RAM (antes había de 6 GB)", "Es 4G, no 5G"]),
+ "adidas-mochila-classic-is7041": _e("2P6yrrK", "677675-MLA99993430529_112025", "360", "4.8", "2,635",
+    nombre="Mochila adidas Classic Foundation HT4768, negra",
+    destacados=["adidas", "+10 mil vendidos", "2 bolsillos"],
+    lead="Mochila urbana adidas Classic Foundation, negra y sencilla, de las más vendidas de la marca.",
+    ventajas=["Más de 10 mil vendidos y 4.8 estrellas", "Marca original adidas", "Diseño liso que combina con todo"],
+    contras=["Solo 2 bolsillos", "No tiene correa de pecho ni de cintura"]),
+ "perry-ellis-cartera-piel-harry": _e("2GHpavf", "662159-MLA100515158634_122025", "428", "4.9", "1,302",
+    nombre="Cartera Perry Ellis Harry de piel para hombre, multitarjetas, marrón"),
+ "motorola-edge-60-pro-512gb": _e("1RDAF38", "749968-MLA99929530691_112025", "9,209", "4.8", "2,710",
+    nombre="Motorola Edge 60 Pro 12 GB / 512 GB, azul"),
+ "oppo-reno14-f-5g-256gb": _e("1bMXUAw", "750329-MLA117434441763_092026", "8,953", "4.8", "1,439",
+    nombre="Oppo Reno14 F 5G 256 GB, 12 GB RAM, verde",
+    destacados=["12 GB RAM", "5G", "+1000 vendidos"],
+    lead="Celular delgado con 5G, 12 GB de RAM y 256 GB de almacenamiento.",
+    ventajas=["12 GB de RAM y 256 GB", "5G", "Más de 1000 vendidos y 4.8 estrellas"],
+    contras=["La publicación actual ya no incluye los audífonos de regalo", "Compáralo con el Galaxy A57 antes de decidir"]),
+ "xiaomi-redmi-watch-5-active": _e("1No1WgU", "898252-MLA98900843304_112025", "999", "4.8", "1,101",
+    nombre="Reloj Xiaomi Redmi Watch 5 Active, correa de silicona"),
+ "nintendo-switch-oled-mario-wonder": dict(precio="6,599"),
+}
+for _k, _v in CAMBIOS_DIC22.items(): CAMBIOS.setdefault(_k, {}).update(_v)

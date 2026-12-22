@@ -1,123 +1,179 @@
-Revisión del 7 de diciembre de 2026: 182 de 182 productos revisados.
+Revisión del 22 de diciembre de 2026: 240 de 240 productos revisados.
 
-Cambios aplicados (107):
+Cambios aplicados (147):
 AGOTADO/PAUSADO  Ninja AF101
-PRECIO  Oster DiamondForce 4 L: $1,436 → $999
-PRECIO  L'Oréal Revitalift Ácido Hialurónico: $142 → $198
-PRECIO  Garnier Express Aclara: $112 → $140
-PRECIO  Casio A158WA-1: $419 → $550
-AGOTADO/PAUSADO  Seiko 5 Sports SRPK89
-PRECIO  Carolina Herrera Good Girl: $1,663 → $1,890
-PRECIO  Momovida 2.2 L: $697 → $709
-PRECIO  Dakuly Wi-Fi 4 L: sin precio → $696
-PRECIO  Xiaomi POCO M7: $4,099 → $3,910
-PRECIO  Redmi Note 15: $4,259 → $4,249
-PRECIO  Honor X5C Plus: $3,109 → $3,139
-PRECIO  POCO X8 Pro: $8,659 → $8,627
-PRECIO  Nintendo Switch 2: $10,650 → $11,199
-AGOTADO/PAUSADO  PS5 Slim Digital
-PRECIO  Xbox Series S: $9,999 → $10,399
-PRECIO  Grand Theft Auto VI (GTA VI) para PS5: $1,706 → $1,571
-PRECIO  EA Sports FC 27 para Xbox Series X|S y Xbox One: $1,390 → $1,399
-PRECIO  Mario Kart 8 Deluxe: $804 → $919
-PRECIO  Donkey Kong Bananza: $1,393 → $1,299
-PRECIO  Lattafa Khamrah: $532 → $687
-PRECIO  Lattafa Yara: $482 → $498
-PRECIO  Lattafa Yara Moi: $393 → $390
-PRECIO  Rasasi Hawas: $580 → $581
-PRECIO  Afnan 9 PM: $508 → $619
-PRECIO  Odyssey Mandarin Sky: $599 → $612
-PRECIO  Halloween Man Hero: $573 → $574
-PRECIO  Halloween Man X: $657 → $709
-PRECIO  Paris Hilton Eau de Parfum 100 ml para mujer: $449 → $522
-PRECIO  L'Bel Fleur Fresco: $208 → $299
-PRECIO  Cyzone Sweet Black Intense: sin precio → $249
-PRECIO  Azzaro The Most Wanted Intense: $928 → $1,040
-AGOTADO/PAUSADO  Sol de Janeiro Cheirosa '68
+PRECIO  Ninja Foodi DZ201: $3,749 → $4,999
+PRECIO  Sony WH-1000XM5: $4,699 → $4,999
+PRECIO  L'Oréal Revitalift Ácido Hialurónico: $198 → $171
+PRECIO  Garnier Express Aclara: $140 → $123
+PRECIO  Eucerin Oil Control Dry Touch: $299 → $252
+PRECIO  Casio A158WA-1: $550 → $640
+PRECIO  Casio AE-1200WHD: $799 → $849
+PRECIO  Ariana Grande Cloud: $998 → $1,264
+PRECIO  Carolina Herrera Good Girl: $1,890 → $1,781
+PRECIO  Armani Acqua di Giò: $1,736 → $2,093
+PRECIO  Oneisall PFD-002 PRO: $1,092 → $1,343
+PRECIO  Dakuly Wi-Fi 4 L: $696 → $701
+PRECIO  Xiaomi POCO M7: $3,910 → $4,399
+PRECIO  Redmi Note 15: $4,249 → $4,530
+PRECIO  POCO X8 Pro: $8,627 → $8,899
+PRECIO  Galaxy S26 Ultra: $25,999 → $22,999
+PRECIO  PS5 Slim 1 TB: $19,564 → $15,563
+PRECIO  Xbox Series S: $10,399 → $11,572
+PRECIO  Control DualSense para PS5 (reacondicionado por Sony): $1,289 → $1,189
+PRECIO  Grand Theft Auto VI (GTA VI) para PS5: $1,571 → $1,724
+PRECIO  EA Sports FC 27 para Xbox Series X|S y Xbox One: $1,399 → $1,111
+PRECIO  Mario Kart 8 Deluxe: $919 → $899
+PRECIO  Donkey Kong Bananza: $1,299 → $1,159
+PRECIO  Lattafa Khamrah: $687 → $593
+PRECIO  Lattafa Yara: $498 → $601
+PRECIO  Lattafa Yara Moi: $390 → $522
+PRECIO  Lattafa Yara Tous Eau de Parfum 100 ml para mujer: $389 → $507
+PRECIO  Club de Nuit Intense Man: $854 → $1,061
+PRECIO  Rasasi Hawas: $581 → $595
+PRECIO  Afnan 9 PM: $619 → $618
+PRECIO  Odyssey Mandarin Sky: $612 → $713
+PRECIO  Halloween Man Hero: $574 → $615
+PRECIO  Halloween Man X: $709 → $741
+PRECIO  Paris Hilton Eau de Parfum 100 ml para mujer: $522 → $450
+PRECIO  L'Bel Bleu Glacial 100 ml para hombre: $289 → $272
+PRECIO  Cyzone Sweet Black Intense: $249 → $140
+PRECIO  Azzaro The Most Wanted Intense: $1,040 → $705
+PRECIO  Coconut Passion: $298 → $366
 AGOTADO/PAUSADO  Sol de Janeiro Cheirosa '40
-PRECIO  Victoria's Secret Bare Vanilla: $339 → $360
-AGOTADO/PAUSADO  Cloud Body Mist
-AGOTADO/PAUSADO  Le Male Elixir
-PRECIO  Dior Sauvage: $3,188 → $3,577
-PRECIO  Lattafa Khamrah Qahwa Eau de Parfum 100 ml: sin precio → $786
-PRECIO  Maybelline SuperStay Lumi Matte base líquida 30 ml: $310 → $174
-PRECIO  Maybelline Teddy Tint: $132 → $131
-PRECIO  CeraVe gel de limpieza facial piel normal a grasa 454 g: $287 → $282
-PRECIO  L'Oréal Elvive Óleo Extraordinario aceite capilar 100 ml: $187 → $136
-PRECIO  Revlon secadora de cabello Control de Frizz con iones 1875 W: $569 → $437
-PRECIO  Licuadora Oster 800 W: $699 → $582
-PRECIO  Licuadora Ninja 1400 W: $1,562 → $1,858
-PRECIO  Boiler de paso Mirage Flux 6 L/min gas LP: $1,279 → $1,286
-AGOTADO/PAUSADO  Pechera arnés para perro o gato pequeño (2 a 15 kg) con correa
-PRECIO  Nupec Felino Adulto Indoor 3 kg (pollo, salmón y arroz): $510 → $531
-PRECIO  Arco masajeador y rascador para gato con cepillo: $199 → $198
-PRECIO  Báscula comercial digital 40 kg recargable (DY-729): $398 → $439
-PRECIO  Charolas barco (250): $399 → $369
-PRECIO  Charola 855 (51): $134 → $127
-PRECIO  Harina de trigo Hoja de Plata 10 kg: $239 → $222
-PRECIO  Omron X2 Básico: $1,205 → $1,244
-PRECIO  Beurer BM27: $599 → $568
-PRECIO  Termómetro Farmadar: $173 → $179
-AGOTADO/PAUSADO  Oxímetro Beurer PO 30
-PRECIO  Botiquín de primeros auxilios Jaloma, 22 piezas: $169 → $179
-PRECIO  Caja organizadora para botiquín de primeros auxilios: $245 → $201
-PRECIO  Hawkers One: $339 → $383
-PRECIO  Casio Vintage AQ-230A: $692 → $654
-PRECIO  Casio MTP-V001: $758 → $1,099
-AGOTADO/PAUSADO  Árbol Solnow 1.8 m
-AGOTADO/PAUSADO  Luces VKFGTY 50 m
-PRECIO  Espejo LED Vunesta: $209 → $198
-PRECIO  Recipientes de vidrio 5 pz: $239 → $248
-AGOTADO/PAUSADO  Ganchos de terciopelo 50 pz
-PRECIO  Redmi Buds 6 Play: $262 → $209
-PRECIO  JBL Vibe Beam 2: $983 → $1,210
-PRECIO  Sony WH-CH520: $583 → $699
-PRECIO  Echo Dot 5ª gen: $1,089 → $1,099
-PRECIO  Roku Streaming Stick: $899 → $756
-PRECIO  Soporte TV articulado: $198 → $196
-PRECIO  Power bank 1Hora 20,000 mAh: $288 → $300
-PRECIO  Creatina Birdman 450 g: $441 → $446
-PRECIO  Empower Whey Pro 2.27 kg: $298 → $369
-PRECIO  New Balance 530: $584 → $699
-PRECIO  Step Raganet: $339 → $348
-PRECIO  Casa de campaña 4 personas: $454 → $498
-PRECIO  Toallitas Huggies Supreme: $510 → $534
-PRECIO  Casa Barbie con resbaladilla: $1,998 → $1,861
-PRECIO  LEGO DeLorean 77256: $490 → $498
-PRECIO  Mega Bloks 60 piezas: $174 → $177
-PRECIO  Pizarrón magnético 90 × 60: $278 → $294
+PRECIO  Victoria's Secret Bare Vanilla: $360 → $392
+PRECIO  Victoria's Secret Pure Seduction Body Mist 250 ml: $389 → $392
+PRECIO  Cloud Body Mist: $531 → $296
+PRECIO  Dior Sauvage: $3,577 → $3,349
+PRECIO  Maybelline Matte Ink: $229 → $156
+PRECIO  Maybelline SuperStay Lumi Matte base líquida 30 ml: $174 → $208
+PRECIO  Maybelline Teddy Tint: $131 → $136
+PRECIO  Yuya máscara de pestañas 10 aceites naturales 10 ml: $159 → $169
+PRECIO  CeraVe gel de limpieza facial piel normal a grasa 454 g: $282 → $284
+PRECIO  Revlon secadora de cabello Control de Frizz con iones 1875 W: $437 → $425
+PRECIO  Licuadora Ninja 1400 W: $1,858 → $1,759
+PRECIO  Horno de microondas Mirage 0.7 pies³ (MWD020E): $1,370 → $1,499
+PRECIO  Boiler de paso Mirage Flux 6 L/min gas LP: $1,286 → $1,310
+PRECIO  Aspiradora de mano inalámbrica KOZFULE 5 en 1: $249 → $259
+PRECIO  Hervidor eléctrico de acero inoxidable 1.8 L 1100 W: $168 → $198
+PRECIO  Rascador poste 53 cm: $212 → $211
+PRECIO  Nupec Felino Adulto Indoor 3 kg (pollo, salmón y arroz): $531 → $510
+PRECIO  Paños entrenadores para perro 45 × 33 cm, 100 piezas: $182 → $180
+PRECIO  Guantes de nitrilo UniSeal azules, caja con 100: $204 → $199
+PRECIO  Charolas barco (250): $369 → $357
+PRECIO  Charola 855 (51): $127 → $134
+PRECIO  Omron X2 Básico: $1,244 → $1,025
+PRECIO  Termómetro Farmadar: $179 → $162
+AGOTADO/PAUSADO  Termómetro Sacré
+PRECIO  Oxímetro Sonolife: $194 → $189
+PRECIO  Oxímetro Xignal MD300C2: $431 → $459
+PRECIO  Botiquín de primeros auxilios Jaloma, 22 piezas: $179 → $252
+PRECIO  Hawkers One: $383 → $399
+PRECIO  Casio MTP-V001: $1,099 → $1,087
+PRECIO  Bolsa tote negra para mujer con cierre antirrobo: $368 → $459
+PRECIO  Cinturón de vestir de piel recuperada color miel: $199 → $174
+PRECIO  Árbol Solnow 1.8 m: $564 → $370
+PRECIO  Mesa plegable 1.80 m: $666 → $642
+PRECIO  Recipientes de vidrio 5 pz: $248 → $249
+PRECIO  Ganchos SelectShop 50 pz: $259 → $298
+PRECIO  Redmi Buds 6 Play: $209 → $219
+PRECIO  JBL Vibe Beam 2: $1,210 → $887
+PRECIO  Sony WH-CH520: $699 → $999
+PRECIO  Echo Dot 5ª gen: $1,099 → $1,089
+PRECIO  Roku Streaming Stick: $756 → $730
+PRECIO  Koblenz RS-1410: $369 → $353
+PRECIO  Mouse silencioso recargable: $78 → $74
+PRECIO  Power bank 1Hora 20,000 mAh: $300 → $329
+PRECIO  Creatina Birdman 450 g: $446 → $447
+PRECIO  Birdman Fitmingo: $539 → $503
+PRECIO  New Balance 530: $699 → $575
+PRECIO  Step Raganet: $348 → $379
+PRECIO  Casa de campaña 4 personas: $498 → $472
+PRECIO  Toallitas Huggies Supreme: $534 → $700
+PRECIO  Bañera plegable: $479 → $498
+PRECIO  Cangurera Raganet: $339 → $348
+PRECIO  Biberón Evenflo 270 ml: $299 → $253
+PRECIO  LEGO DeLorean 77256: $498 → $544
+PRECIO  Pizarrón magnético 90 × 60: $294 → $298
 AGOTADO/PAUSADO  Trampolín 1.40 m
-PRECIO  Montable buggy 12 V: $2,849 → $3,999
-PRECIO  Arrancador EnergyArk: $886 → $896
-PRECIO  Compresor Bupmova: $298 → $364
-PRECIO  Cargador BRPOM 12 V: $159 → $137
-PRECIO  Fundas para asientos: $268 → $278
-PRECIO  HP 255 G10: $8,999 → $9,479
-PRECIO  IdeaPad Slim 3 OLED: $12,699 → $10,999
-PRECIO  HP Victus RTX 3050: $15,709 → $16,999
-PRECIO  Lenovo LOQ RTX 4050: $27,841 → $19,996
-PRECIO  All in One AKIOEK 19": $4,051 → $4,081
-PRECIO  All in One 24" curva: $7,697 → $7,620
-PRECIO  Xtreme PC Ryzen 5: $12,199 → $12,099
-PRECIO  Lenovo IdeaCentre A100: $14,549 → $14,999
-PRECIO  Mac mini M6: $24,999 → $25,141
+PRECIO  Montable buggy 12 V: $3,999 → $3,379
+PRECIO  Arrancador EnergyArk: $896 → $827
+PRECIO  Compresor Bupmova: $364 → $382
+PRECIO  Cargador BRPOM 12 V: $137 → $159
+PRECIO  Focos LED PUNKZZ: $189 → $219
+PRECIO  Fundas para asientos: $278 → $293
+PRECIO  Castrol Edge 5W-30: $1,099 → $1,039
+PRECIO  HP 245 G9: $10,999 → $12,499
+PRECIO  HP 14 (N150): $4,176 → $4,969
+PRECIO  IdeaPad Slim 3 OLED: $10,999 → $10,407
+PRECIO  HP Victus RTX 3050: $16,999 → $15,889
+PRECIO  Lenovo LOQ RTX 4050: $19,996 → $25,949
+PRECIO  All in One AKIOEK 19": $4,081 → $4,355
+PRECIO  All in One 24" curva: $7,620 → $7,677
+PRECIO  Xtreme PC Ryzen 5: $12,099 → $11,999
+PRECIO  Lenovo IdeaCentre A100: $14,999 → $14,391
+PRECIO  Mac mini M6: $25,141 → $26,582
+AGOTADO/PAUSADO  Sudadera forro polar
 AGOTADO/PAUSADO  Leggings VETEGA
-PRECIO  Conjunto de yoga: $298 → $286
-AGOTADO/PAUSADO  Botines de plataforma
-AGOTADO/PAUSADO  Zuecos de corcho
-PRECIO  Mochila de viaje: $390 → $397
-AGOTADO/PAUSADO  Mochila adidas
-AGOTADO/PAUSADO  Cartera antirrobo
+PRECIO  Conjunto de yoga: $286 → $368
+PRECIO  Calcetines 12 pares: $66 → $78
+PRECIO  Tenis memory foam: $199 → $181
+PRECIO  Mochila de viaje: $397 → $399
+PRECIO  Lonchera térmica: $139 → $134
+PRECIO  Sokany SK-4000: $637 → $617
+PRECIO  XINEST 1200 W: $1,058 → $1,171
+PRECIO  SHTARK 1000 W: $551 → $569
+PRECIO  T-fal Turbo Press: $887 → $819
+PRECIO  iPad 11 (A16): $10,399 → $9,039
+PRECIO  Galaxy Tab S10 Lite: $6,799 → $6,299
+PRECIO  Redmi Pad 2 (256 GB): $5,099 → $4,299
+PRECIO  Galaxy Tab A11+: $7,256 → $7,097
+PRECIO  Aiwa Roku 55": $6,299 → $6,399
+PRECIO  Hisense 55" Roku: $5,999 → $6,799
+PRECIO  Samsung 55" Mini LED: $7,394 → $6,999
+PRECIO  TCL QM6K 55": $7,900 → $7,799
+PRECIO  LG 32": $3,579 → $3,749
+PRECIO  Galaxy A37: $6,284 → $6,990
+PRECIO  GameSir G7 Pro: $1,699 → $1,583
+PRECIO  Sony WF-C510: $1,079 → $1,067
+PRECIO  Huawei Watch Fit 3: $1,949 → $1,899
+PRECIO  Amazfit Bip 6: $1,603 → $1,799
+PRECIO  Galaxy Watch9: $6,131 → $6,175
+PRECIO  Apple Watch Series 10: $6,899 → $7,199
+PRECIO  Rasasi Hawas Ice: $658 → $664
+PRECIO  Rasasi Hawas Kobra: $618 → $593
+PRECIO  Odyssey Candee: $554 → $418
+PRECIO  LEGO Rayo McQueen: $512 → $490
+PRECIO  Gimnasio tortuga: $479 → $498
+PRECIO  Periquera Amulay Milo: $799 → $819
+PRECIO  Sudadera cobija: $298 → $418
+PRECIO  Peluches My Hero Academia: $275 → $293
 
-Para revisar a mano (11):
-ninja-foodi-dz201: el título visto no coincide («Freidora de Aire Doble»); sin cambios
-jbl-tune-520bt: el título visto no coincide («Audífonos Inalámbricos»); sin cambios
-ariana-grande-cloud-edp: cambio grande $584 → $999; revisar antes de aplicar
-bebedero-acero-inoxidable-2l: el título visto no coincide («Fuente De Agua Para Ga»); sin cambios
-oneisall-pfd-002-pro: el título visto no coincide («Comedero Automático On»); sin cambios
-maybelline-superstay-matte-ink: cambio grande $152 → $229; revisar antes de aplicar
-hervidor-electrico-acero-1-8l: el título visto no coincide («Tetera Eléctrica de Ac»); sin cambios
-mayonesa-mccormick-limon-1-2kg: cambio grande $125 → $258; revisar antes de aplicar
-lige-smartwatch-lavanda: el título visto no coincide («Reloj inteligente Qual»); sin cambios
-cortina-luces-led-300-3x3-2pz: cambio grande $147 → $243; revisar antes de aplicar
-hp-14-dq6015dx-n150-4gb-128gb: el título visto no coincide («Notebook Hp 14-dq6015d»); sin cambios
+Para revisar a mano (27):
+jbl-tune-520bt: cambio grande $410 → $659; revisar antes de aplicar
+bebedero-acero-inoxidable-2l: el título visto no coincide («Fuente De Agua Para Gatos Ac»); sin cambios
+honor-x5c-plus-256gb: el título visto no coincide («»); sin cambios
+nautica-voyage-edt-200: cambio grande $395 → $606; revisar antes de aplicar
+lattafa-khamrah-qahwa-100: cambio grande $786 → $1,147; revisar antes de aplicar
+mayonesa-mccormick-limon-1-2kg: cambio grande $261 → $126; revisar antes de aplicar
+beurer-bm27-baumanometro: cambio grande $568 → $904; revisar antes de aplicar
+lige-smartwatch-lavanda: el título visto no coincide («Reloj inteligente Qualcomm L»); sin cambios
+luces-navidad-laspang-62m-500led: el título visto no coincide («Navideña Exterior Guirnalda »); sin cambios
+soporte-tv-articulado-14-55: el título visto no coincide («»); sin cambios
+barbie-casa-resbaladilla-jnt90: cambio grande $1,861 → $2,800; revisar antes de aplicar
+mega-bloks-60-piezas-dch55: cambio grande $177 → $399; revisar antes de aplicar
+botines-mujer-plataforma-afelpados-getac: el título visto no coincide («»); sin cambios
+adidas-mochila-classic-is7041: el título visto no coincide («»); sin cambios
+perry-ellis-cartera-piel-harry: el título visto no coincide («»); sin cambios
+trench-extractor-800w-1-6l: cambio grande $876 → $1,599; revisar antes de aplicar
+samsung-galaxy-tab-s10-fe-128gb: cambio grande $6,599 → $10,257; revisar antes de aplicar
+xiaomi-redmi-pad-2-4gb-128gb: el título visto no coincide («»); sin cambios
+motorola-edge-60-pro-512gb: el título visto no coincide («»); sin cambios
+oppo-reno14-f-5g-256gb: el título visto no coincide («»); sin cambios
+nintendo-switch-oled-mario-wonder: el título visto no coincide (« »); sin cambios
+xiaomi-redmi-watch-5-active: el título visto no coincide («»); sin cambios
+lego-harry-potter-ford-anglia-76424: cambio grande $254 → $680; revisar antes de aplicar
+play-doh-licuadora-batidos: cambio grande $153 → $299; revisar antes de aplicar
+lego-minecraft-steve-taiga-21583: cambio grande $220 → $489; revisar antes de aplicar
+whiskas-humedo-multisabor-24: cambio grande $234 → $359; revisar antes de aplicar
+pijama-familiar-navidena-reno: el título visto no coincide («»); sin cambios

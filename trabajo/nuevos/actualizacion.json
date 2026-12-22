@@ -1,6 +1,6 @@
 {
- "fecha": "2026-12-07",
- "fecha_txt": "7 de diciembre de 2026",
+ "fecha": "2026-12-22",
+ "fecha_txt": "22 de diciembre de 2026",
  "productos": {
   "ninja-af101": {
    "precio": "",
@@ -11,15 +11,15 @@
    "disponible": true
   },
   "ninja-foodi-dz201": {
-   "precio": "3,749",
+   "precio": "4,999",
    "disponible": true
   },
   "sony-wh-1000xm5": {
-   "precio": "4,699",
+   "precio": "4,999",
    "disponible": true
   },
   "jbl-tune-520bt": {
-   "precio": "410",
+   "precio": "659",
    "disponible": true
   },
   "soundcore-life-q30": {
@@ -27,11 +27,11 @@
    "disponible": true
   },
   "loreal-revitalift-acido-hialuronico": {
-   "precio": "198",
+   "precio": "171",
    "disponible": true
   },
   "garnier-express-aclara-serum": {
-   "precio": "140",
+   "precio": "123",
    "disponible": true
   },
   "the-ordinary-niacinamide-zinc": {
@@ -47,27 +47,31 @@
    "disponible": true
   },
   "eucerin-sun-oil-control-dry-touch": {
-   "precio": "299",
+   "precio": "252",
    "disponible": true
   },
   "casio-a158wa-1": {
-   "precio": "550",
+   "precio": "640",
    "disponible": true
   },
   "timex-weekender-38": {
    "precio": "1,221",
    "disponible": true
   },
+  "casio-ae-1200whd-world-time": {
+   "precio": "849",
+   "disponible": true
+  },
   "ariana-grande-cloud-edp": {
-   "precio": "998",
+   "precio": "1,264",
    "disponible": true
   },
   "carolina-herrera-good-girl-edp": {
-   "precio": "1,890",
+   "precio": "1,781",
    "disponible": true
   },
   "armani-acqua-di-gio-edt": {
-   "precio": "1,736",
+   "precio": "2,093",
    "disponible": true
   },
   "momovida-bebedero-2-2l": {
@@ -75,41 +79,43 @@
    "disponible": true
   },
   "bebedero-acero-inoxidable-2l": {
-   "precio": "507",
+   "precio": "517",
    "disponible": true
   },
   "oneisall-pfd-002-pro": {
-   "precio": "1,092",
+   "precio": "1,343",
    "disponible": true
   },
   "dakuly-comedero-wifi-4l": {
-   "precio": "696",
+   "precio": "701",
    "disponible": true
   },
   "samsung-galaxy-a17-256gb": {
-   "precio": "4,919"
+   "precio": "4,919",
+   "disponible": true
   },
   "xiaomi-poco-m7-256gb": {
-   "precio": "3,910",
+   "precio": "4,399",
    "disponible": true
   },
   "motorola-moto-g06-256gb": {
-   "precio": "3,999"
+   "precio": "3,999",
+   "disponible": true
   },
   "xiaomi-redmi-note-15-128gb": {
-   "precio": "4,249",
+   "precio": "4,530",
    "disponible": true
   },
   "honor-x5c-plus-256gb": {
-   "precio": "3,139",
+   "precio": "3,049",
    "disponible": true
   },
   "xiaomi-poco-x8-pro-256gb": {
-   "precio": "8,627",
+   "precio": "8,899",
    "disponible": true
   },
   "samsung-galaxy-s26-ultra-512gb": {
-   "precio": "25,999",
+   "precio": "22,999",
    "disponible": true
   },
   "apple-iphone-18-pro-max-256gb": {
@@ -120,80 +126,84 @@
    "precio": "11,199",
    "disponible": true
   },
+  "ps5-slim-1tb-astro-bot-gt7": {
+   "precio": "15,563",
+   "disponible": true
+  },
   "xbox-series-s-512gb": {
-   "precio": "10,399",
+   "precio": "11,572",
    "disponible": true
   },
   "control-dualsense-ps5-blanco": {
-   "precio": "1,289",
+   "precio": "1,189",
    "disponible": true
   },
   "gta-vi-ps5": {
-   "precio": "1,571",
+   "precio": "1,724",
    "disponible": true
   },
   "ea-sports-fc-27-xbox": {
-   "precio": "1,399",
+   "precio": "1,111",
    "disponible": true
   },
   "mario-kart-8-deluxe-switch": {
-   "precio": "919",
+   "precio": "899",
    "disponible": true
   },
   "donkey-kong-bananza-switch-2": {
-   "precio": "1,299",
+   "precio": "1,159",
    "disponible": true
   },
   "lattafa-khamrah-edp-100": {
-   "precio": "687",
+   "precio": "593",
    "disponible": true
   },
   "lattafa-yara-edp-100": {
-   "precio": "498",
+   "precio": "601",
    "disponible": true
   },
   "lattafa-yara-moi-edp-100": {
-   "precio": "390",
-   "disponible": true
-  },
-  "lattafa-yara-tous-edp-100": {
-   "precio": "389",
-   "disponible": true
-  },
-  "armaf-club-de-nuit-intense-man-200": {
-   "precio": "854",
-   "disponible": true
-  },
-  "rasasi-hawas-for-him-100": {
-   "precio": "581",
-   "disponible": true
-  },
-  "afnan-9pm-edp-100": {
-   "precio": "619",
-   "disponible": true
-  },
-  "armaf-odyssey-mandarin-sky-100": {
-   "precio": "612",
-   "disponible": true
-  },
-  "nautica-voyage-edt-200": {
-   "precio": "395",
-   "disponible": true
-  },
-  "halloween-man-hero-edt-125": {
-   "precio": "574",
-   "disponible": true
-  },
-  "halloween-man-x-edt-125": {
-   "precio": "709",
-   "disponible": true
-  },
-  "paris-hilton-edp-100": {
    "precio": "522",
    "disponible": true
   },
+  "lattafa-yara-tous-edp-100": {
+   "precio": "507",
+   "disponible": true
+  },
+  "armaf-club-de-nuit-intense-man-200": {
+   "precio": "1,061",
+   "disponible": true
+  },
+  "rasasi-hawas-for-him-100": {
+   "precio": "595",
+   "disponible": true
+  },
+  "afnan-9pm-edp-100": {
+   "precio": "618",
+   "disponible": true
+  },
+  "armaf-odyssey-mandarin-sky-100": {
+   "precio": "713",
+   "disponible": true
+  },
+  "nautica-voyage-edt-200": {
+   "precio": "606",
+   "disponible": true
+  },
+  "halloween-man-hero-edt-125": {
+   "precio": "615",
+   "disponible": true
+  },
+  "halloween-man-x-edt-125": {
+   "precio": "741",
+   "disponible": true
+  },
+  "paris-hilton-edp-100": {
+   "precio": "450",
+   "disponible": true
+  },
   "lbel-bleu-glacial-100": {
-   "precio": "289",
+   "precio": "272",
    "disponible": true
   },
   "lbel-fleur-fresco-50": {
@@ -201,11 +211,15 @@
    "disponible": true
   },
   "cyzone-sweet-black-intense-50": {
-   "precio": "249",
+   "precio": "140",
    "disponible": true
   },
   "azzaro-most-wanted-intense-100": {
-   "precio": "1,040",
+   "precio": "705",
+   "disponible": true
+  },
+  "victorias-secret-coconut-passion-250": {
+   "precio": "366",
    "disponible": true
   },
   "sol-de-janeiro-cheirosa-40-90": {
@@ -213,35 +227,39 @@
    "disponible": false
   },
   "victorias-secret-bare-vanilla-shimmer-250": {
-   "precio": "360",
+   "precio": "392",
    "disponible": true
   },
   "victorias-secret-pure-seduction-250": {
-   "precio": "389",
+   "precio": "392",
    "disponible": true
   },
   "ariana-grande-cloud-body-mist-236": {
-   "precio": "531",
+   "precio": "296",
+   "disponible": true
+  },
+  "jean-paul-gaultier-le-male-elixir-125": {
+   "precio": "3,475",
    "disponible": true
   },
   "dior-sauvage-edt-200": {
-   "precio": "3,577",
+   "precio": "3,349",
    "disponible": true
   },
   "lattafa-khamrah-qahwa-100": {
-   "precio": "786",
+   "precio": "1,147",
    "disponible": true
   },
   "maybelline-superstay-matte-ink": {
-   "precio": "229",
+   "precio": "156",
    "disponible": true
   },
   "maybelline-superstay-lumi-matte": {
-   "precio": "174",
+   "precio": "208",
    "disponible": true
   },
   "maybelline-teddy-tint": {
-   "precio": "131",
+   "precio": "136",
    "disponible": true
   },
   "maybelline-superlock-gel-cejas": {
@@ -249,11 +267,11 @@
    "disponible": true
   },
   "yuya-mascara-10-aceites": {
-   "precio": "159",
+   "precio": "169",
    "disponible": true
   },
   "cerave-gel-limpieza-454": {
-   "precio": "282",
+   "precio": "284",
    "disponible": true
   },
   "loreal-elvive-oleo-extraordinario-100": {
@@ -261,7 +279,7 @@
    "disponible": true
   },
   "revlon-secadora-frizz-iones-1875w": {
-   "precio": "437",
+   "precio": "425",
    "disponible": true
   },
   "oster-licuadora-vidrio-blstkag": {
@@ -269,15 +287,15 @@
    "disponible": true
   },
   "ninja-licuadora-profesional-plus-bn701": {
-   "precio": "1,858",
+   "precio": "1,759",
    "disponible": true
   },
   "mirage-microondas-mwd020e": {
-   "precio": "1,370",
+   "precio": "1,499",
    "disponible": true
   },
   "mirage-boiler-de-paso-flux-6l": {
-   "precio": "1,286",
+   "precio": "1,310",
    "disponible": true
   },
   "oster-plancha-vapor-gcstbs5051": {
@@ -289,34 +307,39 @@
    "disponible": true
   },
   "kozfule-aspiradora-de-mano-5en1": {
-   "precio": "249",
+   "precio": "259",
    "disponible": true
   },
   "hervidor-electrico-acero-1-8l": {
-   "precio": "168",
+   "precio": "198",
    "disponible": true
   },
   "cama-perro-mediana-afelpada": {
-   "precio": "579"
+   "precio": "579",
+   "disponible": true
   },
   "arenero-cerrado-gato-antiolores": {
    "precio": "298",
    "disponible": true
   },
   "rascador-poste-gato-53cm": {
-   "precio": "212",
+   "precio": "211",
    "disponible": true
   },
   "rascador-alfombra-gato-mayana": {
    "precio": "207",
    "disponible": true
   },
+  "pechera-mr-wuff-malla-con-correa": {
+   "precio": "85",
+   "disponible": true
+  },
   "nupec-felino-indoor-3kg": {
-   "precio": "531",
+   "precio": "510",
    "disponible": true
   },
   "panos-entrenadores-perro-100": {
-   "precio": "182",
+   "precio": "180",
    "disponible": true
   },
   "arco-rascador-masajeador-gato": {
@@ -328,22 +351,23 @@
    "disponible": true
   },
   "bascula-comercial-digital-40kg": {
-   "precio": "399"
+   "precio": "399",
+   "disponible": true
   },
   "freidora-industrial-electrica-6l": {
    "precio": "619",
    "disponible": true
   },
   "guantes-nitrilo-uniseal-100": {
-   "precio": "204",
+   "precio": "199",
    "disponible": true
   },
   "charolas-barco-carton-antigrasa-250": {
-   "precio": "369",
+   "precio": "357",
    "disponible": true
   },
   "charola-855-carton-ecologico-51": {
-   "precio": "127",
+   "precio": "134",
    "disponible": true
   },
   "harina-trigo-hoja-de-plata-10kg": {
@@ -355,27 +379,31 @@
    "disponible": true
   },
   "omron-x2-basico-baumanometro": {
-   "precio": "1,244",
+   "precio": "1,025",
    "disponible": true
   },
   "beurer-bm27-baumanometro": {
-   "precio": "568",
+   "precio": "904",
    "disponible": true
   },
   "farmadar-termometro-infrarrojo-ad802": {
-   "precio": "179",
+   "precio": "162",
    "disponible": true
   },
   "sacre-termometro-infrarrojo-ad801": {
-   "precio": "159",
+   "precio": "",
+   "disponible": false
+  },
+  "sonolife-oximetro-dedo-a12": {
+   "precio": "189",
    "disponible": true
   },
   "xignal-md300c2-oximetro": {
-   "precio": "431",
+   "precio": "459",
    "disponible": true
   },
   "jaloma-botiquin-22-piezas": {
-   "precio": "179",
+   "precio": "252",
    "disponible": true
   },
   "caja-botiquin-organizadora-just-simple": {
@@ -383,7 +411,7 @@
    "disponible": true
   },
   "hawkers-one-black-dark": {
-   "precio": "383",
+   "precio": "399",
    "disponible": true
   },
   "casio-vintage-aq-230a": {
@@ -391,15 +419,15 @@
    "disponible": true
   },
   "casio-mtp-v001d-1b": {
-   "precio": "1,099",
+   "precio": "1,087",
    "disponible": true
   },
   "lige-smartwatch-lavanda": {
-   "precio": "298",
+   "precio": "341",
    "disponible": true
   },
   "bolsa-tote-negra-antirrobo": {
-   "precio": "368",
+   "precio": "459",
    "disponible": true
   },
   "aretes-zirconia-plata-925-4-pares": {
@@ -407,7 +435,7 @@
    "disponible": true
   },
   "cinturon-vestir-piel-miel": {
-   "precio": "199",
+   "precio": "174",
    "disponible": true
   },
   "lentes-polarizados-fotocromaticos": {
@@ -415,14 +443,19 @@
    "disponible": true
   },
   "arbol-navidad-solnow-180cm": {
-   "precio": "564",
+   "precio": "370",
    "disponible": true
   },
   "cortina-luces-led-300-3x3-2pz": {
-   "precio": "145"
+   "precio": "145",
+   "disponible": true
+  },
+  "luces-navidad-laspang-62m-500led": {
+   "precio": "188",
+   "disponible": true
   },
   "mesa-plegable-180m-portafolio": {
-   "precio": "666",
+   "precio": "642",
    "disponible": true
   },
   "espejo-led-touch-bano-vunesta": {
@@ -438,30 +471,35 @@
    "disponible": true
   },
   "recipientes-vidrio-hermeticos-5-pz-raganet": {
-   "precio": "248",
+   "precio": "249",
+   "disponible": true
+  },
+  "ganchos-terciopelo-50-selectshop": {
+   "precio": "298",
    "disponible": true
   },
   "xiaomi-redmi-buds-6-play": {
-   "precio": "209",
+   "precio": "219",
    "disponible": true
   },
   "anker-soundcore-p30i": {
-   "precio": "519"
+   "precio": "519",
+   "disponible": true
   },
   "jbl-vibe-beam-2": {
-   "precio": "1,210",
+   "precio": "887",
    "disponible": true
   },
   "sony-wh-ch520": {
-   "precio": "699",
+   "precio": "999",
    "disponible": true
   },
   "amazon-echo-dot-5": {
-   "precio": "1,099",
+   "precio": "1,089",
    "disponible": true
   },
   "roku-streaming-stick-3840": {
-   "precio": "756",
+   "precio": "730",
    "disponible": true
   },
   "starlink-mini": {
@@ -469,23 +507,23 @@
    "disponible": true
   },
   "regulador-koblenz-rs-1410": {
-   "precio": "369",
+   "precio": "353",
    "disponible": true
   },
   "soporte-tv-articulado-14-55": {
-   "precio": "196",
+   "precio": "245",
    "disponible": true
   },
   "mouse-inalambrico-silencioso-recargable": {
-   "precio": "78",
+   "precio": "74",
    "disponible": true
   },
   "power-bank-1hora-20000mah": {
-   "precio": "300",
+   "precio": "329",
    "disponible": true
   },
   "birdman-creatina-450g": {
-   "precio": "446",
+   "precio": "447",
    "disponible": true
   },
   "empower-whey-pro-2-2kg": {
@@ -493,11 +531,11 @@
    "disponible": true
   },
   "birdman-fitmingo-proteina-vegana-510g": {
-   "precio": "539",
+   "precio": "503",
    "disponible": true
   },
   "new-balance-530": {
-   "precio": "699",
+   "precio": "575",
    "disponible": true
   },
   "tapete-yoga-muuk-8mm": {
@@ -505,7 +543,7 @@
    "disponible": true
   },
   "step-aerobics-raganet": {
-   "precio": "348",
+   "precio": "379",
    "disponible": true
   },
   "mancuernas-lawuto-15kg": {
@@ -513,75 +551,75 @@
    "disponible": true
   },
   "casa-campana-4-personas-raganet": {
-   "precio": "498",
+   "precio": "472",
    "disponible": true
   },
   "huggies-supreme-toallitas-12-pack": {
-   "precio": "534",
+   "precio": "700",
    "disponible": true
   },
   "banera-plegable-bebe-raganet": {
-   "precio": "479",
-   "disponible": true
-  },
-  "cangurera-portabebe-raganet": {
-   "precio": "339",
-   "disponible": true
-  },
-  "biberon-evenflo-advanced-270ml": {
-   "precio": "299",
-   "disponible": true
-  },
-  "barbie-casa-resbaladilla-jnt90": {
-   "precio": "1,861",
-   "disponible": true
-  },
-  "lego-speed-champions-delorean-77256": {
    "precio": "498",
    "disponible": true
   },
+  "cangurera-portabebe-raganet": {
+   "precio": "348",
+   "disponible": true
+  },
+  "biberon-evenflo-advanced-270ml": {
+   "precio": "253",
+   "disponible": true
+  },
+  "barbie-casa-resbaladilla-jnt90": {
+   "precio": "2,800",
+   "disponible": true
+  },
+  "lego-speed-champions-delorean-77256": {
+   "precio": "544",
+   "disponible": true
+  },
   "mega-bloks-60-piezas-dch55": {
-   "precio": "177",
+   "precio": "399",
    "disponible": true
   },
   "pizarron-blanco-magnetico-90x60": {
-   "precio": "294",
+   "precio": "298",
    "disponible": true
   },
   "trampolin-infantil-140cm-raganet": {
-   "precio": "649",
-   "disponible": true
+   "precio": "",
+   "disponible": false
   },
   "montable-electrico-buggy-control-remoto": {
-   "precio": "3,999",
+   "precio": "3,379",
    "disponible": true
   },
   "arrancador-energyark-compresor": {
-   "precio": "896",
+   "precio": "827",
    "disponible": true
   },
   "compresor-aire-inalambrico-bupmova": {
-   "precio": "364",
+   "precio": "382",
    "disponible": true
   },
   "cargador-bateria-12v-brpom-ml163": {
-   "precio": "137",
+   "precio": "159",
    "disponible": true
   },
   "focos-led-punkzz-h4": {
-   "precio": "189",
+   "precio": "219",
    "disponible": true
   },
   "fundas-asientos-auto-9-piezas": {
-   "precio": "278",
+   "precio": "293",
    "disponible": true
   },
   "castrol-edge-5w30-4-73l": {
-   "precio": "1,099",
+   "precio": "1,039",
    "disponible": true
   },
   "hp-245-g9-ryzen3-16gb-512gb": {
-   "precio": "10,999",
+   "precio": "12,499",
    "disponible": true
   },
   "hp-255-g10-ryzen3-8gb-512gb": {
@@ -589,11 +627,11 @@
    "disponible": true
   },
   "hp-14-dq6015dx-n150-4gb-128gb": {
-   "precio": "4,176",
+   "precio": "4,969",
    "disponible": true
   },
   "lenovo-ideapad-slim-3-14-oled-core3-8gb-512gb": {
-   "precio": "10,999",
+   "precio": "10,407",
    "disponible": true
   },
   "apple-macbook-neo-13-a18-pro-256gb": {
@@ -601,36 +639,36 @@
    "disponible": true
   },
   "hp-victus-15-i5-13420h-rtx3050": {
-   "precio": "16,999",
+   "precio": "15,889",
    "disponible": true
   },
   "lenovo-loq-15-ryzen7-rtx4050-16gb": {
-   "precio": "19,996",
+   "precio": "25,949",
    "disponible": true
   },
   "akioek-all-in-one-19-i5-8gb-256gb": {
-   "precio": "4,081",
+   "precio": "4,355",
    "disponible": true
   },
   "all-in-one-24-curva-i5-16gb-512gb": {
-   "precio": "7,620",
+   "precio": "7,677",
    "disponible": true
   },
   "xtreme-pc-gaming-ryzen5-16gb-1tb-monitor": {
-   "precio": "12,099",
+   "precio": "11,999",
    "disponible": true
   },
   "lenovo-ideacentre-a100-i3-n305-8gb-512gb": {
-   "precio": "14,999",
+   "precio": "14,391",
    "disponible": true
   },
   "apple-mac-mini-m6-16gb-512gb": {
-   "precio": "25,141",
+   "precio": "26,582",
    "disponible": true
   },
   "sudadera-termica-forro-polar-hombre": {
-   "precio": "298",
-   "disponible": true
+   "precio": "",
+   "disponible": false
   },
   "sudadera-hoodie-hombre-canguro": {
    "precio": "165",
@@ -653,76 +691,276 @@
    "disponible": false
   },
   "conjunto-deportivo-mujer-yoga-secado-rapido": {
-   "precio": "286",
+   "precio": "368",
    "disponible": true
   },
   "calcetines-cortos-unisex-12-pares": {
-   "precio": "66",
+   "precio": "78",
    "disponible": true
   },
   "tenis-sneakers-dama-confort-memory-foam": {
-   "precio": "199",
+   "precio": "181",
    "disponible": true
+  },
+  "botines-mujer-plataforma-afelpados-getac": {
+   "precio": "",
+   "disponible": false
   },
   "sandalia-pantufla-eva-plataforma": {
    "precio": "86",
    "disponible": true
   },
-  "mochila-viaje-mujer-taygeer-avion": {
-   "precio": "397",
-   "disponible": true
-  },
-  "lonchera-termica-10l": {
-   "precio": "139",
-   "disponible": true
-  },
-  "casio-ae-1200whd-world-time": {
-   "precio": "799",
-   "disponible": true
-  },
-  "ps5-slim-1tb-astro-bot-gt7": {
-   "precio": "19,564",
-   "disponible": true
-  },
-  "victorias-secret-coconut-passion-250": {
+  "zuecos-corcho-pana-getac": {
    "precio": "298",
    "disponible": true
   },
-  "jean-paul-gaultier-le-male-elixir-125": {
-   "precio": "3,475",
+  "mochila-viaje-mujer-taygeer-avion": {
+   "precio": "399",
    "disponible": true
-  },
-  "pechera-mr-wuff-malla-con-correa": {
-   "precio": "85",
-   "disponible": true
-  },
-  "sonolife-oximetro-dedo-a12": {
-   "precio": "194",
-   "disponible": true
-  },
-  "luces-navidad-laspang-62m-500led": {
-   "precio": "282",
-   "disponible": true
-  },
-  "ganchos-terciopelo-50-selectshop": {
-   "precio": "259",
-   "disponible": true
-  },
-  "botines-mujer-plataforma-afelpados-getac": {
-   "precio": "298"
-  },
-  "zuecos-corcho-pana-getac": {
-   "precio": "298"
   },
   "adidas-mochila-classic-is7041": {
-   "precio": "599"
+   "precio": "360",
+   "disponible": true
+  },
+  "lonchera-termica-10l": {
+   "precio": "134",
+   "disponible": true
   },
   "perry-ellis-cartera-piel-harry": {
-   "precio": "499",
+   "precio": "428",
+   "disponible": true
+  },
+  "sokany-sk-4000-extractor-800w": {
+   "precio": "617",
+   "disponible": true
+  },
+  "hamilton-beach-67608z-big-mouth": {
+   "precio": "1,219",
+   "disponible": true
+  },
+  "xinest-je2106-extractor-1200w": {
+   "precio": "1,171",
+   "disponible": true
+  },
+  "trench-extractor-800w-1-6l": {
+   "precio": "1,599",
+   "disponible": true
+  },
+  "sangkee-jc2-extractor-1000w": {
+   "precio": "1,799",
+   "disponible": true
+  },
+  "shtark-shtej500-extractor-1000w": {
+   "precio": "569",
+   "disponible": true
+  },
+  "t-fal-power-press-exprimidor-1l": {
+   "precio": "511",
+   "disponible": true
+  },
+  "t-fal-turbo-press-zp520dmx": {
+   "precio": "819",
+   "disponible": true
+  },
+  "apple-ipad-11-a16-128gb-plata": {
+   "precio": "9,039",
+   "disponible": true
+  },
+  "samsung-galaxy-tab-s10-lite-128gb": {
+   "precio": "6,299",
+   "disponible": true
+  },
+  "samsung-galaxy-tab-s10-fe-128gb": {
+   "precio": "10,257",
+   "disponible": true
+  },
+  "xiaomi-redmi-pad-2-8gb-256gb": {
+   "precio": "4,299",
+   "disponible": true
+  },
+  "xiaomi-redmi-pad-2-4gb-128gb": {
+   "precio": "",
+   "disponible": false
+  },
+  "samsung-galaxy-tab-a11-plus-256gb": {
+   "precio": "7,097",
+   "disponible": true
+  },
+  "aiwa-roku-55-qled-4k-aw55rkq": {
+   "precio": "6,399",
+   "disponible": true
+  },
+  "hisense-55qd5sr-hi-qled-roku": {
+   "precio": "6,799",
+   "disponible": true
+  },
+  "samsung-55-mini-led-m70haf-2026": {
+   "precio": "6,999",
+   "disponible": true
+  },
+  "tcl-55qm6k-qd-mini-led": {
+   "precio": "7,799",
+   "disponible": true
+  },
+  "lg-55-nano-4k-55nu855bpsa": {
+   "precio": "7,152",
+   "disponible": true
+  },
+  "lg-32-smart-tv-hd-32lb660bpsb": {
+   "precio": "3,749",
+   "disponible": true
+  },
+  "samsung-galaxy-a57-5g-256gb": {
+   "precio": "8,759",
+   "disponible": true
+  },
+  "samsung-galaxy-a37-5g-256gb": {
+   "precio": "6,990",
    "disponible": true
   },
   "motorola-edge-60-pro-512gb": {
-   "precio": "9,999"
+   "precio": "9,209",
+   "disponible": true
+  },
+  "oppo-reno14-f-5g-256gb": {
+   "precio": "8,953",
+   "disponible": true
+  },
+  "nintendo-switch-oled-mario-wonder": {
+   "precio": "6,599",
+   "disponible": true
+  },
+  "gamesir-g7-pro-xbox-pc": {
+   "precio": "1,583",
+   "disponible": true
+  },
+  "sony-wf-c510-negro": {
+   "precio": "1,067",
+   "disponible": true
+  },
+  "huawei-watch-fit-3-negro": {
+   "precio": "1,899",
+   "disponible": true
+  },
+  "xiaomi-redmi-watch-5-active": {
+   "precio": "999",
+   "disponible": true
+  },
+  "amazfit-bip-6-46mm": {
+   "precio": "1,799",
+   "disponible": true
+  },
+  "samsung-galaxy-watch9-44mm-plata": {
+   "precio": "6,175",
+   "disponible": true
+  },
+  "apple-watch-series-10-46mm-gps": {
+   "precio": "7,199",
+   "disponible": true
+  },
+  "rasasi-hawas-ice-edp-100": {
+   "precio": "664",
+   "disponible": true
+  },
+  "rasasi-hawas-kobra-edp-100": {
+   "precio": "593",
+   "disponible": true
+  },
+  "armaf-odyssey-candee-edp-100": {
+   "precio": "418",
+   "disponible": true
+  },
+  "lbel-bleu-intense-night-100": {
+   "precio": "299",
+   "disponible": true
+  },
+  "lego-harry-potter-ford-anglia-76424": {
+   "precio": "680",
+   "disponible": true
+  },
+  "lego-speed-champions-rayo-mcqueen-77255": {
+   "precio": "490",
+   "disponible": true
+  },
+  "play-doh-licuadora-batidos": {
+   "precio": "299",
+   "disponible": true
+  },
+  "lego-minecraft-steve-taiga-21583": {
+   "precio": "489",
+   "disponible": true
+  },
+  "gimnasio-bebe-tortuga-raganet-bb008": {
+   "precio": "498",
+   "disponible": true
+  },
+  "silla-periquera-amulay-milo-3en1": {
+   "precio": "819",
+   "disponible": true
+  },
+  "minino-plus-gato-adulto-1-3kg": {
+   "precio": "263",
+   "disponible": true
+  },
+  "whiskas-humedo-multisabor-24": {
+   "precio": "359",
+   "disponible": true
+  },
+  "ganador-premium-cachorro-4kg": {
+   "precio": "410",
+   "disponible": true
+  },
+  "pijama-familiar-navidena-reno": {
+   "precio": "",
+   "disponible": false
+  },
+  "sudadera-cobija-hoodie-afelpada-4pz": {
+   "precio": "418",
+   "disponible": true
+  },
+  "reimay-peluches-my-hero-academia-3pz": {
+   "precio": "293",
+   "disponible": true
+  },
+  "sktto-crema-acido-tranexamico-niacinamida-50ml": {
+   "precio": "168",
+   "disponible": true
+  },
+  "ingrid-protector-termico-300ml": {
+   "precio": "160",
+   "disponible": true
+  },
+  "hasbro-adivina-quien-f6105": {
+   "precio": "296",
+   "disponible": true
+  },
+  "lego-speed-champions-toyota-supra-77260": {
+   "precio": "553",
+   "disponible": true
+  },
+  "super-smash-bros-ultimate-switch": {
+   "precio": "879",
+   "disponible": true
+  },
+  "raganet-andadera-bebe-2en1-musical-bb029": {
+   "precio": "659",
+   "disponible": true
+  },
+  "kwala-rocker-silla-vibradora-bebe": {
+   "precio": "595",
+   "disponible": true
+  },
+  "fancy-pets-arena-gato-12-5kg": {
+   "precio": "287",
+   "disponible": true
+  },
+  "ganador-premium-superfoods-perro-20kg": {
+   "precio": "957",
+   "disponible": true
+  },
+  "honeywhale-scooter-electrico-e9-pro": {
+   "precio": "4,799",
+   "disponible": true
   }
  }
 }
