@@ -50,31 +50,40 @@
    "faustoramoslopez",
    "hr_audio_systems",
    "andres991244",
-   "dr.arturoalanisotorrino"
+   "dr.arturoalanisotorrino",
+   "viajes_y_sabores_por_el_mundo",
+   "josem_bojagra",
+   "18_ajp_0",
+   "ivanteamo1349",
+   "ventas1toskana",
+   "mar_coa20",
+   "drhernandezgodoy",
+   "arqverdegil",
+   "m.a.r.c.o.h.i13",
+   "garcia_trapero",
+   "guadalupe.trapero",
+   "mguerra14",
+   "dianapalaciosgarcia78",
+   "el466215",
+   "galuxiehs"
   ],
   "fechas": {
    "2026-12-18": 15,
    "2026-12-19": 15,
    "2026-12-22": 20,
-   "2026-12-23": "0 desde loquieres_mx (9 salieron por error desde SIN)"
+   "2026-12-23": 15
   },
   "omitidos": [
    "sylvia_0782",
-   "elizdelaparra"
+   "elizdelaparra",
+   "ales.sa4204 (no recibe mensajes)",
+   "jjcr4_ (no recibe mensajes)",
+   "aquiestuvounaciudad (no recibe mensajes)",
+   "abg13253 (sin botón Mensaje)",
+   "esenciamagonoriginal (sin botón Mensaje)"
   ],
   "total_seguidos": 1176,
-  "metodo_verificar_cuenta": "Antes de enviar: abrir instagram.com y confirmar que el perfil propio es loquieres_mx (no solucionesinteligentespn). La lista de seguidos debe pedirse con el id de loquieres_mx.",
-  "enviados_desde_SIN_por_error": [
-   "viajes_y_sabores_por_el_mundo",
-   "josem_bojagra",
-   "18_ajp_0",
-   "ales.sa4204",
-   "ivanteamo1349",
-   "aquiestuvounaciudad",
-   "drhernandezgodoy",
-   "mar_coa20",
-   "ventas1toskana"
-  ]
+  "metodo_verificar_cuenta": "El script de envío comprueba que exista el enlace /loquieres_mx/ en la barra lateral; si no, se detiene con CUENTA EQUIVOCADA. Si la sesión es SIN, cambiar con el selector de cuentas (sin contraseña)."
  },
  "tiktok": {
   "enviados": [
@@ -130,6 +139,7 @@
  "propuestas_recibidas": [],
  "alertas": [
   "19 dic: en TikTok llegó un mensaje fraudulento de 'Fernando 🙏🙏' (premio de FedEx, pide WhatsApp): no responder",
-  "23 dic: ERROR — 9 mensajes de Lo quieres salieron desde la cuenta de Instagram de SIN (@solucionesinteligentespn) porque esa era la sesión abierta: viajes_y_sabores_por_el_mundo, josem_bojagra, 18_ajp_0, ales.sa4204, ivanteamo1349, aquiestuvounaciudad, drhernandezgodoy, mar_coa20, ventas1toskana. Se avisó a Vasudeba. ANTES de cada tanda verificar que la sesión sea loquieres_mx."
+  "23 dic: 4 mensajes de Lo quieres salieron por error desde la cuenta de Instagram de SIN (ventas1toskana, mar_coa20, drhernandezgodoy; aquiestuvounaciudad no lo recibió). Se anuló su envío y se reenviaron desde loquieres_mx. ANTES de cada tanda verificar que la sesión sea loquieres_mx (el método ya lo comprueba).",
+  "23 dic: 'Vito viral' (vitoviral) manda videos/reels sin relación; no responder."
  ]
 }
