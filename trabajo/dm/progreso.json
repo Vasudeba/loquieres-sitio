@@ -55,13 +55,26 @@
   "fechas": {
    "2026-12-18": 15,
    "2026-12-19": 15,
-   "2026-12-22": 20
+   "2026-12-22": 20,
+   "2026-12-23": "0 desde loquieres_mx (9 salieron por error desde SIN)"
   },
   "omitidos": [
    "sylvia_0782",
    "elizdelaparra"
   ],
-  "total_seguidos": 1176
+  "total_seguidos": 1176,
+  "metodo_verificar_cuenta": "Antes de enviar: abrir instagram.com y confirmar que el perfil propio es loquieres_mx (no solucionesinteligentespn). La lista de seguidos debe pedirse con el id de loquieres_mx.",
+  "enviados_desde_SIN_por_error": [
+   "viajes_y_sabores_por_el_mundo",
+   "josem_bojagra",
+   "18_ajp_0",
+   "ales.sa4204",
+   "ivanteamo1349",
+   "aquiestuvounaciudad",
+   "drhernandezgodoy",
+   "mar_coa20",
+   "ventas1toskana"
+  ]
  },
  "tiktok": {
   "enviados": [
@@ -92,11 +105,13 @@
    "cosmic.dreadd",
    "willliam1265789",
    "marcoscr7773",
-   "ediberto.ton.perez"
+   "ediberto.ton.perez",
+   "909claudialopez"
   ],
   "fechas": {
    "2026-12-19": 15,
-   "2026-12-22": 13
+   "2026-12-22": 13,
+   "2026-12-23": 1
   },
   "omitidos": [
    "orventina15 (TikTok no permite chatear con esa cuenta)",
@@ -110,10 +125,11 @@
   "por_verificar": [],
   "siguientes": [],
   "metodo": "Perfil → JS clic en Mensaje con setTimeout (la página navega) → esperar 4 s → JS espera el chat con /@usuario, pega con paste → Enter → verificar caja vacía. Lotes de 2 cuentas.",
-  "nota_lista": "22 dic: ya se escribió a todos los amigos mutuos visibles; revisar nuevos amigos mutuos cada día (los que siguen de vuelta)."
+  "nota_lista": "23 dic: la lista Siguiendo carga solo ~30 cuentas en la web; solo había 1 amigo mutuo nuevo (909claudialopez). Revisar nuevos cada día."
  },
  "propuestas_recibidas": [],
  "alertas": [
-  "19 dic: en TikTok llegó un mensaje fraudulento de 'Fernando 🙏🙏' (premio de FedEx, pide WhatsApp): no responder"
+  "19 dic: en TikTok llegó un mensaje fraudulento de 'Fernando 🙏🙏' (premio de FedEx, pide WhatsApp): no responder",
+  "23 dic: ERROR — 9 mensajes de Lo quieres salieron desde la cuenta de Instagram de SIN (@solucionesinteligentespn) porque esa era la sesión abierta: viajes_y_sabores_por_el_mundo, josem_bojagra, 18_ajp_0, ales.sa4204, ivanteamo1349, aquiestuvounaciudad, drhernandezgodoy, mar_coa20, ventas1toskana. Se avisó a Vasudeba. ANTES de cada tanda verificar que la sesión sea loquieres_mx."
  ]
 }
