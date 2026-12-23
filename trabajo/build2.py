@@ -45,7 +45,7 @@ for p in CA["productos"]:
         lead=txt(g(r'<div class="product-info">.*?<p class="lead">(.*?)</p>')), para=txt(g(r"<h2>¿Para quién es\?</h2><p>(.*?)</p>")),
         ventajas=[txt(x) for x in re.findall(r"<li>(.*?)</li>", g(r'<ul class="list-good">(.*?)</ul>'))],
         contras=[txt(x) for x in re.findall(r"<li>(.*?)</li>", g(r'<ul class="list-warn">(.*?)</ul>'))], viejo=True))
-for f in sorted(glob.glob(f"{ROOT}/nuevos/[a-k]_*.py")):
+for f in sorted(glob.glob(f"{ROOT}/nuevos/[a-l]_*.py")):
     ns = {}; exec(open(f, encoding="utf-8").read(), ns)
     SUBS.update(ns["SUBS"]); PRODS += [dict(q, viejo=False) for q in ns["P"]]
 # Reemplazos de productos que ya no existen (nuevos/r_reemplazos.py)
@@ -75,7 +75,7 @@ if os.path.exists(ACT_F):
             P[_slug]["agotado"] = True; P[_slug]["precio"] = ""
         elif _v.get("precio"):
             P[_slug]["precio"] = _v["precio"]
-assert len(P) == len(PRODS) == 240, len(PRODS)
+assert len(P) == len(PRODS) == 242, len(PRODS)
 CAT_DE_SUB = {s: c for c in CATS for s in c["subs"]}
 assert set(CAT_DE_SUB) == set(SUBS), set(SUBS) ^ set(CAT_DE_SUB)
 ORDEN = [s for c in CATS for s in c["subs"]]
