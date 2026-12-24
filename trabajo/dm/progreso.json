@@ -65,13 +65,30 @@
    "mguerra14",
    "dianapalaciosgarcia78",
    "el466215",
-   "galuxiehs"
+   "galuxiehs",
+   "luzmbellozo",
+   "dralejandroposadas",
+   "sagenomii",
+   "malenybravo",
+   "vickysnacks1",
+   "rangel_victor008",
+   "andiablito13",
+   "maribelgallardocabrera",
+   "analu04_",
+   "arellanorea12",
+   "joseemilio57955",
+   "itsu.rgirlfreya",
+   "doctor_chavira",
+   "iam_unu0",
+   "ronaldo8258647",
+   "rojaspollo21"
   ],
   "fechas": {
    "2026-12-18": 15,
    "2026-12-19": 15,
    "2026-12-22": 20,
-   "2026-12-23": 15
+   "2026-12-23": 15,
+   "2026-12-24": 16
   },
   "omitidos": [
    "sylvia_0782",
@@ -80,7 +97,10 @@
    "jjcr4_ (no recibe mensajes)",
    "aquiestuvounaciudad (no recibe mensajes)",
    "abg13253 (sin botón Mensaje)",
-   "esenciamagonoriginal (sin botón Mensaje)"
+   "esenciamagonoriginal (sin botón Mensaje)",
+   "mi3321rb (no recibe mensajes)",
+   "r4mz_z0 (no recibe mensajes)",
+   "_dannitaaag (no recibe mensajes)"
   ],
   "total_seguidos": 1176,
   "metodo_verificar_cuenta": "El script de envío comprueba que exista el enlace /loquieres_mx/ en la barra lateral; si no, se detiene con CUENTA EQUIVOCADA. Si la sesión es SIN, cambiar con el selector de cuentas (sin contraseña)."
@@ -120,7 +140,8 @@
   "fechas": {
    "2026-12-19": 15,
    "2026-12-22": 13,
-   "2026-12-23": 1
+   "2026-12-23": 1,
+   "2026-12-24": 0
   },
   "omitidos": [
    "orventina15 (TikTok no permite chatear con esa cuenta)",
@@ -134,12 +155,13 @@
   "por_verificar": [],
   "siguientes": [],
   "metodo": "Perfil → JS clic en Mensaje con setTimeout (la página navega) → esperar 4 s → JS espera el chat con /@usuario, pega con paste → Enter → verificar caja vacía. Lotes de 2 cuentas.",
-  "nota_lista": "23 dic: la lista Siguiendo carga solo ~30 cuentas en la web; solo había 1 amigo mutuo nuevo (909claudialopez). Revisar nuevos cada día."
+  "nota_lista": "24 dic: sin amigos mutuos nuevos. Nuevos seguidores que no seguimos (flaquito HR, lgbdlpösb, user6541559906913) no son amigos mutuos todavía."
  },
  "propuestas_recibidas": [],
  "alertas": [
   "19 dic: en TikTok llegó un mensaje fraudulento de 'Fernando 🙏🙏' (premio de FedEx, pide WhatsApp): no responder",
   "23 dic: 4 mensajes de Lo quieres salieron por error desde la cuenta de Instagram de SIN (ventas1toskana, mar_coa20, drhernandezgodoy; aquiestuvounaciudad no lo recibió). Se anuló su envío y se reenviaron desde loquieres_mx. ANTES de cada tanda verificar que la sesión sea loquieres_mx (el método ya lo comprueba).",
-  "23 dic: 'Vito viral' (vitoviral) manda videos/reels sin relación; no responder."
+  "23 dic: 'Vito viral' (vitoviral) manda videos/reels sin relación; no responder.",
+  "24 dic: en TikTok 'Maria' ofrece 520.000 euros (estafa): no responder."
  ]
 }
