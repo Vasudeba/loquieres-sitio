@@ -2,11 +2,6 @@
  "mensaje": "🎄✨ ¡Feliz Nochebuena! ✨🎄\n\nEsta noche queremos tomarnos un momento para darte las gracias por estar con nosotros. Para todo el equipo de Lo quieres es un gusto saludarte.\n\nTe deseamos una Navidad llena de amor, risas y abrazos, una mesa rodeada de tus seres queridos y muchos momentos para guardar en el corazón. 🥂❤️\n\nQue esta noche se cumplan tus mejores deseos y que el año que viene llegue con mucha salud, alegría y buenas sorpresas. 🎁⭐\n\n¡A celebrar en grande! 🎉\nCon cariño,\nel equipo de Lo quieres 🛒💚",
  "aprobado": "24 dic 14:16 por Vasudeba («Hazlo»)",
  "instagram_pendientes": [
-  "dianapalaciosgarcia78",
-  "el466215",
-  "galuxiehs",
-  "luzmbellozo",
-  "dralejandroposadas",
   "sagenomii",
   "malenybravo",
   "vickysnacks1",
@@ -119,5 +114,16 @@
  "no_entregados": [
   "instagram: 18_aguilar_0 (sin botón Mensaje)",
   "tiktok: ojitos.bonitos9209 (ya no es amigo mutuo)"
- ]
+ ],
+ "anio_nuevo": {
+  "texto": "🎆✨ ¡Feliz Año Nuevo! ✨🎆 ... (localStorage lqA, 465 car.)",
+  "aprobado": "26 dic, Vasudeba: «Hazlo» (cambiar los pendientes a saludo de Año Nuevo)",
+  "instagram_enviados": [
+   "dianapalaciosgarcia78",
+   "el466215",
+   "galuxiehs",
+   "luzmbellozo",
+   "dralejandroposadas"
+  ]
+ }
 }
