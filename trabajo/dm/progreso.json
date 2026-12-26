@@ -135,7 +135,15 @@
    "willliam1265789",
    "marcoscr7773",
    "ediberto.ton.perez",
-   "909claudialopez"
+   "909claudialopez",
+   "alex.baba257",
+   "morgan11.sl24",
+   "rolitas.y.pensami",
+   "irene.panzo",
+   "user287309388310",
+   "user557781998198274",
+   "user65407753401197",
+   "lachaparrita5"
   ],
   "fechas": {
    "2026-12-19": 15,
@@ -155,7 +163,24 @@
   "por_verificar": [],
   "siguientes": [],
   "metodo": "Perfil → JS clic en Mensaje con setTimeout (la página navega) → esperar 4 s → JS espera el chat con /@usuario, pega con paste → Enter → verificar caja vacía. Lotes de 2 cuentas.",
-  "nota_lista": "24 dic: sin amigos mutuos nuevos. Nuevos seguidores que no seguimos (flaquito HR, lgbdlpösb, user6541559906913) no son amigos mutuos todavía."
+  "nota_lista": "24 dic: sin amigos mutuos nuevos. Nuevos seguidores que no seguimos (flaquito HR, lgbdlpösb, user6541559906913) no son amigos mutuos todavía.",
+  "bienvenida_seguidores": {
+   "aprobado": "26 dic, Vasudeba pidió automatizar contestar a nuevos seguidores con info de la página, enlace y opción Propónlo",
+   "texto": "'¡Hola! 👋 ¡Gracias por seguir a Lo quieres! 💚 ' + texto aprobado lqC",
+   "enviados": {
+    "2026-12-26": [
+     "alex.baba257",
+     "morgan11.sl24",
+     "rolitas.y.pensami",
+     "irene.panzo",
+     "user287309388310",
+     "user557781998198274",
+     "user65407753401197",
+     "lachaparrita5"
+    ]
+   },
+   "metodo": "Perfil → Seguidores (data-e2e=followers-count), get_page_text; a los que tengan botón 'Amigos' y no estén en enviados/omitidos se les manda el mensaje. Los de 'Seguir también' no son amigos mutuos (TikTok no deja escribirles)."
+  }
  },
  "propuestas_recibidas": [],
  "alertas": [
