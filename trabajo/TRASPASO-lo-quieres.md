@@ -225,3 +225,10 @@ WhatsApp no permite programar estados: se le deja el video y el texto del día.
 - Decisión (2 dic): entrar a TikTok Shop como afiliada; Mercado Libre Afiliados sigue igual.
 - 2 dic: TikTok Studio > Monetización > "TikTok Shop para creadores" decía "No apto". Requisito publicado (no oficial): 1,000 seguidores, mayor de 18, cuenta verificada y sin infracciones.
 - Al ser apta: Monetización > TikTok Shop para creadores > Unirse (lo hace Claude; datos fiscales o bancarios los teclea ella).
+
+## Corrida semanal del 27 dic 2026
+- Revisión de 242 enlaces: 123 cambios de precio; 13 con «perfil vacío» marcados como no disponibles (dakuly, Honor X5c Plus, Yara Moi, L'bel Fleur Fresco, VS Pure Seduction, tapetes entrenadores, Xtreme PC, botines Getac, Redmi Pad 2 ×2, Redmi Watch 5 Active, pijama reno, scooter E9 Pro): falta regenerar sus enlaces. 28 para revisar a mano (reporte en auto/reporte-precios.txt).
+- 6 productos nuevos (nuevos/m_semana_dic27.py, 248 en total): pre-entreno RAW CBUM, Huawei Band 11, termo Buffer Flask, LEGO Ferrari SF-24, camión dinosaurio DOAB, cocina de comida china. Descartados por precio dudoso: proteína Euphoric 2.27 kg $379 y Stanley Quencher $699.
+- Commit 2618b61 en el clon del sitio, SIN push (espera su sí).
+- Paquete 30 dic – 5 ene en semanas/2026-12-30 (cuenta regresiva a Reyes) + pieza «¿Por qué comparar en Lo quieres?» (beneficios/). Falta su sí para programar.
+- TikTok: los 12 seguidos de vuelta el 26 dic aparecen el 27 con botón «Seguir»; vigilar.
