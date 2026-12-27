@@ -155,7 +155,17 @@
    "mariorubio182",
    "hermenegilido.luci",
    "(user… cachorro)",
-   "sheng.guo.pan"
+   "sheng.guo.pan",
+   "clara.velazquez.e5",
+   "carlosmayoral407",
+   "moises.76",
+   "agua56.not",
+   "juana.aguilar.gmez",
+   "gorditabella279",
+   "aguitaecoco67",
+   "tuzo.informes",
+   "alonsolopez7779",
+   "evangeluo6"
   ],
   "fechas": {
    "2026-12-19": 15,
@@ -201,6 +211,18 @@
      "hermenegilido.luci",
      "(user… cachorro)",
      "sheng.guo.pan"
+    ],
+    "2026-12-27": [
+     "clara.velazquez.e5",
+     "carlosmayoral407",
+     "moises.76",
+     "agua56.not",
+     "juana.aguilar.gmez",
+     "gorditabella279",
+     "aguitaecoco67",
+     "tuzo.informes",
+     "alonsolopez7779",
+     "evangeluo6"
     ]
    },
    "metodo": "Perfil → Seguidores (data-e2e=followers-count), get_page_text; a los que tengan botón 'Amigos' y no estén en enviados/omitidos se les manda el mensaje. Los de 'Seguir también' no son amigos mutuos (TikTok no deja escribirles).",
@@ -219,8 +241,28 @@
      "hermenegilido.luci",
      "(user… cachorro)",
      "sheng.guo.pan"
+    ],
+    "2026-12-27": [
+     "carlosmayoral407",
+     "moises.76",
+     "agua56.not",
+     "juana.aguilar.gmez",
+     "gorditabella279",
+     "aguitaecoco67",
+     "tuzo.informes",
+     "alonsolopez7779",
+     "evangeluo6"
     ]
-   }
+   },
+   "no_seguidos": {
+    "2026-12-27": {
+     "appleuser66233790": "perfil «Hada Sexy», parece spam",
+     "tiktok.comisabel.balder1": "nombre que imita a TikTok",
+     "hckeppbrlgse": "nombre al azar, parece bot",
+     "cvzs.0": "cuenta privada: quedó en «Solicitado»"
+    }
+   },
+   "nota_2026-12-27": "Los 12 seguidos de vuelta el 26 dic aparecen hoy con botón «Seguir» en la lista de seguidores: revisar si TikTok deshizo los seguimientos o si ellos dejaron de seguir."
   }
  },
  "propuestas_recibidas": [],
@@ -229,6 +271,7 @@
   "23 dic: 4 mensajes de Lo quieres salieron por error desde la cuenta de Instagram de SIN (ventas1toskana, mar_coa20, drhernandezgodoy; aquiestuvounaciudad no lo recibió). Se anuló su envío y se reenviaron desde loquieres_mx. ANTES de cada tanda verificar que la sesión sea loquieres_mx (el método ya lo comprueba).",
   "23 dic: 'Vito viral' (vitoviral) manda videos/reels sin relación; no responder.",
   "24 dic: en TikTok 'Maria' ofrece 520.000 euros (estafa): no responder.",
-  "26 dic: a media tanda de Año Nuevo la sesión de Instagram volvió a SIN (Vasudeba la estaba usando). Se detuvo; no se envió nada desde SIN."
+  "26 dic: a media tanda de Año Nuevo la sesión de Instagram volvió a SIN (Vasudeba la estaba usando). Se detuvo; no se envió nada desde SIN.",
+  "27 dic: la sesión de Instagram estaba en una cuenta nueva (renaroblescreativa); no se cambió de cuenta ni se enviaron mensajes de Instagram."
  ]
 }
