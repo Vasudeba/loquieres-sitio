@@ -75,7 +75,7 @@ if os.path.exists(ACT_F):
             P[_slug]["agotado"] = True; P[_slug]["precio"] = ""
         elif _v.get("precio"):
             P[_slug]["precio"] = _v["precio"]
-assert len(P) == len(PRODS) == 248, len(PRODS)
+assert len(P) == len(PRODS) == 249, len(PRODS)
 CAT_DE_SUB = {s: c for c in CATS for s in c["subs"]}
 assert set(CAT_DE_SUB) == set(SUBS), set(SUBS) ^ set(CAT_DE_SUB)
 ORDEN = [s for c in CATS for s in c["subs"]]
