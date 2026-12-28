@@ -235,3 +235,11 @@ WhatsApp no permite programar estados: se le deja el video y el texto del día.
 - 27 dic (con su sí): sitio publicado (commit 2618b61, 248 productos) y verificado en línea. Paquete 30 dic–5 ene + pieza de beneficios (29 dic 18:00) PROGRAMADO en YouTube Shorts (8), Pinterest (8, 13:00; beneficios 18:00) y Facebook + Instagram por Business Suite (8). El día 31 dic se regeneró con los juguetes nuevos (el montable quedó sin existencias).
 - TikTok (15 videos: 2 al día 13:00 y 20:00 + beneficios) PENDIENTE: TikTok Studio pide «Verifica que eres tú» con código al correo; lo hace ella. Textos en semanas/2026-12-30/semana.json.
 - Métodos nuevos: Business Suite reels_composer: interceptar HTMLInputElement.prototype.click para poner el input de archivo en el DOM y usar file_upload; fecha dd/mm/aaaa con teclado; horas/minutos enfocando input[aria-label=horas|minutos] y tecleando. Pinterest: tras llenar por JS, teclear espacio+borrar en título y enlace para habilitar «Programar»; luego confirmar el diálogo. YouTube: fecha escrita «30 dic 2026» en el selector y hora «13:00».
+
+## 27 dic (tarde) — Respuestas automáticas en la bandeja de TikTok
+- Pedido de Vasudeba: responder a seguidores viejos y nuevos con la info de la página, el enlace y la ventanilla para proponer productos.
+- Hecho: 911 conversaciones de la bandeja (de nov a dic) recibieron el mensaje (saludo + localStorage lqC). 61 ya lo tenían; 14 no permiten chatear o son cuentas no disponibles.
+- Método (tiktok.com/messages): item = [data-e2e=dm-new-conversation-item], nombre = [data-e2e=dm-new-conversation-nickname], encabezado = [data-e2e=dm-new-chat-nickname], mensajes = [data-e2e=dm-new-message-list], caja = [contenteditable=true], enviar = svg[data-e2e=dm-new-send-btn] (dispatch click). Se salta el chat si el texto ya contiene loquieres.netlify.app.
+- Código guardado en localStorage lqSRC (eval) con funciones lqRun/lqMore; registro en lqInboxDone. La lista es virtual: avanzar con scrollTop en el contenedor.
+- La pestaña se duerme si no se interactúa: correr el ciclo en segundo plano y consultar cada ~40 s.
+- Tarea diaria: repetir sobre la bandeja (solo chats nuevos sin el enlace) además de las bienvenidas a seguidores nuevos.

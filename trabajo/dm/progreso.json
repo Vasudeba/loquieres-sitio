@@ -263,6 +263,29 @@
     }
    },
    "nota_2026-12-27": "Los 12 seguidos de vuelta el 26 dic aparecen hoy con botón «Seguir» en la lista de seguidores: revisar si TikTok deshizo los seguimientos o si ellos dejaron de seguir."
+  },
+  "bandeja_info_2026-12-27": {
+   "descripcion": "Mensaje con info de Lo quieres + loquieres.netlify.app + ventanilla #propon + aviso de afiliados, enviado a todas las conversaciones de la bandeja de TikTok (nov-dic 2026)",
+   "enviados": 911,
+   "ya_tenian_mensaje": 61,
+   "no_se_pudo": [
+    "mari nepomuceno",
+    "Hada Sexy",
+    "Fanny 💘",
+    "yoselin arias",
+    "ARI",
+    "user79229801840",
+    "Mama Justine",
+    "jesusorozco609",
+    "gustavo",
+    "Dayra",
+    "user90152328163",
+    "user23080452107",
+    "user40019472322 (cuenta no disponible)",
+    "user34974355366"
+   ],
+   "registro_en_navegador": "localStorage lqInboxDone (nombre -> estado) en tiktok.com; codigo en localStorage lqSRC",
+   "respuestas_recibidas": "sin propuestas de productos al cierre (solo saludos/stickers)"
   }
  },
  "propuestas_recibidas": [],
