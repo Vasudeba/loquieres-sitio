@@ -544,6 +544,27 @@ TODAS["privacidad.html"] = pagina("privacidad.html", f"Aviso de privacidad | {MA
     'Mercado Libre puede usar cookies para asignar la comisión de afiliado. Consulta su aviso de privacidad.</p>'
     '<h2>Contacto</h2><p>Para cualquier duda sobre privacidad escribe a cin@gmail.com.</p></article>')
 
+TODAS["instalar.html"] = pagina("instalar.html", f"Instala Lo quieres en tu celular | {MARCA}", "Agrega el ícono de Lo quieres a la pantalla de tu celular y entra con un toque.",
+    '<article class="legal" style="max-width:640px;margin:0 auto">'
+    '<div style="text-align:center"><img src="img/icon-192.png" alt="Ícono de Lo quieres" width="96" height="96" style="border-radius:22px;margin:8px auto 4px;display:block">'
+    '<h1>Ten Lo quieres en tu celular</h1>'
+    '<p>Agrega el ícono a la pantalla de inicio y entra a la página con un solo toque, como si fuera una app. Es gratis y no ocupa casi espacio.</p>'
+    '<button id="lq-instalar" type="button" style="display:none;background:#ffb400;color:#1b1b1b;border:0;border-radius:12px;padding:14px 22px;font-size:1.1rem;font-weight:700;cursor:pointer;margin:6px 0 14px">📲 Agregar a mi celular</button>'
+    '<p id="lq-instalado" style="display:none;font-weight:700;color:#0f4f42">¡Listo! Ya tienes Lo quieres en tu celular 💚</p></div>'
+    '<h2>En Android (Chrome)</h2><ol><li>Toca el botón amarillo <b>«Agregar a mi celular»</b>, si aparece arriba.</li>'
+    '<li>Si no aparece: toca los <b>tres puntos ⋮</b> de arriba a la derecha.</li><li>Elige <b>«Agregar a la pantalla principal»</b> o <b>«Instalar app»</b> y confirma.</li></ol>'
+    '<h2>En iPhone (Safari)</h2><ol><li>Abre esta página en <b>Safari</b>.</li><li>Toca el botón <b>Compartir</b> (el cuadro con la flecha hacia arriba).</li>'
+    '<li>Elige <b>«Agregar a inicio»</b> y toca <b>«Agregar»</b>.</li></ol>'
+    '<p style="font-size:.9rem">¿Lo abriste desde WhatsApp? Toca los tres puntos o el ícono de la brújula y elige <b>«Abrir en Chrome»</b> o <b>«Abrir en Safari»</b>; después sigue los pasos.</p>'
+    '<p style="text-align:center;margin-top:18px"><a href="index.html" style="font-weight:700">Ir a Lo quieres →</a> · <a href="index.html#propon" style="font-weight:700">Proponer un producto</a></p>'
+    '<script>(function(){var d,b=document.getElementById("lq-instalar"),ok=document.getElementById("lq-instalado");'
+    'if(window.matchMedia&&matchMedia("(display-mode: standalone)").matches){ok.style.display="block";}'
+    'window.addEventListener("beforeinstallprompt",function(e){e.preventDefault();d=e;b.style.display="inline-block";});'
+    'b.addEventListener("click",function(){if(!d)return;d.prompt();d.userChoice.then(function(){d=null;b.style.display="none";});});'
+    'window.addEventListener("appinstalled",function(){b.style.display="none";ok.style.display="block";});'
+    'if("serviceWorker" in navigator){navigator.serviceWorker.register("sw.js").catch(function(){});}})();</script>'
+    '</article>')
+
 for f, d in TODAS.items():
     wr(f, d)
 
