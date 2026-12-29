@@ -81,14 +81,38 @@
    "doctor_chavira",
    "iam_unu0",
    "ronaldo8258647",
-   "rojaspollo21"
+   "rojaspollo21",
+   "movak360.col",
+   "gabriel600363",
+   "ziorba85",
+   "calinortiz585",
+   "galiher07",
+   "all.isonhg",
+   "monitoonba",
+   "alejandro896023",
+   "smile.fit_fran",
+   "richard124097",
+   "cuervoecom"
   ],
   "fechas": {
    "2026-12-18": 15,
    "2026-12-19": 15,
    "2026-12-22": 20,
    "2026-12-23": 15,
-   "2026-12-24": 16
+   "2026-12-24": 16,
+   "2026-12-29": [
+    "movak360.col",
+    "gabriel600363",
+    "ziorba85",
+    "calinortiz585",
+    "galiher07",
+    "all.isonhg",
+    "monitoonba",
+    "alejandro896023",
+    "smile.fit_fran",
+    "richard124097",
+    "cuervoecom"
+   ]
   },
   "omitidos": [
    "sylvia_0782",
@@ -299,6 +323,10 @@
   {
    "fecha": "2026-12-28",
    "texto": "Instagram: la sesión seguía en renaroblescreativa (3er día); no se envió nada ni se cambió de cuenta. TikTok: los mensajes de hoy (bandeja: Jose Adrian Gomez, Angxl, Andrea. claudia, eliza; perfiles: hermosa.ely20, jadezz82, lencho.ortiz0, fandemakabelico46, alex.nini.beto.sa) salieron como enviados pero NO aparecen en los chats al recargar: TikTok parece estar bloqueando en silencio los mensajes tras el envío masivo del 27 dic. Se detuvo el envío en TikTok. Algunos del 27 sí aparecen (stephin, miguelito) y otros no (Ramonn). Programación de TikTok: sigue pidiendo verificación por correo i***4@gmail.com; no hay código en isaacdelaparramartinez14."
+  },
+  {
+   "fecha": "2026-12-29",
+   "texto": "TikTok: prueba con 1 chat (la charla .juan carlos) OK, el mensaje sí aparece al recargar. No había más chats nuevos. Instagram en loquieres_mx: 11 bienvenidas + 14 saludos de Año Nuevo. El endpoint web_profile_info ya no funciona; usar cookie ds_user_id para el id."
   }
  ]
 }
