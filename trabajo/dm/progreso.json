@@ -92,7 +92,13 @@
    "alejandro896023",
    "smile.fit_fran",
    "richard124097",
-   "cuervoecom"
+   "cuervoecom",
+   "natalino__011._",
+   "pp_servicios",
+   "masoterapiakm",
+   "huellacreativa_digital",
+   "wilmar_builes",
+   "richard124097 (respuesta 1 ene)"
   ],
   "fechas": {
    "2026-12-18": 15,
@@ -327,6 +333,13 @@
   {
    "fecha": "2026-12-29",
    "texto": "TikTok: prueba con 1 chat (la charla .juan carlos) OK, el mensaje sí aparece al recargar. No había más chats nuevos. Instagram en loquieres_mx: 11 bienvenidas + 14 saludos de Año Nuevo. El endpoint web_profile_info ya no funciona; usar cookie ds_user_id para el id."
+  },
+  {
+   "fecha": "2027-01-01",
+   "texto": "IG estaba en la cuenta de SIN (sin uso en 18 h); se cambió a loquieres_mx con el selector, por pedido de Vasudeba. Se respondió a Richard Fernando y se dio bienvenida a 5 seguidores nuevos (el primer texto se cortó a 1000 caracteres; se envió el aviso de afiliados completo aparte). jorge.0952 manda videos políticos: no se respondió. TikTok: 3 chats nuevos (elidia, mrzaak, mary) + Jc (quiensabee23) con el texto nuevo, verificados al recargar."
   }
- ]
+ ],
+ "texto_2027": {
+  "nota": "Desde el 1 ene 2027 el texto (lqC en instagram.com y tiktok.com) incluye el enlace de la app loquieres.netlify.app/instalar.html y «¡Propón el producto que buscas!». Instagram corta los mensajes a 1000 caracteres: el texto nuevo mide 670. Texto anterior guardado en lqCold."
+ }
 }
